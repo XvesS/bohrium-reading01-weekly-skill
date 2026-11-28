@@ -6,7 +6,7 @@
   },
   "entrypoint": "scripts/kg.py",
   "environment": {
-    "dependencies": "README.md",
+    "dependencies": "requirements.txt",
     "python_version": "3.12.7",
     "gpu_required": false
   },
@@ -23,7 +23,7 @@
   "execution": {
     "log_path": "execution/run.log",
     "ran_at": "2026-11-28T07:15:13.846518+00:00",
-    "wall_time_s": 134.274676,
+    "wall_time_s": 456.036174,
     "ran_by": "agent:Codex",
     "exit_code": 0,
     "artifacts": [

@@ -1,9 +1,970 @@
-{"command": ["$AUTHOR_HOME\\anaconda3\\python.exe", "-B", "$AUTHOR_WORKSPACE\\submission\\scripts\\kg.py", "prepare", "--case", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\input\\case.json", "--input-dir", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\input", "--task", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\input\\task.md", "--resources", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\input\\resources.yaml", "--output", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\output"], "started_utc": "2026-11-28T07:15:13.846518+00:00", "finished_utc": "2026-11-28T07:15:14.002552+00:00", "stdout": "{\n  \"status\": \"partial\",\n  \"sources\": [\n    {\n      \"source_id\": \"synthetic-primary\",\n      \"doi\": \"not_reported\",\n      \"title\": \"Synthetic example 1\",\n      \"authors\": [\n        \"Example author 1\"\n      ],\n      \"license\": \"CC0-1.0 (author-created synthetic text)\",\n      \"sha256\": \"088b453dff1a3b41e7772d9b9c7ab9dac0c1f18c684afd8f7a0b6795f703a73e\",\n      \"declared_sha256\": \"088b453dff1a3b41e7772d9b9c7ab9dac0c1f18c684afd8f7a0b6795f703a73e\",\n      \"hash_scope\": \"primary-material.json\",\n      \"hash_verification\": \"verified\",\n      \"hash_checks\": [\n        {\n          \"scope\": \"primary-material.json\",\n          \"declared_sha256\": \"088b453dff1a3b41e7772d9b9c7ab9dac0c1f18c684afd8f7a0b6795f703a73e\",\n          \"computed_sha256\": \"088b453dff1a3b41e7772d9b9c7ab9dac0c1f18c684afd8f7a0b6795f703a73e\",\n          \"verification\": \"verified\"\n        }\n      ],\n      \"files\": [\n        \"primary-material.json\"\n      ],\n      \"stage\": \"primary\",\n      \"metadata_status\": \"partial\"\n    },\n    {\n      \"source_id\": \"synthetic-secondary\",\n      \"doi\": \"not_reported\",\n      \"title\": \"Synthetic example 2\",\n      \"authors\": [\n        \"Example author 2\"\n      ],\n      \"license\": \"CC0-1.0 (author-created synthetic text)\",\n      \"sha256\": \"e0fd011b41f1710048fe0b06400f731d17ca1a5ea715c454e2b82f3548d8c8c5\",\n      \"declared_sha256\": \"e0fd011b41f1710048fe0b06400f731d17ca1a5ea715c454e2b82f3548d8c8c5\",\n      \"hash_scope\": \"secondary-material.json\",\n      \"hash_verification\": \"verified\",\n      \"hash_checks\": [\n        {\n          \"scope\": \"secondary-material.json\",\n          \"declared_sha256\": \"e0fd011b41f1710048fe0b06400f731d17ca1a5ea715c454e2b82f3548d8c8c5\",\n          \"computed_sha256\": \"e0fd011b41f1710048fe0b06400f731d17ca1a5ea715c454e2b82f3548d8c8c5\",\n          \"verification\": \"verified\"\n        }\n      ],\n      \"files\": [\n        \"secondary-material.json\"\n      ],\n      \"stage\": \"secondary\",\n      \"metadata_status\": \"partial\"\n    }\n  ],\n  \"paragraphs\": 8,\n  \"uncertainty\": [\n    \"doi not reported for source synthetic-primary.\",\n    \"doi not reported for source synthetic-secondary.\"\n  ],\n  \"output_contract\": {\n    \"type\": \"object\",\n    \"required\": [\n      \"case_id\",\n      \"status\",\n      \"nodes\",\n      \"edges\",\n      \"evidence\",\n      \"uncertainty\",\n      \"change_records\"\n    ],\n    \"properties\": {\n      \"case_id\": {\n        \"type\": \"string\"\n      },\n      \"status\": {\n        \"type\": \"string\"\n      },\n      \"nodes\": {\n        \"type\": \"array\"\n      },\n      \"edges\": {\n        \"type\": \"array\"\n      },\n      \"evidence\": {\n        \"type\": \"array\"\n      },\n      \"uncertainty\": {\n        \"type\": \"array\"\n      },\n      \"change_records\": {\n        \"type\": \"array\"\n      }\n    }\n  },\n  \"next\": \"Read reading_packet.md; apply one evidence-checked primary batch, then secondary batch.\"\n}\n", "stderr": "", "exit_code": 0}
-{"command": ["$AUTHOR_HOME\\anaconda3\\python.exe", "-B", "$AUTHOR_WORKSPACE\\submission\\scripts\\kg.py", "apply", "--batch", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\primary.json", "--output", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\output"], "started_utc": "2026-11-28T07:15:14.004104+00:00", "finished_utc": "2026-11-28T07:15:14.185096+00:00", "stdout": "{\n  \"status\": \"accepted\",\n  \"change\": {\n    \"stage\": \"primary\",\n    \"source_id\": \"synthetic-primary\",\n    \"batch_sha256\": \"53260faa00d4b8c1a08cb7ee23c138c926baad12aa9c1b674344d8b65c78496a\",\n    \"added_nodes\": 10,\n    \"candidate_nodes\": 10,\n    \"added_edges\": 7,\n    \"merged_groups\": 0,\n    \"kept_separate\": 0,\n    \"unresolved\": 0,\n    \"added_conflicts\": 0,\n    \"timestamp\": \"2026-11-28T07:15:14.143500+00:00\"\n  },\n  \"key_to_id\": {\n    \"method\": \"n_08052d5413088d4aed81\",\n    \"run\": \"n_2f5dd233504c8992b4d2\",\n    \"sample\": \"n_47adfa296abbdda6a7a7\",\n    \"copper\": \"n_b145e657fd6045a48a41\",\n    \"metric\": \"n_88bd3f282665872612be\",\n    \"dataset\": \"n_738650ba5119de8963e6\",\n    \"condition\": \"n_a2bab1e6f956a0051f80\",\n    \"ambiguous\": \"n_c06e2b81114d6a9eb119\",\n    \"alternative\": \"n_6a301a23099159ce8437\",\n    \"finding\": \"n_524f11d1b063e55c73c5\"\n  }\n}\n", "stderr": "", "exit_code": 0}
-{"command": ["$AUTHOR_HOME\\anaconda3\\python.exe", "-B", "$AUTHOR_WORKSPACE\\submission\\scripts\\kg.py", "apply", "--batch", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\secondary.json", "--output", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\output"], "started_utc": "2026-11-28T07:15:14.191669+00:00", "finished_utc": "2026-11-28T07:15:14.370251+00:00", "stdout": "{\n  \"status\": \"accepted\",\n  \"change\": {\n    \"stage\": \"secondary\",\n    \"source_id\": \"synthetic-secondary\",\n    \"batch_sha256\": \"9caa44ab28ed1c57705d05c1fb66c59100c711be9bb81d81647aacd43bd97ff9\",\n    \"added_nodes\": 8,\n    \"candidate_nodes\": 10,\n    \"added_edges\": 7,\n    \"merged_groups\": 2,\n    \"kept_separate\": 2,\n    \"unresolved\": 1,\n    \"added_conflicts\": 3,\n    \"timestamp\": \"2026-11-28T07:15:14.322265+00:00\"\n  },\n  \"key_to_id\": {\n    \"method\": \"n_08052d5413088d4aed81\",\n    \"run\": \"n_5068c2181360ebd9bfb8\",\n    \"sample\": \"n_9b18cb7e9ba21a026e21\",\n    \"copper\": \"n_b145e657fd6045a48a41\",\n    \"metric\": \"n_d9cacc2a36f21f7f0e35\",\n    \"dataset\": \"n_e33271d4fc18a83d37e4\",\n    \"condition\": \"n_88a55319622e309ba107\",\n    \"ambiguous\": \"n_b1db3714cb7b8118c462\",\n    \"alternative\": \"n_6aeaa58cdea360c5c871\",\n    \"finding\": \"n_427344b6ba28f4e43913\"\n  }\n}\n", "stderr": "", "exit_code": 0}
-{"command": ["$AUTHOR_HOME\\anaconda3\\python.exe", "-B", "$AUTHOR_WORKSPACE\\submission\\scripts\\kg.py", "apply", "--batch", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\secondary.json", "--output", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\output"], "started_utc": "2026-11-28T07:15:14.370788+00:00", "finished_utc": "2026-11-28T07:15:14.501579+00:00", "stdout": "{\n  \"status\": \"unchanged\",\n  \"batch_sha256\": \"9caa44ab28ed1c57705d05c1fb66c59100c711be9bb81d81647aacd43bd97ff9\"\n}\n", "stderr": "", "exit_code": 0}
-{"command": ["$AUTHOR_HOME\\anaconda3\\python.exe", "-B", "$AUTHOR_WORKSPACE\\submission\\scripts\\kg.py", "query", "--spec", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\q1.json", "--output", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\output"], "started_utc": "2026-11-28T07:15:14.503151+00:00", "finished_utc": "2026-11-28T07:15:14.762098+00:00", "stdout": "{\n  \"query\": {\n    \"query_id\": \"q1\",\n    \"question\": \"Which methods, samples, metrics and temperatures belong to each paper?\",\n    \"mode\": \"compare\"\n  },\n  \"status\": \"answered\",\n  \"answer\": {\n    \"synthetic-primary\": {\n      \"nodes\": [\n        \"n_08052d5413088d4aed81\",\n        \"n_2f5dd233504c8992b4d2\",\n        \"n_47adfa296abbdda6a7a7\",\n        \"n_b145e657fd6045a48a41\",\n        \"n_88bd3f282665872612be\",\n        \"n_738650ba5119de8963e6\",\n        \"n_a2bab1e6f956a0051f80\",\n        \"n_c06e2b81114d6a9eb119\",\n        \"n_6a301a23099159ce8437\"\n      ],\n      \"relations\": [\n        {\n          \"edge_id\": \"e_97b824da82c50cd3d935\",\n          \"subject\": \"n_2f5dd233504c8992b4d2\",\n          \"relation\": \"instance_of\",\n          \"object\": \"n_08052d5413088d4aed81\",\n          \"qualifiers\": {\n            \"conditions\": \"not_reported\"\n          },\n          \"evidence_strength\": \"direct\",\n          \"attribution\": \"self\"\n        },\n        {\n          \"edge_id\": \"e_cceb9d1b4d6177b3d214\",\n          \"subject\": \"n_2f5dd233504c8992b4d2\",\n          \"relation\": \"uses\",\n          \"object\": \"n_47adfa296abbdda6a7a7\",\n          \"qualifiers\": {\n            \"temperature\": \"20 C\"\n          },\n          \"evidence_strength\": \"direct\",\n          \"attribution\": \"self\"\n        },\n        {\n          \"edge_id\": \"e_202d698a3d35724e4e1e\",\n          \"subject\": \"n_2f5dd233504c8992b4d2\",\n          \"relation\": \"uses\",\n          \"object\": \"n_a2bab1e6f956a0051f80\",\n          \"qualifiers\": {\n            \"conditions\": \"not_reported\"\n          },\n          \"evidence_strength\": \"direct\",\n          \"attribution\": \"self\"\n        },\n        {\n          \"edge_id\": \"e_88bd3f282665872612be\",\n          \"subject\": \"n_2f5dd233504c8992b4d2\",\n          \"relation\": \"measured_by\",\n          \"object\": \"n_88bd3f282665872612be\",\n          \"qualifiers\": {\n            \"definition\": \"absolute units\"\n          },\n          \"evidence_strength\": \"direct\",\n          \"attribution\": \"self\"\n        },\n        {\n          \"edge_id\": \"e_738650ba5119de8963e6\",\n          \"subject\": \"n_2f5dd233504c8992b4d2\",\n          \"relation\": \"evaluated_on\",\n          \"object\": \"n_738650ba5119de8963e6\",\n          \"qualifiers\": {\n            \"conditions\": \"not_reported\"\n          },\n          \"evidence_strength\": \"direct\",\n          \"attribution\": \"self\"\n        },\n        {\n          \"edge_id\": \"e_524f11d1b063e55c73c5\",\n          \"subject\": \"n_2f5dd233504c8992b4d2\",\n          \"relation\": \"produces\",\n          \"object\": \"n_524f11d1b063e55c73c5\",\n          \"qualifiers\": {\n            \"conditions\": \"not_reported\"\n          },\n          \"evidence_strength\": \"direct\",\n          \"attribution\": \"self\"\n        },\n        {\n          \"edge_id\": \"e_9abbf815b7e49f39f3ad\",\n          \"subject\": \"n_6a301a23099159ce8437\",\n          \"relation\": \"co_occurs_with\",\n          \"object\": \"n_08052d5413088d4aed81\",\n          \"qualifiers\": {\n            \"conditions\": \"not_reported\"\n          },\n          \"evidence_strength\": \"none\",\n          \"attribution\": \"self\"\n        }\n      ]\n    },\n    \"synthetic-secondary\": {\n      \"nodes\": [\n        \"n_08052d5413088d4aed81\",\n        \"n_b145e657fd6045a48a41\",\n        \"n_5068c2181360ebd9bfb8\",\n        \"n_9b18cb7e9ba21a026e21\",\n        \"n_d9cacc2a36f21f7f0e35\",\n        \"n_e33271d4fc18a83d37e4\",\n        \"n_88a55319622e309ba107\",\n        \"n_b1db3714cb7b8118c462\",\n        \"n_6aeaa58cdea360c5c871\"\n      ],\n      \"relations\": [\n        {\n          \"edge_id\": \"e_d01e3d6432c7e9e8c178\",\n          \"subject\": \"n_5068c2181360ebd9bfb8\",\n          \"relation\": \"instance_of\",\n          \"object\": \"n_08052d5413088d4aed81\",\n          \"qualifiers\": {\n            \"conditions\": \"not_reported\"\n          },\n          \"evidence_strength\": \"direct\",\n          \"attribution\": \"self\"\n        },\n        {\n          \"edge_id\": \"e_96e016486ec5cae56ba4\",\n          \"subject\": \"n_5068c2181360ebd9bfb8\",\n          \"relation\": \"uses\",\n          \"object\": \"n_9b18cb7e9ba21a026e21\",\n          \"qualifiers\": {\n            \"temperature\": \"40 C\"\n          },\n          \"evidence_strength\": \"direct\",\n          \"attribution\": \"self\"\n        },\n        {\n          \"edge_id\": \"e_c2f6dc8ea62740a17bc6\",\n          \"subject\": \"n_5068c2181360ebd9bfb8\",\n          \"relation\": \"uses\",\n          \"object\": \"n_88a55319622e309ba107\",\n          \"qualifiers\": {\n            \"conditions\": \"not_reported\"\n          },\n          \"evidence_strength\": \"direct\",\n          \"attribution\": \"self\"\n        },\n        {\n          \"edge_id\": \"e_d9cacc2a36f21f7f0e35\",\n          \"subject\": \"n_5068c2181360ebd9bfb8\",\n          \"relation\": \"measured_by\",\n          \"object\": \"n_d9cacc2a36f21f7f0e35\",\n          \"qualifiers\": {\n            \"definition\": \"range normalized\"\n          },\n          \"evidence_strength\": \"direct\",\n          \"attribution\": \"self\"\n        },\n        {\n          \"edge_id\": \"e_e33271d4fc18a83d37e4\",\n          \"subject\": \"n_5068c2181360ebd9bfb8\",\n          \"relation\": \"evaluated_on\",\n          \"object\": \"n_e33271d4fc18a83d37e4\",\n          \"qualifiers\": {\n            \"conditions\": \"not_reported\"\n          },\n          \"evidence_strength\": \"direct\",\n          \"attribution\": \"self\"\n        },\n        {\n          \"edge_id\": \"e_427344b6ba28f4e43913\",\n          \"subject\": \"n_5068c2181360ebd9bfb8\",\n          \"relation\": \"produces\",\n          \"object\": \"n_427344b6ba28f4e43913\",\n          \"qualifiers\": {\n            \"conditions\": \"not_reported\"\n          },\n          \"evidence_strength\": \"direct\",\n          \"attribution\": \"self\"\n        },\n        {\n          \"edge_id\": \"e_efbead7bbb99be2cd694\",\n          \"subject\": \"n_6aeaa58cdea360c5c871\",\n          \"relation\": \"outperforms\",\n          \"object\": \"n_08052d5413088d4aed81\",\n          \"qualifiers\": {\n            \"conditions\": \"not_reported\"\n          },\n          \"evidence_strength\": \"cited\",\n          \"attribution\": \"cited\"\n        }\n      ]\n    }\n  },\n  \"missing_evidence\": [],\n  \"subgraph\": {\n    \"node_ids\": [\n      \"n_08052d5413088d4aed81\",\n      \"n_2f5dd233504c8992b4d2\",\n      \"n_427344b6ba28f4e43913\",\n      \"n_47adfa296abbdda6a7a7\",\n      \"n_5068c2181360ebd9bfb8\",\n      \"n_524f11d1b063e55c73c5\",\n      \"n_6a301a23099159ce8437\",\n      \"n_6aeaa58cdea360c5c871\",\n      \"n_738650ba5119de8963e6\",\n      \"n_88a55319622e309ba107\",\n      \"n_88bd3f282665872612be\",\n      \"n_9b18cb7e9ba21a026e21\",\n      \"n_a2bab1e6f956a0051f80\",\n      \"n_b145e657fd6045a48a41\",\n      \"n_b1db3714cb7b8118c462\",\n      \"n_c06e2b81114d6a9eb119\",\n      \"n_d9cacc2a36f21f7f0e35\",\n      \"n_e33271d4fc18a83d37e4\"\n    ],\n    \"edge_ids\": [\n      \"e_97b824da82c50cd3d935\",\n      \"e_cceb9d1b4d6177b3d214\",\n      \"e_202d698a3d35724e4e1e\",\n      \"e_88bd3f282665872612be\",\n      \"e_738650ba5119de8963e6\",\n      \"e_524f11d1b063e55c73c5\",\n      \"e_9abbf815b7e49f39f3ad\",\n      \"e_d01e3d6432c7e9e8c178\",\n      \"e_96e016486ec5cae56ba4\",\n      \"e_c2f6dc8ea62740a17bc6\",\n      \"e_d9cacc2a36f21f7f0e35\",\n      \"e_e33271d4fc18a83d37e4\",\n      \"e_427344b6ba28f4e43913\",\n      \"e_efbead7bbb99be2cd694\"\n    ]\n  },\n  \"evidence\": [\n    {\n      \"record_id\": \"p_ef64b0da78cf38d3af03\",\n      \"target_kind\": \"node\",\n      \"target_id\": \"n_08052d5413088d4aed81\",\n      \"source_id\": \"synthetic-primary\",\n      \"paragraph_id\": \"a1\",\n      \"quote\": \"We used pulse sampling (PS) on sample Q at 20 C.\"\n    },\n    {\n      \"record_id\": \"p_f333869d373400b00d22\",\n      \"target_kind\": \"node\",\n      \"target_id\": \"n_08052d5413088d4aed81\",\n      \"source_id\": \"synthetic-secondary\",\n      \"paragraph_id\": \"b1\",\n      \"quote\": \"We used pulse sampling (PS) on sample Q at 40 C.\"\n    },\n    {\n      \"record_id\": \"p_238f91f34f44cd7ec57d\",\n      \"target_kind\": \"node\",\n      \"target_id\": \"n_2f5dd233504c8992b4d2\",\n      \"source_id\": \"synthetic-primary\",\n      \"paragraph_id\": \"a1\",\n      \"quote\": \"We used pulse sampling (PS) on sample Q at 20 C.\"\n    },\n    {\n      \"record_id\": \"p_8f562a198b87adfa7118\",\n      \"target_kind\": \"node\",\n      \"target_id\": \"n_427344b6ba28f4e43913\",\n      \"source_id\": \"synthetic-secondary\",\n      \"paragraph_id\": \"b2\",\n      \"quote\": \"For pulse sampling, mean absolute error (MAE) on set B was normalized to the range; the sample Q material was copper.\"\n    },\n    {\n      \"record_id\": \"p_55794076f15d99cb44f7\",\n      \"target_kind\": \"node\",\n      \"target_id\": \"n_47adfa296abbdda6a7a7\",\n      \"source_id\": \"synthetic-primary\",\n      \"paragraph_id\": \"a1\",\n      \"quote\": \"We used pulse sampling (PS) on sample Q at 20 C.\"\n    },\n    {\n      \"record_id\": \"p_8bb572c89a3d0c835c0a\",\n      \"target_kind\": \"node\",\n      \"target_id\": \"n_5068c2181360ebd9bfb8\",\n      \"source_id\": \"synthetic-secondary\",\n      \"paragraph_id\": \"b1\",\n      \"quote\": \"We used pulse sampling (PS) on sample Q at 40 C.\"\n    },\n    {\n      \"record_id\": \"p_a10c6f377523d12d39ed\",\n      \"target_kind\": \"node\",\n      \"target_id\": \"n_524f11d1b063e55c73c5\",\n      \"source_id\": \"synthetic-primary\",\n      \"paragraph_id\": \"a2\",\n      \"quote\": \"For pulse sampling, mean absolute error (MAE) on set A was 2 units; the sample Q material was copper.\"\n    },\n    {\n      \"record_id\": \"p_8b7d4795edc181ef5e3a\",\n      \"target_kind\": \"node\",\n      \"target_id\": \"n_6a301a23099159ce8437\",\n      \"source_id\": \"synthetic-primary\",\n      \"paragraph_id\": \"a4\",\n      \"quote\": \"We discussed pulse fitting and pulse sampling together but made no performance comparison.\"\n    },\n    {\n      \"record_id\": \"p_f503687abc418c10addb\",\n      \"target_kind\": \"node\",\n      \"target_id\": \"n_6aeaa58cdea360c5c871\",\n      \"source_id\": \"synthetic-secondary\",\n      \"paragraph_id\": \"b4\",\n      \"quote\": \"Rao reported that pulse fitting outperforms pulse sampling; we did not test that claim.\"\n    },\n    {\n      \"record_id\": \"p_2bbbc6fac66e39aa10ef\",\n      \"target_kind\": \"node\",\n      \"target_id\": \"n_738650ba5119de8963e6\",\n      \"source_id\": \"synthetic-primary\",\n      \"paragraph_id\": \"a2\",\n      \"quote\": \"For pulse sampling, mean absolute error (MAE) on set A was 2 units; the sample Q material was copper.\"\n    },\n    {\n      \"record_id\": \"p_1cc8d70fc2c21fb55485\",\n      \"target_kind\": \"node\",\n      \"target_id\": \"n_88a55319622e309ba107\",\n      \"source_id\": \"synthetic-secondary\",\n      \"paragraph_id\": \"b1\",\n      \"quote\": \"We used pulse sampling (PS) on sample Q at 40 C.\"\n    },\n    {\n      \"record_id\": \"p_1499c216230a33f06145\",\n      \"target_kind\": \"node\",\n      \"target_id\": \"n_88bd3f282665872612be\",\n      \"source_id\": \"synthetic-primary\",\n      \"paragraph_id\": \"a2\",\n      \"quote\": \"For pulse sampling, mean absolute error (MAE) on set A was 2 units; the sample Q material was copper.\"\n    },\n    {\n      \"record_id\": \"p_b54e3d7e5156633ee07c\",\n      \"target_kind\": \"node\",\n      \"target_id\": \"n_9b18cb7e9ba21a026e21\",\n      \"source_id\": \"synthetic-secondary\",\n      \"paragraph_id\": \"b1\",\n      \"quote\": \"We used pulse sampling (PS) on sample Q at 40 C.\"\n    },\n    {\n      \"record_id\": \"p_14bc7cf6c101c49dddff\",\n      \"target_kind\": \"node\",\n      \"target_id\": \"n_a2bab1e6f956a0051f80\",\n      \"source_id\": \"synthetic-primary\",\n      \"paragraph_id\": \"a1\",\n      \"quote\": \"We used pulse sampling (PS) on sample Q at 20 C.\"\n    },\n    {\n      \"record_id\": \"p_feb34ef34f24891be59f\",\n      \"target_kind\": \"node\",\n      \"target_id\": \"n_b145e657fd6045a48a41\",\n      \"source_id\": \"synthetic-primary\",\n      \"paragraph_id\": \"a2\",\n      \"quote\": \"For pulse sampling, mean absolute error (MAE) on set A was 2 units; the sample Q material was copper.\"\n    },\n    {\n      \"record_id\": \"p_44d3c7a8890e9e73017d\",\n      \"target_kind\": \"node\",\n      \"target_id\": \"n_b145e657fd6045a48a41\",\n      \"source_id\": \"synthetic-secondary\",\n      \"paragraph_id\": \"b2\",\n      \"quote\": \"For pulse sampling, mean absolute error (MAE) on set B was normalized to the range; the sample Q material was copper.\"\n    },\n    {\n      \"record_id\": \"p_991b15b67b7ba70e52a0\",\n      \"target_kind\": \"node\",\n      \"target_id\": \"n_b1db3714cb7b8118c462\",\n      \"source_id\": \"synthetic-secondary\",\n      \"paragraph_id\": \"b3\",\n      \"quote\": \"AP was used for preprocessing; its expansion was not reported.\"\n    },\n    {\n      \"record_id\": \"p_f7fcfd17285c6fe48221\",\n      \"target_kind\": \"node\",\n      \"target_id\": \"n_c06e2b81114d6a9eb119\",\n      \"source_id\": \"synthetic-primary\",\n      \"paragraph_id\": \"a3\",\n      \"quote\": \"AP was used for preprocessing; its expansion was not reported.\"\n    },\n    {\n      \"record_id\": \"p_724adaa260f79f274443\",\n      \"target_kind\": \"node\",\n      \"target_id\": \"n_d9cacc2a36f21f7f0e35\",\n      \"source_id\": \"synthetic-secondary\",\n      \"paragraph_id\": \"b2\",\n      \"quote\": \"For pulse sampling, mean absolute error (MAE) on set B was normalized to the range; the sample Q material was copper.\"\n    },\n    {\n      \"record_id\": \"p_0d9236997bc191c064da\",\n      \"target_kind\": \"node\",\n      \"target_id\": \"n_e33271d4fc18a83d37e4\",\n      \"source_id\": \"synthetic-secondary\",\n      \"paragraph_id\": \"b2\",\n      \"quote\": \"For pulse sampling, mean absolute error (MAE) on set B was normalized to the range; the sample Q material was copper.\"\n    },\n    {\n      \"record_id\": \"p_7ef026b48c0671964b03\",\n      \"target_kind\": \"edge\",\n      \"target_id\": \"e_97b824da82c50cd3d935\",\n      \"source_id\": \"synthetic-primary\",\n      \"paragraph_id\": \"a1\",\n      \"quote\": \"We used pulse sampling (PS) on sample Q at 20 C.\"\n    },\n    {\n      \"record_id\": \"p_5ccbdef526f6fdfbe214\",\n      \"target_kind\": \"edge\",\n      \"target_id\": \"e_cceb9d1b4d6177b3d214\",\n      \"source_id\": \"synthetic-primary\",\n      \"paragraph_id\": \"a1\",\n      \"quote\": \"We used pulse sampling (PS) on sample Q at 20 C.\"\n    },\n    {\n      \"record_id\": \"p_4cf5270105d29d244ae6\",\n      \"target_kind\": \"edge\",\n      \"target_id\": \"e_202d698a3d35724e4e1e\",\n      \"source_id\": \"synthetic-primary\",\n      \"paragraph_id\": \"a1\",\n      \"quote\": \"We used pulse sampling (PS) on sample Q at 20 C.\"\n    },\n    {\n      \"record_id\": \"p_076d7294fb2eec5737d9\",\n      \"target_kind\": \"edge\",\n      \"target_id\": \"e_88bd3f282665872612be\",\n      \"source_id\": \"synthetic-primary\",\n      \"paragraph_id\": \"a2\",\n      \"quote\": \"For pulse sampling, mean absolute error (MAE) on set A was 2 units; the sample Q material was copper.\"\n    },\n    {\n      \"record_id\": \"p_84500f529dedca4de20e\",\n      \"target_kind\": \"edge\",\n      \"target_id\": \"e_738650ba5119de8963e6\",\n      \"source_id\": \"synthetic-primary\",\n      \"paragraph_id\": \"a2\",\n      \"quote\": \"For pulse sampling, mean absolute error (MAE) on set A was 2 units; the sample Q material was copper.\"\n    },\n    {\n      \"record_id\": \"p_e380ab2c1d38513f3ef7\",\n      \"target_kind\": \"edge\",\n      \"target_id\": \"e_524f11d1b063e55c73c5\",\n      \"source_id\": \"synthetic-primary\",\n      \"paragraph_id\": \"a2\",\n      \"quote\": \"For pulse sampling, mean absolute error (MAE) on set A was 2 units; the sample Q material was copper.\"\n    },\n    {\n      \"record_id\": \"p_53cc2b2a6e85837396aa\",\n      \"target_kind\": \"edge\",\n      \"target_id\": \"e_9abbf815b7e49f39f3ad\",\n      \"source_id\": \"synthetic-primary\",\n      \"paragraph_id\": \"a4\",\n      \"quote\": \"We discussed pulse fitting and pulse sampling together but made no performance comparison.\"\n    },\n    {\n      \"record_id\": \"p_0f6f03f04dafeaaf36ff\",\n      \"target_kind\": \"edge\",\n      \"target_id\": \"e_d01e3d6432c7e9e8c178\",\n      \"source_id\": \"synthetic-secondary\",\n      \"paragraph_id\": \"b1\",\n      \"quote\": \"We used pulse sampling (PS) on sample Q at 40 C.\"\n    },\n    {\n      \"record_id\": \"p_d25022d8cf452b87c93b\",\n      \"target_kind\": \"edge\",\n      \"target_id\": \"e_96e016486ec5cae56ba4\",\n      \"source_id\": \"synthetic-secondary\",\n      \"paragraph_id\": \"b1\",\n      \"quote\": \"We used pulse sampling (PS) on sample Q at 40 C.\"\n    },\n    {\n      \"record_id\": \"p_11eb42f5604d34d555dd\",\n      \"target_kind\": \"edge\",\n      \"target_id\": \"e_c2f6dc8ea62740a17bc6\",\n      \"source_id\": \"synthetic-secondary\",\n      \"paragraph_id\": \"b1\",\n      \"quote\": \"We used pulse sampling (PS) on sample Q at 40 C.\"\n    },\n    {\n      \"record_id\": \"p_19e7e750c66e7b28ed6d\",\n      \"target_kind\": \"edge\",\n      \"target_id\": \"e_d9cacc2a36f21f7f0e35\",\n      \"source_id\": \"synthetic-secondary\",\n      \"paragraph_id\": \"b2\",\n      \"quote\": \"For pulse sampling, mean absolute error (MAE) on set B was normalized to the range; the sample Q material was copper.\"\n    },\n    {\n      \"record_id\": \"p_d63418f3de720decaa39\",\n      \"target_kind\": \"edge\",\n      \"target_id\": \"e_e33271d4fc18a83d37e4\",\n      \"source_id\": \"synthetic-secondary\",\n      \"paragraph_id\": \"b2\",\n      \"quote\": \"For pulse sampling, mean absolute error (MAE) on set B was normalized to the range; the sample Q material was copper.\"\n    },\n    {\n      \"record_id\": \"p_2eb9eedc1089a47cc095\",\n      \"target_kind\": \"edge\",\n      \"target_id\": \"e_427344b6ba28f4e43913\",\n      \"source_id\": \"synthetic-secondary\",\n      \"paragraph_id\": \"b2\",\n      \"quote\": \"For pulse sampling, mean absolute error (MAE) on set B was normalized to the range; the sample Q material was copper.\"\n    },\n    {\n      \"record_id\": \"p_c3b3e6d6626bbddc6a18\",\n      \"target_kind\": \"edge\",\n      \"target_id\": \"e_efbead7bbb99be2cd694\",\n      \"source_id\": \"synthetic-secondary\",\n      \"paragraph_id\": \"b4\",\n      \"quote\": \"Rao reported that pulse fitting outperforms pulse sampling; we did not test that claim.\"\n    }\n  ]\n}\n", "stderr": "", "exit_code": 0}
-{"command": ["$AUTHOR_HOME\\anaconda3\\python.exe", "-B", "$AUTHOR_WORKSPACE\\submission\\scripts\\kg.py", "query", "--spec", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\q2.json", "--output", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\output"], "started_utc": "2026-11-28T07:15:14.764078+00:00", "finished_utc": "2026-11-28T07:15:15.069181+00:00", "stdout": "{\n  \"query\": {\n    \"query_id\": \"q2\",\n    \"question\": \"Which exact paragraph supports the primary finding?\",\n    \"mode\": \"trace\",\n    \"target_id\": \"n_524f11d1b063e55c73c5\"\n  },\n  \"status\": \"answered\",\n  \"answer\": {\n    \"target_id\": \"n_524f11d1b063e55c73c5\",\n    \"claims\": [\n      {\n        \"edge_id\": \"e_524f11d1b063e55c73c5\",\n        \"claim_text\": \"For pulse sampling, mean absolute error (MAE) on set A was 2 units; the sample Q material was copper.\",\n        \"attribution\": \"self\",\n        \"evidence_strength\": \"direct\",\n        \"qualifiers\": {\n          \"conditions\": \"not_reported\"\n        }\n      }\n    ]\n  },\n  \"missing_evidence\": [],\n  \"subgraph\": {\n    \"node_ids\": [\n      \"n_2f5dd233504c8992b4d2\",\n      \"n_524f11d1b063e55c73c5\"\n    ],\n    \"edge_ids\": [\n      \"e_524f11d1b063e55c73c5\"\n    ]\n  },\n  \"evidence\": [\n    {\n      \"record_id\": \"p_238f91f34f44cd7ec57d\",\n      \"target_kind\": \"node\",\n      \"target_id\": \"n_2f5dd233504c8992b4d2\",\n      \"source_id\": \"synthetic-primary\",\n      \"paragraph_id\": \"a1\",\n      \"quote\": \"We used pulse sampling (PS) on sample Q at 20 C.\"\n    },\n    {\n      \"record_id\": \"p_a10c6f377523d12d39ed\",\n      \"target_kind\": \"node\",\n      \"target_id\": \"n_524f11d1b063e55c73c5\",\n      \"source_id\": \"synthetic-primary\",\n      \"paragraph_id\": \"a2\",\n      \"quote\": \"For pulse sampling, mean absolute error (MAE) on set A was 2 units; the sample Q material was copper.\"\n    },\n    {\n      \"record_id\": \"p_e380ab2c1d38513f3ef7\",\n      \"target_kind\": \"edge\",\n      \"target_id\": \"e_524f11d1b063e55c73c5\",\n      \"source_id\": \"synthetic-primary\",\n      \"paragraph_id\": \"a2\",\n      \"quote\": \"For pulse sampling, mean absolute error (MAE) on set A was 2 units; the sample Q material was copper.\"\n    }\n  ]\n}\n", "stderr": "", "exit_code": 0}
-{"command": ["$AUTHOR_HOME\\anaconda3\\python.exe", "-B", "$AUTHOR_WORKSPACE\\submission\\scripts\\kg.py", "query", "--spec", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\q3.json", "--output", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\output"], "started_utc": "2026-11-28T07:15:15.071158+00:00", "finished_utc": "2026-11-28T07:15:15.349332+00:00", "stdout": "{\n  \"query\": {\n    \"query_id\": \"q3\",\n    \"question\": \"Does pulse fitting outperform pulse sampling in the primary study?\",\n    \"mode\": \"relation\",\n    \"subject\": \"n_6a301a23099159ce8437\",\n    \"relation\": \"outperforms\",\n    \"object\": \"n_08052d5413088d4aed81\"\n  },\n  \"status\": \"undetermined\",\n  \"answer\": {\n    \"requested_relation\": {\n      \"subject\": \"n_6a301a23099159ce8437\",\n      \"relation\": \"outperforms\",\n      \"object\": \"n_08052d5413088d4aed81\",\n      \"qualifiers\": {}\n    },\n    \"direct_edges\": [],\n    \"candidate_edges\": [\n      \"e_9abbf815b7e49f39f3ad\"\n    ]\n  },\n  \"missing_evidence\": [\n    \"No direct author-attributed statement establishes this directed relation under the requested qualifiers.\",\n    \"Need a paragraph that states the relation and identifies both objects and applicable conditions; co-occurrence, cited work, inference or missing extraction cannot establish it.\"\n  ],\n  \"subgraph\": {\n    \"node_ids\": [\n      \"n_08052d5413088d4aed81\",\n      \"n_6a301a23099159ce8437\"\n    ],\n    \"edge_ids\": [\n      \"e_9abbf815b7e49f39f3ad\"\n    ]\n  },\n  \"evidence\": [\n    {\n      \"record_id\": \"p_ef64b0da78cf38d3af03\",\n      \"target_kind\": \"node\",\n      \"target_id\": \"n_08052d5413088d4aed81\",\n      \"source_id\": \"synthetic-primary\",\n      \"paragraph_id\": \"a1\",\n      \"quote\": \"We used pulse sampling (PS) on sample Q at 20 C.\"\n    },\n    {\n      \"record_id\": \"p_f333869d373400b00d22\",\n      \"target_kind\": \"node\",\n      \"target_id\": \"n_08052d5413088d4aed81\",\n      \"source_id\": \"synthetic-secondary\",\n      \"paragraph_id\": \"b1\",\n      \"quote\": \"We used pulse sampling (PS) on sample Q at 40 C.\"\n    },\n    {\n      \"record_id\": \"p_8b7d4795edc181ef5e3a\",\n      \"target_kind\": \"node\",\n      \"target_id\": \"n_6a301a23099159ce8437\",\n      \"source_id\": \"synthetic-primary\",\n      \"paragraph_id\": \"a4\",\n      \"quote\": \"We discussed pulse fitting and pulse sampling together but made no performance comparison.\"\n    },\n    {\n      \"record_id\": \"p_53cc2b2a6e85837396aa\",\n      \"target_kind\": \"edge\",\n      \"target_id\": \"e_9abbf815b7e49f39f3ad\",\n      \"source_id\": \"synthetic-primary\",\n      \"paragraph_id\": \"a4\",\n      \"quote\": \"We discussed pulse fitting and pulse sampling together but made no performance comparison.\"\n    }\n  ]\n}\n", "stderr": "", "exit_code": 0}
-{"command": ["$AUTHOR_HOME\\anaconda3\\python.exe", "-B", "$AUTHOR_WORKSPACE\\submission\\scripts\\kg.py", "finalize", "--output", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\output"], "started_utc": "2026-11-28T07:15:15.350339+00:00", "finished_utc": "2026-11-28T07:15:15.730694+00:00", "stdout": "{\n  \"status\": \"partial\",\n  \"valid\": true,\n  \"counts\": {\n    \"nodes\": 18,\n    \"edges\": 14,\n    \"sources\": 2,\n    \"reviewed_paragraphs\": 8,\n    \"total_paragraphs\": 8,\n    \"paragraph_review_rate\": 1.0,\n    \"merges\": 2,\n    \"kept_separate\": 2,\n    \"unresolved\": 1,\n    \"conflicts\": 3,\n    \"queries_executed\": 3,\n    \"queries_answered\": 2,\n    \"source_count\": 2,\n    \"paragraph_count\": 8,\n    \"node_count\": 18,\n    \"edge_count\": 14,\n    \"provenance_count\": 34,\n    \"evidence_binding_rate\": {\n      \"bound_targets\": 32,\n      \"total_targets\": 32,\n      \"fraction\": 1.0\n    },\n    \"node_type_counts\": {\n      \"Researcher\": 0,\n      \"Material\": 3,\n      \"Method\": 7,\n      \"Task\": 0,\n      \"Metric\": 2,\n      \"Finding\": 2,\n      \"Dataset\": 2,\n      \"Condition\": 2,\n      \"Venue\": 0\n    },\n    \"node_type_coverage\": {\n      \"present\": 6,\n      \"total\": 9,\n      \"fraction\": 0.6666666666666666\n    },\n    \"node_layer_counts\": {\n      \"concept\": 8,\n      \"instance\": 10\n    },\n    \"relation_type_counts\": {\n      \"uses\": 4,\n      \"evaluated_on\": 2,\n      \"outperforms\": 1,\n      \"supports\": 0,\n      \"contradicts\": 0,\n      \"is_a\": 0,\n      \"instance_of\": 2,\n      \"part_of\": 0,\n      \"measured_by\": 2,\n      \"produces\": 2,\n      \"co_occurs_with\": 1\n    },\n    \"relation_type_coverage\": {\n      \"present\": 7,\n      \"total\": 11,\n      \"fraction\": 0.6363636363636364\n    },\n    \"merge_decision_counts\": {\n      \"merge\": 2,\n      \"keep_separate\": 2,\n      \"unresolved\": 1\n    },\n    \"source_coverage\": {\n      \"used\": 2,\n      \"total\": 2,\n      \"fraction\": 1.0\n    },\n    \"quote_rate\": {\n      \"valid\": 92,\n      \"checked\": 92,\n      \"fraction\": 1.0\n    },\n    \"graph_sha256\": \"2fee46afd93c11f77a349ce151786ab108aafed37a233b80666ff7ce87f584b3\"\n  },\n  \"errors\": [],\n  \"output\": \"C:\\\\Users\\\\sxw\\\\Documents\\\\ChatGPT\\\\Bo-Challenge\\\\reading15\\\\authoring\\\\runs\\\\final01\\\\output\"\n}\n", "stderr": "", "exit_code": 0}
-{"command": ["$AUTHOR_HOME\\anaconda3\\python.exe", "-B", "$AUTHOR_WORKSPACE\\submission\\scripts\\kg.py", "validate", "--output", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\output"], "started_utc": "2026-11-28T07:15:15.731679+00:00", "finished_utc": "2026-11-28T07:15:15.868691+00:00", "stdout": "{\n  \"valid\": true,\n  \"errors\": [],\n  \"warnings\": [\n    \"synthetic-primary: SHA-256 is declared without a packaged path; hash could not be verified\",\n    \"synthetic-secondary: SHA-256 is declared without a packaged path; hash could not be verified\"\n  ],\n  \"metrics\": {\n    \"source_count\": 2,\n    \"paragraph_count\": 8,\n    \"node_count\": 18,\n    \"edge_count\": 14,\n    \"provenance_count\": 34,\n    \"evidence_binding_rate\": {\n      \"bound_targets\": 32,\n      \"total_targets\": 32,\n      \"fraction\": 1.0\n    },\n    \"node_type_counts\": {\n      \"Researcher\": 0,\n      \"Material\": 3,\n      \"Method\": 7,\n      \"Task\": 0,\n      \"Metric\": 2,\n      \"Finding\": 2,\n      \"Dataset\": 2,\n      \"Condition\": 2,\n      \"Venue\": 0\n    },\n    \"node_type_coverage\": {\n      \"present\": 6,\n      \"total\": 9,\n      \"fraction\": 0.6666666666666666\n    },\n    \"node_layer_counts\": {\n      \"concept\": 8,\n      \"instance\": 10\n    },\n    \"relation_type_counts\": {\n      \"uses\": 4,\n      \"evaluated_on\": 2,\n      \"outperforms\": 1,\n      \"supports\": 0,\n      \"contradicts\": 0,\n      \"is_a\": 0,\n      \"instance_of\": 2,\n      \"part_of\": 0,\n      \"measured_by\": 2,\n      \"produces\": 2,\n      \"co_occurs_with\": 1\n    },\n    \"relation_type_coverage\": {\n      \"present\": 7,\n      \"total\": 11,\n      \"fraction\": 0.6363636363636364\n    },\n    \"merge_decision_counts\": {\n      \"merge\": 2,\n      \"keep_separate\": 2,\n      \"unresolved\": 1\n    },\n    \"source_coverage\": {\n      \"used\": 2,\n      \"total\": 2,\n      \"fraction\": 1.0\n    },\n    \"quote_rate\": {\n      \"valid\": 92,\n      \"checked\": 92,\n      \"fraction\": 1.0\n    },\n    \"graph_sha256\": \"2fee46afd93c11f77a349ce151786ab108aafed37a233b80666ff7ce87f584b3\"\n  }\n}\n", "stderr": "", "exit_code": 0}
+{"command": ["$AUTHOR_HOME\\anaconda3\\python.exe", "-B", "$AUTHOR_WORKSPACE\\submission\\scripts\\kg.py", "prepare", "--case", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\input\\case.json", "--input-dir", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\input", "--task", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\input\\task.md", "--resources", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\input\\resources.yaml", "--output", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\output"], "started_utc": "2026-11-28T07:15:13.846518+00:00", "finished_utc": "2026-11-28T07:15:14.002552+00:00", "exit_code": 0}
+{
+  "status": "partial",
+  "sources": [
+    {
+      "source_id": "synthetic-primary",
+      "doi": "not_reported",
+      "title": "Synthetic example 1",
+      "authors": [
+        "Example author 1"
+      ],
+      "license": "CC0-1.0 (author-created synthetic text)",
+      "sha256": "088b453dff1a3b41e7772d9b9c7ab9dac0c1f18c684afd8f7a0b6795f703a73e",
+      "declared_sha256": "088b453dff1a3b41e7772d9b9c7ab9dac0c1f18c684afd8f7a0b6795f703a73e",
+      "hash_scope": "primary-material.json",
+      "hash_verification": "verified",
+      "hash_checks": [
+        {
+          "scope": "primary-material.json",
+          "declared_sha256": "088b453dff1a3b41e7772d9b9c7ab9dac0c1f18c684afd8f7a0b6795f703a73e",
+          "computed_sha256": "088b453dff1a3b41e7772d9b9c7ab9dac0c1f18c684afd8f7a0b6795f703a73e",
+          "verification": "verified"
+        }
+      ],
+      "files": [
+        "primary-material.json"
+      ],
+      "stage": "primary",
+      "metadata_status": "partial"
+    },
+    {
+      "source_id": "synthetic-secondary",
+      "doi": "not_reported",
+      "title": "Synthetic example 2",
+      "authors": [
+        "Example author 2"
+      ],
+      "license": "CC0-1.0 (author-created synthetic text)",
+      "sha256": "e0fd011b41f1710048fe0b06400f731d17ca1a5ea715c454e2b82f3548d8c8c5",
+      "declared_sha256": "e0fd011b41f1710048fe0b06400f731d17ca1a5ea715c454e2b82f3548d8c8c5",
+      "hash_scope": "secondary-material.json",
+      "hash_verification": "verified",
+      "hash_checks": [
+        {
+          "scope": "secondary-material.json",
+          "declared_sha256": "e0fd011b41f1710048fe0b06400f731d17ca1a5ea715c454e2b82f3548d8c8c5",
+          "computed_sha256": "e0fd011b41f1710048fe0b06400f731d17ca1a5ea715c454e2b82f3548d8c8c5",
+          "verification": "verified"
+        }
+      ],
+      "files": [
+        "secondary-material.json"
+      ],
+      "stage": "secondary",
+      "metadata_status": "partial"
+    }
+  ],
+  "paragraphs": 8,
+  "uncertainty": [
+    "doi not reported for source synthetic-primary.",
+    "doi not reported for source synthetic-secondary."
+  ],
+  "output_contract": {
+    "type": "object",
+    "required": [
+      "case_id",
+      "status",
+      "nodes",
+      "edges",
+      "evidence",
+      "uncertainty",
+      "change_records"
+    ],
+    "properties": {
+      "case_id": {
+        "type": "string"
+      },
+      "status": {
+        "type": "string"
+      },
+      "nodes": {
+        "type": "array"
+      },
+      "edges": {
+        "type": "array"
+      },
+      "evidence": {
+        "type": "array"
+      },
+      "uncertainty": {
+        "type": "array"
+      },
+      "change_records": {
+        "type": "array"
+      }
+    }
+  },
+  "next": "Read reading_packet.md; apply one evidence-checked primary batch, then secondary batch."
+}
+
+{"command": ["$AUTHOR_HOME\\anaconda3\\python.exe", "-B", "$AUTHOR_WORKSPACE\\submission\\scripts\\kg.py", "apply", "--batch", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\primary.json", "--output", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\output"], "started_utc": "2026-11-28T07:15:14.004104+00:00", "finished_utc": "2026-11-28T07:15:14.185096+00:00", "exit_code": 0}
+{
+  "status": "accepted",
+  "change": {
+    "stage": "primary",
+    "source_id": "synthetic-primary",
+    "batch_sha256": "53260faa00d4b8c1a08cb7ee23c138c926baad12aa9c1b674344d8b65c78496a",
+    "added_nodes": 10,
+    "candidate_nodes": 10,
+    "added_edges": 7,
+    "merged_groups": 0,
+    "kept_separate": 0,
+    "unresolved": 0,
+    "added_conflicts": 0,
+    "timestamp": "2026-11-28T07:15:14.143500+00:00"
+  },
+  "key_to_id": {
+    "method": "n_08052d5413088d4aed81",
+    "run": "n_2f5dd233504c8992b4d2",
+    "sample": "n_47adfa296abbdda6a7a7",
+    "copper": "n_b145e657fd6045a48a41",
+    "metric": "n_88bd3f282665872612be",
+    "dataset": "n_738650ba5119de8963e6",
+    "condition": "n_a2bab1e6f956a0051f80",
+    "ambiguous": "n_c06e2b81114d6a9eb119",
+    "alternative": "n_6a301a23099159ce8437",
+    "finding": "n_524f11d1b063e55c73c5"
+  }
+}
+
+{"command": ["$AUTHOR_HOME\\anaconda3\\python.exe", "-B", "$AUTHOR_WORKSPACE\\submission\\scripts\\kg.py", "apply", "--batch", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\secondary.json", "--output", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\output"], "started_utc": "2026-11-28T07:15:14.191669+00:00", "finished_utc": "2026-11-28T07:15:14.370251+00:00", "exit_code": 0}
+{
+  "status": "accepted",
+  "change": {
+    "stage": "secondary",
+    "source_id": "synthetic-secondary",
+    "batch_sha256": "9caa44ab28ed1c57705d05c1fb66c59100c711be9bb81d81647aacd43bd97ff9",
+    "added_nodes": 8,
+    "candidate_nodes": 10,
+    "added_edges": 7,
+    "merged_groups": 2,
+    "kept_separate": 2,
+    "unresolved": 1,
+    "added_conflicts": 3,
+    "timestamp": "2026-11-28T07:15:14.322265+00:00"
+  },
+  "key_to_id": {
+    "method": "n_08052d5413088d4aed81",
+    "run": "n_5068c2181360ebd9bfb8",
+    "sample": "n_9b18cb7e9ba21a026e21",
+    "copper": "n_b145e657fd6045a48a41",
+    "metric": "n_d9cacc2a36f21f7f0e35",
+    "dataset": "n_e33271d4fc18a83d37e4",
+    "condition": "n_88a55319622e309ba107",
+    "ambiguous": "n_b1db3714cb7b8118c462",
+    "alternative": "n_6aeaa58cdea360c5c871",
+    "finding": "n_427344b6ba28f4e43913"
+  }
+}
+
+{"command": ["$AUTHOR_HOME\\anaconda3\\python.exe", "-B", "$AUTHOR_WORKSPACE\\submission\\scripts\\kg.py", "apply", "--batch", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\secondary.json", "--output", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\output"], "started_utc": "2026-11-28T07:15:14.370788+00:00", "finished_utc": "2026-11-28T07:15:14.501579+00:00", "exit_code": 0}
+{
+  "status": "unchanged",
+  "batch_sha256": "9caa44ab28ed1c57705d05c1fb66c59100c711be9bb81d81647aacd43bd97ff9"
+}
+
+{"command": ["$AUTHOR_HOME\\anaconda3\\python.exe", "-B", "$AUTHOR_WORKSPACE\\submission\\scripts\\kg.py", "query", "--spec", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\q1.json", "--output", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\output"], "started_utc": "2026-11-28T07:15:14.503151+00:00", "finished_utc": "2026-11-28T07:15:14.762098+00:00", "exit_code": 0}
+{
+  "query": {
+    "query_id": "q1",
+    "question": "Which methods, samples, metrics and temperatures belong to each paper?",
+    "mode": "compare"
+  },
+  "status": "answered",
+  "answer": {
+    "synthetic-primary": {
+      "nodes": [
+        "n_08052d5413088d4aed81",
+        "n_2f5dd233504c8992b4d2",
+        "n_47adfa296abbdda6a7a7",
+        "n_b145e657fd6045a48a41",
+        "n_88bd3f282665872612be",
+        "n_738650ba5119de8963e6",
+        "n_a2bab1e6f956a0051f80",
+        "n_c06e2b81114d6a9eb119",
+        "n_6a301a23099159ce8437"
+      ],
+      "relations": [
+        {
+          "edge_id": "e_97b824da82c50cd3d935",
+          "subject": "n_2f5dd233504c8992b4d2",
+          "relation": "instance_of",
+          "object": "n_08052d5413088d4aed81",
+          "qualifiers": {
+            "conditions": "not_reported"
+          },
+          "evidence_strength": "direct",
+          "attribution": "self"
+        },
+        {
+          "edge_id": "e_cceb9d1b4d6177b3d214",
+          "subject": "n_2f5dd233504c8992b4d2",
+          "relation": "uses",
+          "object": "n_47adfa296abbdda6a7a7",
+          "qualifiers": {
+            "temperature": "20 C"
+          },
+          "evidence_strength": "direct",
+          "attribution": "self"
+        },
+        {
+          "edge_id": "e_202d698a3d35724e4e1e",
+          "subject": "n_2f5dd233504c8992b4d2",
+          "relation": "uses",
+          "object": "n_a2bab1e6f956a0051f80",
+          "qualifiers": {
+            "conditions": "not_reported"
+          },
+          "evidence_strength": "direct",
+          "attribution": "self"
+        },
+        {
+          "edge_id": "e_88bd3f282665872612be",
+          "subject": "n_2f5dd233504c8992b4d2",
+          "relation": "measured_by",
+          "object": "n_88bd3f282665872612be",
+          "qualifiers": {
+            "definition": "absolute units"
+          },
+          "evidence_strength": "direct",
+          "attribution": "self"
+        },
+        {
+          "edge_id": "e_738650ba5119de8963e6",
+          "subject": "n_2f5dd233504c8992b4d2",
+          "relation": "evaluated_on",
+          "object": "n_738650ba5119de8963e6",
+          "qualifiers": {
+            "conditions": "not_reported"
+          },
+          "evidence_strength": "direct",
+          "attribution": "self"
+        },
+        {
+          "edge_id": "e_524f11d1b063e55c73c5",
+          "subject": "n_2f5dd233504c8992b4d2",
+          "relation": "produces",
+          "object": "n_524f11d1b063e55c73c5",
+          "qualifiers": {
+            "conditions": "not_reported"
+          },
+          "evidence_strength": "direct",
+          "attribution": "self"
+        },
+        {
+          "edge_id": "e_9abbf815b7e49f39f3ad",
+          "subject": "n_6a301a23099159ce8437",
+          "relation": "co_occurs_with",
+          "object": "n_08052d5413088d4aed81",
+          "qualifiers": {
+            "conditions": "not_reported"
+          },
+          "evidence_strength": "none",
+          "attribution": "self"
+        }
+      ]
+    },
+    "synthetic-secondary": {
+      "nodes": [
+        "n_08052d5413088d4aed81",
+        "n_b145e657fd6045a48a41",
+        "n_5068c2181360ebd9bfb8",
+        "n_9b18cb7e9ba21a026e21",
+        "n_d9cacc2a36f21f7f0e35",
+        "n_e33271d4fc18a83d37e4",
+        "n_88a55319622e309ba107",
+        "n_b1db3714cb7b8118c462",
+        "n_6aeaa58cdea360c5c871"
+      ],
+      "relations": [
+        {
+          "edge_id": "e_d01e3d6432c7e9e8c178",
+          "subject": "n_5068c2181360ebd9bfb8",
+          "relation": "instance_of",
+          "object": "n_08052d5413088d4aed81",
+          "qualifiers": {
+            "conditions": "not_reported"
+          },
+          "evidence_strength": "direct",
+          "attribution": "self"
+        },
+        {
+          "edge_id": "e_96e016486ec5cae56ba4",
+          "subject": "n_5068c2181360ebd9bfb8",
+          "relation": "uses",
+          "object": "n_9b18cb7e9ba21a026e21",
+          "qualifiers": {
+            "temperature": "40 C"
+          },
+          "evidence_strength": "direct",
+          "attribution": "self"
+        },
+        {
+          "edge_id": "e_c2f6dc8ea62740a17bc6",
+          "subject": "n_5068c2181360ebd9bfb8",
+          "relation": "uses",
+          "object": "n_88a55319622e309ba107",
+          "qualifiers": {
+            "conditions": "not_reported"
+          },
+          "evidence_strength": "direct",
+          "attribution": "self"
+        },
+        {
+          "edge_id": "e_d9cacc2a36f21f7f0e35",
+          "subject": "n_5068c2181360ebd9bfb8",
+          "relation": "measured_by",
+          "object": "n_d9cacc2a36f21f7f0e35",
+          "qualifiers": {
+            "definition": "range normalized"
+          },
+          "evidence_strength": "direct",
+          "attribution": "self"
+        },
+        {
+          "edge_id": "e_e33271d4fc18a83d37e4",
+          "subject": "n_5068c2181360ebd9bfb8",
+          "relation": "evaluated_on",
+          "object": "n_e33271d4fc18a83d37e4",
+          "qualifiers": {
+            "conditions": "not_reported"
+          },
+          "evidence_strength": "direct",
+          "attribution": "self"
+        },
+        {
+          "edge_id": "e_427344b6ba28f4e43913",
+          "subject": "n_5068c2181360ebd9bfb8",
+          "relation": "produces",
+          "object": "n_427344b6ba28f4e43913",
+          "qualifiers": {
+            "conditions": "not_reported"
+          },
+          "evidence_strength": "direct",
+          "attribution": "self"
+        },
+        {
+          "edge_id": "e_efbead7bbb99be2cd694",
+          "subject": "n_6aeaa58cdea360c5c871",
+          "relation": "outperforms",
+          "object": "n_08052d5413088d4aed81",
+          "qualifiers": {
+            "conditions": "not_reported"
+          },
+          "evidence_strength": "cited",
+          "attribution": "cited"
+        }
+      ]
+    }
+  },
+  "missing_evidence": [],
+  "subgraph": {
+    "node_ids": [
+      "n_08052d5413088d4aed81",
+      "n_2f5dd233504c8992b4d2",
+      "n_427344b6ba28f4e43913",
+      "n_47adfa296abbdda6a7a7",
+      "n_5068c2181360ebd9bfb8",
+      "n_524f11d1b063e55c73c5",
+      "n_6a301a23099159ce8437",
+      "n_6aeaa58cdea360c5c871",
+      "n_738650ba5119de8963e6",
+      "n_88a55319622e309ba107",
+      "n_88bd3f282665872612be",
+      "n_9b18cb7e9ba21a026e21",
+      "n_a2bab1e6f956a0051f80",
+      "n_b145e657fd6045a48a41",
+      "n_b1db3714cb7b8118c462",
+      "n_c06e2b81114d6a9eb119",
+      "n_d9cacc2a36f21f7f0e35",
+      "n_e33271d4fc18a83d37e4"
+    ],
+    "edge_ids": [
+      "e_97b824da82c50cd3d935",
+      "e_cceb9d1b4d6177b3d214",
+      "e_202d698a3d35724e4e1e",
+      "e_88bd3f282665872612be",
+      "e_738650ba5119de8963e6",
+      "e_524f11d1b063e55c73c5",
+      "e_9abbf815b7e49f39f3ad",
+      "e_d01e3d6432c7e9e8c178",
+      "e_96e016486ec5cae56ba4",
+      "e_c2f6dc8ea62740a17bc6",
+      "e_d9cacc2a36f21f7f0e35",
+      "e_e33271d4fc18a83d37e4",
+      "e_427344b6ba28f4e43913",
+      "e_efbead7bbb99be2cd694"
+    ]
+  },
+  "evidence": [
+    {
+      "record_id": "p_ef64b0da78cf38d3af03",
+      "target_kind": "node",
+      "target_id": "n_08052d5413088d4aed81",
+      "source_id": "synthetic-primary",
+      "paragraph_id": "a1",
+      "quote": "We used pulse sampling (PS) on sample Q at 20 C."
+    },
+    {
+      "record_id": "p_f333869d373400b00d22",
+      "target_kind": "node",
+      "target_id": "n_08052d5413088d4aed81",
+      "source_id": "synthetic-secondary",
+      "paragraph_id": "b1",
+      "quote": "We used pulse sampling (PS) on sample Q at 40 C."
+    },
+    {
+      "record_id": "p_238f91f34f44cd7ec57d",
+      "target_kind": "node",
+      "target_id": "n_2f5dd233504c8992b4d2",
+      "source_id": "synthetic-primary",
+      "paragraph_id": "a1",
+      "quote": "We used pulse sampling (PS) on sample Q at 20 C."
+    },
+    {
+      "record_id": "p_8f562a198b87adfa7118",
+      "target_kind": "node",
+      "target_id": "n_427344b6ba28f4e43913",
+      "source_id": "synthetic-secondary",
+      "paragraph_id": "b2",
+      "quote": "For pulse sampling, mean absolute error (MAE) on set B was normalized to the range; the sample Q material was copper."
+    },
+    {
+      "record_id": "p_55794076f15d99cb44f7",
+      "target_kind": "node",
+      "target_id": "n_47adfa296abbdda6a7a7",
+      "source_id": "synthetic-primary",
+      "paragraph_id": "a1",
+      "quote": "We used pulse sampling (PS) on sample Q at 20 C."
+    },
+    {
+      "record_id": "p_8bb572c89a3d0c835c0a",
+      "target_kind": "node",
+      "target_id": "n_5068c2181360ebd9bfb8",
+      "source_id": "synthetic-secondary",
+      "paragraph_id": "b1",
+      "quote": "We used pulse sampling (PS) on sample Q at 40 C."
+    },
+    {
+      "record_id": "p_a10c6f377523d12d39ed",
+      "target_kind": "node",
+      "target_id": "n_524f11d1b063e55c73c5",
+      "source_id": "synthetic-primary",
+      "paragraph_id": "a2",
+      "quote": "For pulse sampling, mean absolute error (MAE) on set A was 2 units; the sample Q material was copper."
+    },
+    {
+      "record_id": "p_8b7d4795edc181ef5e3a",
+      "target_kind": "node",
+      "target_id": "n_6a301a23099159ce8437",
+      "source_id": "synthetic-primary",
+      "paragraph_id": "a4",
+      "quote": "We discussed pulse fitting and pulse sampling together but made no performance comparison."
+    },
+    {
+      "record_id": "p_f503687abc418c10addb",
+      "target_kind": "node",
+      "target_id": "n_6aeaa58cdea360c5c871",
+      "source_id": "synthetic-secondary",
+      "paragraph_id": "b4",
+      "quote": "Rao reported that pulse fitting outperforms pulse sampling; we did not test that claim."
+    },
+    {
+      "record_id": "p_2bbbc6fac66e39aa10ef",
+      "target_kind": "node",
+      "target_id": "n_738650ba5119de8963e6",
+      "source_id": "synthetic-primary",
+      "paragraph_id": "a2",
+      "quote": "For pulse sampling, mean absolute error (MAE) on set A was 2 units; the sample Q material was copper."
+    },
+    {
+      "record_id": "p_1cc8d70fc2c21fb55485",
+      "target_kind": "node",
+      "target_id": "n_88a55319622e309ba107",
+      "source_id": "synthetic-secondary",
+      "paragraph_id": "b1",
+      "quote": "We used pulse sampling (PS) on sample Q at 40 C."
+    },
+    {
+      "record_id": "p_1499c216230a33f06145",
+      "target_kind": "node",
+      "target_id": "n_88bd3f282665872612be",
+      "source_id": "synthetic-primary",
+      "paragraph_id": "a2",
+      "quote": "For pulse sampling, mean absolute error (MAE) on set A was 2 units; the sample Q material was copper."
+    },
+    {
+      "record_id": "p_b54e3d7e5156633ee07c",
+      "target_kind": "node",
+      "target_id": "n_9b18cb7e9ba21a026e21",
+      "source_id": "synthetic-secondary",
+      "paragraph_id": "b1",
+      "quote": "We used pulse sampling (PS) on sample Q at 40 C."
+    },
+    {
+      "record_id": "p_14bc7cf6c101c49dddff",
+      "target_kind": "node",
+      "target_id": "n_a2bab1e6f956a0051f80",
+      "source_id": "synthetic-primary",
+      "paragraph_id": "a1",
+      "quote": "We used pulse sampling (PS) on sample Q at 20 C."
+    },
+    {
+      "record_id": "p_feb34ef34f24891be59f",
+      "target_kind": "node",
+      "target_id": "n_b145e657fd6045a48a41",
+      "source_id": "synthetic-primary",
+      "paragraph_id": "a2",
+      "quote": "For pulse sampling, mean absolute error (MAE) on set A was 2 units; the sample Q material was copper."
+    },
+    {
+      "record_id": "p_44d3c7a8890e9e73017d",
+      "target_kind": "node",
+      "target_id": "n_b145e657fd6045a48a41",
+      "source_id": "synthetic-secondary",
+      "paragraph_id": "b2",
+      "quote": "For pulse sampling, mean absolute error (MAE) on set B was normalized to the range; the sample Q material was copper."
+    },
+    {
+      "record_id": "p_991b15b67b7ba70e52a0",
+      "target_kind": "node",
+      "target_id": "n_b1db3714cb7b8118c462",
+      "source_id": "synthetic-secondary",
+      "paragraph_id": "b3",
+      "quote": "AP was used for preprocessing; its expansion was not reported."
+    },
+    {
+      "record_id": "p_f7fcfd17285c6fe48221",
+      "target_kind": "node",
+      "target_id": "n_c06e2b81114d6a9eb119",
+      "source_id": "synthetic-primary",
+      "paragraph_id": "a3",
+      "quote": "AP was used for preprocessing; its expansion was not reported."
+    },
+    {
+      "record_id": "p_724adaa260f79f274443",
+      "target_kind": "node",
+      "target_id": "n_d9cacc2a36f21f7f0e35",
+      "source_id": "synthetic-secondary",
+      "paragraph_id": "b2",
+      "quote": "For pulse sampling, mean absolute error (MAE) on set B was normalized to the range; the sample Q material was copper."
+    },
+    {
+      "record_id": "p_0d9236997bc191c064da",
+      "target_kind": "node",
+      "target_id": "n_e33271d4fc18a83d37e4",
+      "source_id": "synthetic-secondary",
+      "paragraph_id": "b2",
+      "quote": "For pulse sampling, mean absolute error (MAE) on set B was normalized to the range; the sample Q material was copper."
+    },
+    {
+      "record_id": "p_7ef026b48c0671964b03",
+      "target_kind": "edge",
+      "target_id": "e_97b824da82c50cd3d935",
+      "source_id": "synthetic-primary",
+      "paragraph_id": "a1",
+      "quote": "We used pulse sampling (PS) on sample Q at 20 C."
+    },
+    {
+      "record_id": "p_5ccbdef526f6fdfbe214",
+      "target_kind": "edge",
+      "target_id": "e_cceb9d1b4d6177b3d214",
+      "source_id": "synthetic-primary",
+      "paragraph_id": "a1",
+      "quote": "We used pulse sampling (PS) on sample Q at 20 C."
+    },
+    {
+      "record_id": "p_4cf5270105d29d244ae6",
+      "target_kind": "edge",
+      "target_id": "e_202d698a3d35724e4e1e",
+      "source_id": "synthetic-primary",
+      "paragraph_id": "a1",
+      "quote": "We used pulse sampling (PS) on sample Q at 20 C."
+    },
+    {
+      "record_id": "p_076d7294fb2eec5737d9",
+      "target_kind": "edge",
+      "target_id": "e_88bd3f282665872612be",
+      "source_id": "synthetic-primary",
+      "paragraph_id": "a2",
+      "quote": "For pulse sampling, mean absolute error (MAE) on set A was 2 units; the sample Q material was copper."
+    },
+    {
+      "record_id": "p_84500f529dedca4de20e",
+      "target_kind": "edge",
+      "target_id": "e_738650ba5119de8963e6",
+      "source_id": "synthetic-primary",
+      "paragraph_id": "a2",
+      "quote": "For pulse sampling, mean absolute error (MAE) on set A was 2 units; the sample Q material was copper."
+    },
+    {
+      "record_id": "p_e380ab2c1d38513f3ef7",
+      "target_kind": "edge",
+      "target_id": "e_524f11d1b063e55c73c5",
+      "source_id": "synthetic-primary",
+      "paragraph_id": "a2",
+      "quote": "For pulse sampling, mean absolute error (MAE) on set A was 2 units; the sample Q material was copper."
+    },
+    {
+      "record_id": "p_53cc2b2a6e85837396aa",
+      "target_kind": "edge",
+      "target_id": "e_9abbf815b7e49f39f3ad",
+      "source_id": "synthetic-primary",
+      "paragraph_id": "a4",
+      "quote": "We discussed pulse fitting and pulse sampling together but made no performance comparison."
+    },
+    {
+      "record_id": "p_0f6f03f04dafeaaf36ff",
+      "target_kind": "edge",
+      "target_id": "e_d01e3d6432c7e9e8c178",
+      "source_id": "synthetic-secondary",
+      "paragraph_id": "b1",
+      "quote": "We used pulse sampling (PS) on sample Q at 40 C."
+    },
+    {
+      "record_id": "p_d25022d8cf452b87c93b",
+      "target_kind": "edge",
+      "target_id": "e_96e016486ec5cae56ba4",
+      "source_id": "synthetic-secondary",
+      "paragraph_id": "b1",
+      "quote": "We used pulse sampling (PS) on sample Q at 40 C."
+    },
+    {
+      "record_id": "p_11eb42f5604d34d555dd",
+      "target_kind": "edge",
+      "target_id": "e_c2f6dc8ea62740a17bc6",
+      "source_id": "synthetic-secondary",
+      "paragraph_id": "b1",
+      "quote": "We used pulse sampling (PS) on sample Q at 40 C."
+    },
+    {
+      "record_id": "p_19e7e750c66e7b28ed6d",
+      "target_kind": "edge",
+      "target_id": "e_d9cacc2a36f21f7f0e35",
+      "source_id": "synthetic-secondary",
+      "paragraph_id": "b2",
+      "quote": "For pulse sampling, mean absolute error (MAE) on set B was normalized to the range; the sample Q material was copper."
+    },
+    {
+      "record_id": "p_d63418f3de720decaa39",
+      "target_kind": "edge",
+      "target_id": "e_e33271d4fc18a83d37e4",
+      "source_id": "synthetic-secondary",
+      "paragraph_id": "b2",
+      "quote": "For pulse sampling, mean absolute error (MAE) on set B was normalized to the range; the sample Q material was copper."
+    },
+    {
+      "record_id": "p_2eb9eedc1089a47cc095",
+      "target_kind": "edge",
+      "target_id": "e_427344b6ba28f4e43913",
+      "source_id": "synthetic-secondary",
+      "paragraph_id": "b2",
+      "quote": "For pulse sampling, mean absolute error (MAE) on set B was normalized to the range; the sample Q material was copper."
+    },
+    {
+      "record_id": "p_c3b3e6d6626bbddc6a18",
+      "target_kind": "edge",
+      "target_id": "e_efbead7bbb99be2cd694",
+      "source_id": "synthetic-secondary",
+      "paragraph_id": "b4",
+      "quote": "Rao reported that pulse fitting outperforms pulse sampling; we did not test that claim."
+    }
+  ]
+}
+
+{"command": ["$AUTHOR_HOME\\anaconda3\\python.exe", "-B", "$AUTHOR_WORKSPACE\\submission\\scripts\\kg.py", "query", "--spec", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\q2.json", "--output", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\output"], "started_utc": "2026-11-28T07:15:14.764078+00:00", "finished_utc": "2026-11-28T07:15:15.069181+00:00", "exit_code": 0}
+{
+  "query": {
+    "query_id": "q2",
+    "question": "Which exact paragraph supports the primary finding?",
+    "mode": "trace",
+    "target_id": "n_524f11d1b063e55c73c5"
+  },
+  "status": "answered",
+  "answer": {
+    "target_id": "n_524f11d1b063e55c73c5",
+    "claims": [
+      {
+        "edge_id": "e_524f11d1b063e55c73c5",
+        "claim_text": "For pulse sampling, mean absolute error (MAE) on set A was 2 units; the sample Q material was copper.",
+        "attribution": "self",
+        "evidence_strength": "direct",
+        "qualifiers": {
+          "conditions": "not_reported"
+        }
+      }
+    ]
+  },
+  "missing_evidence": [],
+  "subgraph": {
+    "node_ids": [
+      "n_2f5dd233504c8992b4d2",
+      "n_524f11d1b063e55c73c5"
+    ],
+    "edge_ids": [
+      "e_524f11d1b063e55c73c5"
+    ]
+  },
+  "evidence": [
+    {
+      "record_id": "p_238f91f34f44cd7ec57d",
+      "target_kind": "node",
+      "target_id": "n_2f5dd233504c8992b4d2",
+      "source_id": "synthetic-primary",
+      "paragraph_id": "a1",
+      "quote": "We used pulse sampling (PS) on sample Q at 20 C."
+    },
+    {
+      "record_id": "p_a10c6f377523d12d39ed",
+      "target_kind": "node",
+      "target_id": "n_524f11d1b063e55c73c5",
+      "source_id": "synthetic-primary",
+      "paragraph_id": "a2",
+      "quote": "For pulse sampling, mean absolute error (MAE) on set A was 2 units; the sample Q material was copper."
+    },
+    {
+      "record_id": "p_e380ab2c1d38513f3ef7",
+      "target_kind": "edge",
+      "target_id": "e_524f11d1b063e55c73c5",
+      "source_id": "synthetic-primary",
+      "paragraph_id": "a2",
+      "quote": "For pulse sampling, mean absolute error (MAE) on set A was 2 units; the sample Q material was copper."
+    }
+  ]
+}
+
+{"command": ["$AUTHOR_HOME\\anaconda3\\python.exe", "-B", "$AUTHOR_WORKSPACE\\submission\\scripts\\kg.py", "query", "--spec", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\q3.json", "--output", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\output"], "started_utc": "2026-11-28T07:15:15.071158+00:00", "finished_utc": "2026-11-28T07:15:15.349332+00:00", "exit_code": 0}
+{
+  "query": {
+    "query_id": "q3",
+    "question": "Does pulse fitting outperform pulse sampling in the primary study?",
+    "mode": "relation",
+    "subject": "n_6a301a23099159ce8437",
+    "relation": "outperforms",
+    "object": "n_08052d5413088d4aed81"
+  },
+  "status": "undetermined",
+  "answer": {
+    "requested_relation": {
+      "subject": "n_6a301a23099159ce8437",
+      "relation": "outperforms",
+      "object": "n_08052d5413088d4aed81",
+      "qualifiers": {}
+    },
+    "direct_edges": [],
+    "candidate_edges": [
+      "e_9abbf815b7e49f39f3ad"
+    ]
+  },
+  "missing_evidence": [
+    "No direct author-attributed statement establishes this directed relation under the requested qualifiers.",
+    "Need a paragraph that states the relation and identifies both objects and applicable conditions; co-occurrence, cited work, inference or missing extraction cannot establish it."
+  ],
+  "subgraph": {
+    "node_ids": [
+      "n_08052d5413088d4aed81",
+      "n_6a301a23099159ce8437"
+    ],
+    "edge_ids": [
+      "e_9abbf815b7e49f39f3ad"
+    ]
+  },
+  "evidence": [
+    {
+      "record_id": "p_ef64b0da78cf38d3af03",
+      "target_kind": "node",
+      "target_id": "n_08052d5413088d4aed81",
+      "source_id": "synthetic-primary",
+      "paragraph_id": "a1",
+      "quote": "We used pulse sampling (PS) on sample Q at 20 C."
+    },
+    {
+      "record_id": "p_f333869d373400b00d22",
+      "target_kind": "node",
+      "target_id": "n_08052d5413088d4aed81",
+      "source_id": "synthetic-secondary",
+      "paragraph_id": "b1",
+      "quote": "We used pulse sampling (PS) on sample Q at 40 C."
+    },
+    {
+      "record_id": "p_8b7d4795edc181ef5e3a",
+      "target_kind": "node",
+      "target_id": "n_6a301a23099159ce8437",
+      "source_id": "synthetic-primary",
+      "paragraph_id": "a4",
+      "quote": "We discussed pulse fitting and pulse sampling together but made no performance comparison."
+    },
+    {
+      "record_id": "p_53cc2b2a6e85837396aa",
+      "target_kind": "edge",
+      "target_id": "e_9abbf815b7e49f39f3ad",
+      "source_id": "synthetic-primary",
+      "paragraph_id": "a4",
+      "quote": "We discussed pulse fitting and pulse sampling together but made no performance comparison."
+    }
+  ]
+}
+
+{"command": ["$AUTHOR_HOME\\anaconda3\\python.exe", "-B", "$AUTHOR_WORKSPACE\\submission\\scripts\\kg.py", "finalize", "--output", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\output"], "started_utc": "2026-11-28T07:15:15.350339+00:00", "finished_utc": "2026-11-28T07:15:15.730694+00:00", "exit_code": 0}
+{
+  "status": "partial",
+  "valid": true,
+  "counts": {
+    "nodes": 18,
+    "edges": 14,
+    "sources": 2,
+    "reviewed_paragraphs": 8,
+    "total_paragraphs": 8,
+    "paragraph_review_rate": 1.0,
+    "merges": 2,
+    "kept_separate": 2,
+    "unresolved": 1,
+    "conflicts": 3,
+    "queries_executed": 3,
+    "queries_answered": 2,
+    "source_count": 2,
+    "paragraph_count": 8,
+    "node_count": 18,
+    "edge_count": 14,
+    "provenance_count": 34,
+    "evidence_binding_rate": {
+      "bound_targets": 32,
+      "total_targets": 32,
+      "fraction": 1.0
+    },
+    "node_type_counts": {
+      "Researcher": 0,
+      "Material": 3,
+      "Method": 7,
+      "Task": 0,
+      "Metric": 2,
+      "Finding": 2,
+      "Dataset": 2,
+      "Condition": 2,
+      "Venue": 0
+    },
+    "node_type_coverage": {
+      "present": 6,
+      "total": 9,
+      "fraction": 0.6666666666666666
+    },
+    "node_layer_counts": {
+      "concept": 8,
+      "instance": 10
+    },
+    "relation_type_counts": {
+      "uses": 4,
+      "evaluated_on": 2,
+      "outperforms": 1,
+      "supports": 0,
+      "contradicts": 0,
+      "is_a": 0,
+      "instance_of": 2,
+      "part_of": 0,
+      "measured_by": 2,
+      "produces": 2,
+      "co_occurs_with": 1
+    },
+    "relation_type_coverage": {
+      "present": 7,
+      "total": 11,
+      "fraction": 0.6363636363636364
+    },
+    "merge_decision_counts": {
+      "merge": 2,
+      "keep_separate": 2,
+      "unresolved": 1
+    },
+    "source_coverage": {
+      "used": 2,
+      "total": 2,
+      "fraction": 1.0
+    },
+    "quote_rate": {
+      "valid": 92,
+      "checked": 92,
+      "fraction": 1.0
+    },
+    "graph_sha256": "2fee46afd93c11f77a349ce151786ab108aafed37a233b80666ff7ce87f584b3"
+  },
+  "errors": [],
+  "output": "C:\\Users\\sxw\\Documents\\ChatGPT\\Bo-Challenge\\reading15\\authoring\\runs\\final01\\output"
+}
+
+{"command": ["$AUTHOR_HOME\\anaconda3\\python.exe", "-B", "$AUTHOR_WORKSPACE\\submission\\scripts\\kg.py", "validate", "--output", "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\output"], "started_utc": "2026-11-28T07:15:15.731679+00:00", "finished_utc": "2026-11-28T07:15:15.868691+00:00", "exit_code": 0}
+{
+  "valid": true,
+  "errors": [],
+  "warnings": [
+    "synthetic-primary: SHA-256 is declared without a packaged path; hash could not be verified",
+    "synthetic-secondary: SHA-256 is declared without a packaged path; hash could not be verified"
+  ],
+  "metrics": {
+    "source_count": 2,
+    "paragraph_count": 8,
+    "node_count": 18,
+    "edge_count": 14,
+    "provenance_count": 34,
+    "evidence_binding_rate": {
+      "bound_targets": 32,
+      "total_targets": 32,
+      "fraction": 1.0
+    },
+    "node_type_counts": {
+      "Researcher": 0,
+      "Material": 3,
+      "Method": 7,
+      "Task": 0,
+      "Metric": 2,
+      "Finding": 2,
+      "Dataset": 2,
+      "Condition": 2,
+      "Venue": 0
+    },
+    "node_type_coverage": {
+      "present": 6,
+      "total": 9,
+      "fraction": 0.6666666666666666
+    },
+    "node_layer_counts": {
+      "concept": 8,
+      "instance": 10
+    },
+    "relation_type_counts": {
+      "uses": 4,
+      "evaluated_on": 2,
+      "outperforms": 1,
+      "supports": 0,
+      "contradicts": 0,
+      "is_a": 0,
+      "instance_of": 2,
+      "part_of": 0,
+      "measured_by": 2,
+      "produces": 2,
+      "co_occurs_with": 1
+    },
+    "relation_type_coverage": {
+      "present": 7,
+      "total": 11,
+      "fraction": 0.6363636363636364
+    },
+    "merge_decision_counts": {
+      "merge": 2,
+      "keep_separate": 2,
+      "unresolved": 1
+    },
+    "source_coverage": {
+      "used": 2,
+      "total": 2,
+      "fraction": 1.0
+    },
+    "quote_rate": {
+      "valid": 92,
+      "checked": 92,
+      "fraction": 1.0
+    },
+    "graph_sha256": "2fee46afd93c11f77a349ce151786ab108aafed37a233b80666ff7ce87f584b3"
+  }
+}
+
