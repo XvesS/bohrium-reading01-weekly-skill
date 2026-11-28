@@ -1,0 +1,107 @@
+{
+  "scope": "Actual assistant visual inspection of author example PDF source renders and sampled crops; not official evaluation",
+  "recorded_at": "2026-11-28T05:25:48.949672+00:00",
+  "source_sha256": "d323d333721fe62e4852582e01dda1f5f8185a7b6ca1329f6a9d668ab2b9d025",
+  "source_pages_reviewed": [
+    1,
+    2
+  ],
+  "bbox_samples": [
+    {
+      "block_id": "d001-p0002-b0010",
+      "page": 2,
+      "bbox": [
+        488.0,
+        14.053,
+        523.85,
+        21.553
+      ],
+      "outcome": "pass",
+      "observation": "Rendered crop visibly matches the extracted text and stated source region"
+    },
+    {
+      "block_id": "d001-p0002-b0012",
+      "page": 2,
+      "bbox": [
+        548.0,
+        758.449,
+        551.892,
+        765.449
+      ],
+      "outcome": "pass",
+      "observation": "Rendered crop visibly matches the extracted text and stated source region"
+    },
+    {
+      "block_id": "d001-p0001-b0005",
+      "page": 1,
+      "bbox": [
+        54.0,
+        132.863,
+        392.13,
+        154.863
+      ],
+      "outcome": "pass",
+      "observation": "Rendered crop visibly matches the extracted text and stated source region"
+    },
+    {
+      "block_id": "d001-p0001-b0013",
+      "page": 1,
+      "bbox": [
+        54.0,
+        14.053,
+        187.372,
+        21.553
+      ],
+      "outcome": "pass",
+      "observation": "Rendered crop visibly matches the extracted text and stated source region"
+    },
+    {
+      "block_id": "d001-p0001-b0002",
+      "page": 1,
+      "bbox": [
+        54.0,
+        71.673,
+        229.056,
+        82.173
+      ],
+      "outcome": "pass",
+      "observation": "Rendered crop visibly matches the extracted text and stated source region"
+    }
+  ],
+  "order_samples": [
+    {
+      "from": "d001-p0001-b0009",
+      "to": "d001-p0001-b0010",
+      "page_from": 1,
+      "page_to": 1,
+      "outcome": "pass",
+      "observation": "Confirmed left-column completion before right column, or the visible calibration/offset page continuation, using full source page renders"
+    },
+    {
+      "from": "d001-p0001-b0012",
+      "to": "d001-p0002-b0001",
+      "page_from": 1,
+      "page_to": 2,
+      "outcome": "pass",
+      "observation": "Confirmed left-column completion before right column, or the visible calibration/offset page continuation, using full source page renders"
+    },
+    {
+      "from": "d001-p0002-b0005",
+      "to": "d001-p0002-b0006",
+      "page_from": 2,
+      "page_to": 2,
+      "outcome": "pass",
+      "observation": "Confirmed left-column completion before right column, or the visible calibration/offset page continuation, using full source page renders"
+    }
+  ],
+  "independent_public_example_observation": {
+    "source": "https://arxiv.org/abs/1706.03762",
+    "five_crops_reviewed": true,
+    "limitations": [
+      "Rotated diagram labels do not form readable prose; retain rotated_text_unresolved",
+      "A private-use formula glyph is unreadable; do not repair by guessing"
+    ],
+    "claim": "Glyph retention alone does not establish semantic correctness"
+  },
+  "known_failure_fixed": "A right-column References heading was previously treated as spanning; gutter membership constraint and regression test now preserve left Discussion before the right column"
+}

@@ -1,0 +1,82 @@
+{
+  "arm_version": "1.1",
+  "paper": {
+    "title": "Reading01 scientific PDF parsing Skill",
+    "challenge_id": "product-arena-08-3027d350"
+  },
+  "entrypoint": "src/reproduce.py",
+  "environment": {
+    "dependencies": "README.md",
+    "python_version": "3.12.7",
+    "gpu_required": false
+  },
+  "expected_outputs": [
+    {
+      "name": "Actual author validation of parsing Skill",
+      "type": "data",
+      "produced_by": [
+        "author-validation"
+      ],
+      "comparison_method": "custom"
+    }
+  ],
+  "execution": {
+    "log_path": "execution/run.log",
+    "ran_at": "2026-11-28T05:30:17.119682+00:00",
+    "wall_time_s": 6.304253,
+    "ran_by": "agent:Codex",
+    "exit_code": 0,
+    "artifacts": [
+      {
+        "id": "author-validation",
+        "path": "execution/results/author_validation.json",
+        "type": "data",
+        "format": "json",
+        "checksum_sha256": "92197e9abc39a531af74c3ab3e1b6fef77becd0bdf59a2ed2b119698d9fcc28a"
+      },
+      {
+        "id": "layout-comparison",
+        "path": "execution/results/layout_comparison.json",
+        "type": "data",
+        "format": "json",
+        "checksum_sha256": "b1b424c1cba934130a14187e6ca91d5ba85067cf538bfaed497ccae33ace1473"
+      },
+      {
+        "id": "visual-review",
+        "path": "execution/results/visual_review.json",
+        "type": "data",
+        "format": "json",
+        "checksum_sha256": "687cf89069537aebbbca48e295017e7e0b8d1396f57fcaabe0ddd63e3fa3c4b0"
+      },
+      {
+        "id": "characterization",
+        "path": "characterization.json",
+        "type": "data",
+        "format": "json",
+        "checksum_sha256": "1280ebf5962d6290152340a7a2ed08dd56e0adef3d2ab3e80adbdee28b5f001d"
+      }
+    ]
+  },
+  "trace": "trace/trace.jsonl",
+  "characterization": {
+    "path": "characterization.json"
+  },
+  "skills_used": [
+    {
+      "skill_id": "weekly-skill",
+      "version": "1.0.0"
+    }
+  ],
+  "provenance": {
+    "created_by": "mixed",
+    "toolchain": "Codex, original Python scripts, installed PDF/OCR tools"
+  },
+  "handoff": {
+    "status": "partial",
+    "next_suggestion": "Install SKILL.md and run on platform-provided original cases; official evaluation pending",
+    "modality_notes": {
+      "execution": "Actual author-generated examples only; no formal test outputs are bundled",
+      "trace": "Program events plus explicitly filtered native author tool trace; no fabricated cost or model reasoning"
+    }
+  }
+}

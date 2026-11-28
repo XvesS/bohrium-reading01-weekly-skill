@@ -1,0 +1,49 @@
+=== AUTHOR EXAMPLE article_two_column ===
+2026-11-28T05:30:17.322097+00:00 observation Read actual input contract before document parsing
+2026-11-28T05:30:17.360390+00:00 tool_call Extracting PDF article_two_column.pdf
+2026-11-28T05:30:17.661942+00:00 tool_result Extracted 2 pages from d001
+2026-11-28T05:30:17.812960+00:00 observation Idempotence comparison True
+2026-11-28T05:30:18.136738+00:00 artifact Wrote result.json
+2026-11-28T05:30:18.142835+00:00 artifact Wrote parsed.json
+2026-11-28T05:30:18.143876+00:00 artifact Wrote characterization.json
+2026-11-28T05:30:18.149926+00:00 artifact Wrote execution/results/quality.json
+2026-11-28T05:30:18.151250+00:00 artifact Wrote execution/results/schema_validation.json
+2026-11-28T05:30:18.151250+00:00 observation Finished parsing with status success
+
+=== AUTHOR EXAMPLE table_and_equation ===
+2026-11-28T05:30:18.747153+00:00 observation Read actual input contract before document parsing
+2026-11-28T05:30:18.785967+00:00 tool_call Extracting PDF table_and_equation.pdf
+2026-11-28T05:30:18.980845+00:00 tool_result Extracted 1 pages from d001
+2026-11-28T05:30:19.020300+00:00 observation Idempotence comparison True
+2026-11-28T05:30:19.337212+00:00 artifact Wrote result.json
+2026-11-28T05:30:19.342832+00:00 artifact Wrote parsed.json
+2026-11-28T05:30:19.348680+00:00 artifact Wrote characterization.json
+2026-11-28T05:30:19.354756+00:00 artifact Wrote execution/results/quality.json
+2026-11-28T05:30:19.356764+00:00 artifact Wrote execution/results/schema_validation.json
+2026-11-28T05:30:19.357756+00:00 observation Finished parsing with status success
+
+=== AUTHOR EXAMPLE image_only ===
+2026-11-28T05:30:19.591397+00:00 observation Read actual input contract before document parsing
+2026-11-28T05:30:19.630630+00:00 tool_call Extracting PDF article_page1_image_only.pdf
+2026-11-28T05:30:21.032307+00:00 tool_result Extracted 1 pages from d001
+2026-11-28T05:30:22.224161+00:00 observation Idempotence comparison True
+2026-11-28T05:30:22.567964+00:00 artifact Wrote result.json
+2026-11-28T05:30:22.573836+00:00 artifact Wrote parsed.json
+2026-11-28T05:30:22.579344+00:00 artifact Wrote characterization.json
+2026-11-28T05:30:22.585432+00:00 artifact Wrote execution/results/quality.json
+2026-11-28T05:30:22.586422+00:00 artifact Wrote execution/results/schema_validation.json
+2026-11-28T05:30:22.586422+00:00 observation Finished parsing with status partial
+
+=== AUTHOR EXAMPLE encrypted ===
+2026-11-28T05:30:22.827066+00:00 observation Read actual input contract before document parsing
+2026-11-28T05:30:22.868241+00:00 tool_call Extracting PDF article_encrypted.pdf
+2026-11-28T05:30:23.044287+00:00 tool_result Extracted 0 pages from d001
+2026-11-28T05:30:23.050838+00:00 observation Idempotence comparison True
+2026-11-28T05:30:23.161584+00:00 artifact Wrote result.json
+2026-11-28T05:30:23.162575+00:00 artifact Wrote parsed.json
+2026-11-28T05:30:23.168125+00:00 artifact Wrote characterization.json
+2026-11-28T05:30:23.174285+00:00 artifact Wrote execution/results/quality.json
+2026-11-28T05:30:23.175254+00:00 artifact Wrote execution/results/schema_validation.json
+2026-11-28T05:30:23.175254+00:00 observation Finished parsing with status blocked
+
+2026-11-28T05:30:23.423935+00:00 Packaged measured author evidence

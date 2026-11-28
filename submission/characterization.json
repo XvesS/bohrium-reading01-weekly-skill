@@ -1,0 +1,295 @@
+{
+  "scope": "Author-generated examples, not formal input characterization",
+  "documents": [
+    {
+      "case_id": "article_two_column",
+      "documents": [
+        {
+          "document_id": "d001",
+          "page_count": 2,
+          "processed_page_count": 2,
+          "pages": [
+            {
+              "page": 1,
+              "width": 612.0,
+              "height": 792.0,
+              "columns": 2,
+              "gutters": [
+                {
+                  "x": 288.288,
+                  "gap": [
+                    260.577,
+                    316.0
+                  ],
+                  "support": {
+                    "left": 27,
+                    "right": 17,
+                    "shared_y_bins": 5,
+                    "crossing": 2
+                  }
+                }
+              ],
+              "layout_diagnostics": {
+                "method": "repeated empty x-gutter support with y-bin co-occurrence",
+                "candidate_gutters": 1,
+                "selected_gutter_support": [
+                  {
+                    "left": 27,
+                    "right": 17,
+                    "shared_y_bins": 5,
+                    "crossing": 2
+                  }
+                ],
+                "spanning_lines": 3,
+                "invalid_bbox_count": 0
+              },
+              "has_text_layer": true,
+              "ocr_used": false,
+              "printed_page": "1",
+              "issues": []
+            },
+            {
+              "page": 2,
+              "width": 612.0,
+              "height": 792.0,
+              "columns": 2,
+              "gutters": [
+                {
+                  "x": 283.039,
+                  "gap": [
+                    250.078,
+                    316.0
+                  ],
+                  "support": {
+                    "left": 18,
+                    "right": 14,
+                    "shared_y_bins": 4,
+                    "crossing": 0
+                  }
+                }
+              ],
+              "layout_diagnostics": {
+                "method": "repeated empty x-gutter support with y-bin co-occurrence",
+                "candidate_gutters": 1,
+                "selected_gutter_support": [
+                  {
+                    "left": 18,
+                    "right": 14,
+                    "shared_y_bins": 4,
+                    "crossing": 0
+                  }
+                ],
+                "spanning_lines": 0,
+                "invalid_bbox_count": 0
+              },
+              "has_text_layer": true,
+              "ocr_used": false,
+              "printed_page": "2",
+              "issues": []
+            }
+          ],
+          "encrypted": false,
+          "scanned": false,
+          "table_count": 0,
+          "equation_count": 0,
+          "reference_entries": 1,
+          "reference_count_method": "Heuristic reference blocks; not an asserted bibliographic ground truth"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "case_id": "table_and_equation",
+      "documents": [
+        {
+          "document_id": "d001",
+          "page_count": 1,
+          "processed_page_count": 1,
+          "pages": [
+            {
+              "page": 1,
+              "width": 612.0,
+              "height": 792.0,
+              "columns": 3,
+              "gutters": [
+                {
+                  "x": 308.925,
+                  "gap": [
+                    282.744,
+                    336.0
+                  ],
+                  "support": {
+                    "left": 16,
+                    "right": 10,
+                    "shared_y_bins": 4,
+                    "crossing": 3
+                  }
+                },
+                {
+                  "x": 450.913,
+                  "gap": [
+                    438.0,
+                    466.541
+                  ],
+                  "support": {
+                    "left": 25,
+                    "right": 4,
+                    "shared_y_bins": 3,
+                    "crossing": 0
+                  }
+                }
+              ],
+              "layout_diagnostics": {
+                "method": "repeated empty x-gutter support with y-bin co-occurrence",
+                "candidate_gutters": 3,
+                "selected_gutter_support": [
+                  {
+                    "left": 16,
+                    "right": 10,
+                    "shared_y_bins": 4,
+                    "crossing": 3
+                  },
+                  {
+                    "left": 25,
+                    "right": 4,
+                    "shared_y_bins": 3,
+                    "crossing": 0
+                  }
+                ],
+                "spanning_lines": 7,
+                "invalid_bbox_count": 0
+              },
+              "has_text_layer": true,
+              "ocr_used": false,
+              "printed_page": "1",
+              "issues": []
+            }
+          ],
+          "encrypted": false,
+          "scanned": false,
+          "table_count": 1,
+          "equation_count": 1,
+          "reference_entries": 0,
+          "reference_count_method": "Heuristic reference blocks; not an asserted bibliographic ground truth"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "case_id": "image_only",
+      "documents": [
+        {
+          "document_id": "d001",
+          "page_count": 1,
+          "processed_page_count": 1,
+          "pages": [
+            {
+              "page": 1,
+              "width": 612.0,
+              "height": 792.0,
+              "columns": 2,
+              "gutters": [
+                {
+                  "x": 288.24,
+                  "gap": [
+                    260.4,
+                    316.08
+                  ],
+                  "support": {
+                    "left": 29,
+                    "right": 18,
+                    "shared_y_bins": 6,
+                    "crossing": 2
+                  }
+                }
+              ],
+              "layout_diagnostics": {
+                "method": "repeated empty x-gutter support with y-bin co-occurrence",
+                "candidate_gutters": 1,
+                "selected_gutter_support": [
+                  {
+                    "left": 29,
+                    "right": 18,
+                    "shared_y_bins": 6,
+                    "crossing": 2
+                  }
+                ],
+                "spanning_lines": 3,
+                "invalid_bbox_count": 0
+              },
+              "has_text_layer": false,
+              "ocr_used": true,
+              "printed_page": "1",
+              "issues": [
+                {
+                  "code": "raster_structure_unresolved",
+                  "message": "A substantial raster region has little native text coverage; OCR may recover text, but image-based table or grid structure remains unresolved."
+                },
+                {
+                  "code": "low_source_resolution",
+                  "message": "The source page image has low effective resolution; OCR may be unreliable.",
+                  "effective_dpi": 72.0
+                }
+              ]
+            }
+          ],
+          "encrypted": false,
+          "scanned": true,
+          "table_count": 0,
+          "equation_count": 0,
+          "reference_entries": 0,
+          "reference_count_method": "Heuristic reference blocks; not an asserted bibliographic ground truth"
+        }
+      ],
+      "issues": [
+        {
+          "document_id": "d001",
+          "page": 1,
+          "code": "raster_structure_unresolved",
+          "message": "A substantial raster region has little native text coverage; OCR may recover text, but image-based table or grid structure remains unresolved."
+        },
+        {
+          "document_id": "d001",
+          "page": 1,
+          "code": "low_source_resolution",
+          "message": "The source page image has low effective resolution; OCR may be unreliable.",
+          "effective_dpi": 72.0
+        }
+      ]
+    },
+    {
+      "case_id": "encrypted",
+      "documents": [
+        {
+          "document_id": "d001",
+          "page_count": 0,
+          "processed_page_count": 0,
+          "pages": [],
+          "encrypted": true,
+          "scanned": false,
+          "table_count": 0,
+          "equation_count": 0,
+          "reference_entries": 0,
+          "reference_count_method": "Heuristic reference blocks; not an asserted bibliographic ground truth"
+        }
+      ],
+      "issues": [
+        {
+          "document_id": "d001",
+          "code": "encrypted_pdf",
+          "message": "PDF requires a valid password."
+        }
+      ]
+    }
+  ],
+  "failure_modes": [
+    {
+      "condition": "Unreadable encryption, unsupported rotated layout, unreliable OCR or schema mapping",
+      "symptom": "Explicit blocked/partial with anchors and reasons",
+      "evidence_artifact": "author-validation"
+    }
+  ],
+  "deviations_from_paper": [],
+  "envelope": [],
+  "sensitivity": []
+}

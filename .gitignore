@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+authoring/fixtures/
+authoring/runs/
+authoring/*.pdf
+authoring/*.html
+authoring/site*.js
+authoring/*receipt*.json
+authoring/*private*.json
+dist/
+.env
+

@@ -1,0 +1,12 @@
+{
+  "source": "Native Codex tool-call/output records for selected validation actions",
+  "selection": "Up to 12 completed validation/render invocation pairs from the current authoring segment",
+  "redactions": [
+    "Credentials",
+    "author filesystem prefix",
+    "system/developer messages and non-user-facing reasoning excluded"
+  ],
+  "is_full_model_trajectory": false,
+  "row_count": 22,
+  "program_trace": "trace.jsonl contains actual parser program events"
+}

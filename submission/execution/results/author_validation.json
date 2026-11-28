@@ -1,0 +1,196 @@
+{
+  "scope": "Measured author validation on generated PDFs; not official tests, prepared answers or scores",
+  "started_utc": "2026-11-28T05:30:17.119682+00:00",
+  "finished_utc": "2026-11-28T05:30:23.212097+00:00",
+  "cases": [
+    {
+      "case_id": "article_two_column",
+      "label": "author-generated example, not a formal case",
+      "status": "success",
+      "blocks": 28,
+      "tables": 0,
+      "equations": 0,
+      "schema_validation": {
+        "valid": true,
+        "errors": [],
+        "contract_notes": [],
+        "block_count": 28
+      },
+      "idempotence": {
+        "verified": true,
+        "equal": true,
+        "first_sha256": "9b3c6f79bd9e6e2288ec53249040c3bc342c4d3f5d572efef34408ea95a70fc5",
+        "second_sha256": "9b3c6f79bd9e6e2288ec53249040c3bc342c4d3f5d572efef34408ea95a70fc5"
+      },
+      "coverage": [
+        {
+          "document_id": "d001",
+          "page": 1,
+          "text_layer_nonspace_chars": 1939,
+          "recognized_nonspace_chars": 1939,
+          "native_extracted_nonspace_chars": 1939,
+          "grouping_retention_difference": 0.0,
+          "extracted_nonspace_chars": 1939,
+          "relative_difference": 0.0,
+          "ocr_used": false,
+          "passes_2pct": true,
+          "explanation": "Exact non-whitespace glyph accounting"
+        },
+        {
+          "document_id": "d001",
+          "page": 2,
+          "text_layer_nonspace_chars": 1259,
+          "recognized_nonspace_chars": 1259,
+          "native_extracted_nonspace_chars": 1259,
+          "grouping_retention_difference": 0.0,
+          "extracted_nonspace_chars": 1259,
+          "relative_difference": 0.0,
+          "ocr_used": false,
+          "passes_2pct": true,
+          "explanation": "Exact non-whitespace glyph accounting"
+        }
+      ],
+      "source_pdf_sha256": [
+        "d323d333721fe62e4852582e01dda1f5f8185a7b6ca1329f6a9d668ab2b9d025"
+      ],
+      "actual_result_sha256": "c6668d63c9677c92f6fff9e07bf9d908b1ebb8e761c8457ba106f494eb36315d",
+      "uncertainty": [],
+      "artifact_note": "Full example results remain in author workspace; only measured validation is distributed"
+    },
+    {
+      "case_id": "table_and_equation",
+      "label": "author-generated example, not a formal case",
+      "status": "success",
+      "blocks": 30,
+      "tables": 1,
+      "equations": 1,
+      "schema_validation": {
+        "valid": true,
+        "errors": [],
+        "contract_notes": [],
+        "block_count": 31
+      },
+      "idempotence": {
+        "verified": true,
+        "equal": true,
+        "first_sha256": "5ad4c3b4766506a7bffa8024bb1dee6345fd26923b83997c0e2b4ac61d47ebde",
+        "second_sha256": "5ad4c3b4766506a7bffa8024bb1dee6345fd26923b83997c0e2b4ac61d47ebde"
+      },
+      "coverage": [
+        {
+          "document_id": "d001",
+          "page": 1,
+          "text_layer_nonspace_chars": 554,
+          "recognized_nonspace_chars": 554,
+          "native_extracted_nonspace_chars": 554,
+          "grouping_retention_difference": 0.0,
+          "extracted_nonspace_chars": 554,
+          "relative_difference": 0.0,
+          "ocr_used": false,
+          "passes_2pct": true,
+          "explanation": "Exact non-whitespace glyph accounting"
+        }
+      ],
+      "source_pdf_sha256": [
+        "70efacc4d7963f77cdcf78e37acd0b8f4c9e5ea04e270f3f3876afa8c5358041"
+      ],
+      "actual_result_sha256": "c534e454eda3eb9192e2bb75625b4c904723ed91033111574be9fc6542a1353c",
+      "uncertainty": [],
+      "artifact_note": "Full example results remain in author workspace; only measured validation is distributed"
+    },
+    {
+      "case_id": "image_only",
+      "label": "author-generated example, not a formal case",
+      "status": "partial",
+      "blocks": 18,
+      "tables": 0,
+      "equations": 0,
+      "schema_validation": {
+        "valid": true,
+        "errors": [],
+        "contract_notes": [],
+        "block_count": 19
+      },
+      "idempotence": {
+        "verified": true,
+        "equal": true,
+        "first_sha256": "ebafe919e634d8992c9da46838c3cc00eccaf283d2f988d7ea8bb4cc99d7a145",
+        "second_sha256": "ebafe919e634d8992c9da46838c3cc00eccaf283d2f988d7ea8bb4cc99d7a145"
+      },
+      "coverage": [
+        {
+          "document_id": "d001",
+          "page": 1,
+          "text_layer_nonspace_chars": 0,
+          "recognized_nonspace_chars": 1938,
+          "native_extracted_nonspace_chars": 0,
+          "grouping_retention_difference": 0.0,
+          "extracted_nonspace_chars": 1938,
+          "relative_difference": 0.0,
+          "ocr_used": true,
+          "passes_2pct": true,
+          "explanation": "OCR characters are not comparable to a missing text layer"
+        }
+      ],
+      "source_pdf_sha256": [
+        "1a9157d02c04f09b0b79f6e79993102322a1579b21616776316aa5a61e0e392a"
+      ],
+      "actual_result_sha256": "a08d23d9ebc8241ecf1162a936bbd2f858fd6592e3d6931fcf882c715f4360ed",
+      "uncertainty": [
+        {
+          "document_id": "d001",
+          "page": 1,
+          "code": "raster_structure_unresolved",
+          "message": "A substantial raster region has little native text coverage; OCR may recover text, but image-based table or grid structure remains unresolved."
+        },
+        {
+          "document_id": "d001",
+          "page": 1,
+          "code": "low_source_resolution",
+          "message": "The source page image has low effective resolution; OCR may be unreliable.",
+          "effective_dpi": 72.0
+        }
+      ],
+      "artifact_note": "Full example results remain in author workspace; only measured validation is distributed"
+    },
+    {
+      "case_id": "encrypted",
+      "label": "author-generated example, not a formal case",
+      "status": "blocked",
+      "blocks": 0,
+      "tables": 0,
+      "equations": 0,
+      "schema_validation": {
+        "valid": true,
+        "errors": [],
+        "contract_notes": [],
+        "block_count": 0
+      },
+      "idempotence": {
+        "verified": true,
+        "equal": true,
+        "first_sha256": "5f8ea7989ce481b0a7e1f0e416a84a1f301a61489ec869b4b3e318f75a37197e",
+        "second_sha256": "5f8ea7989ce481b0a7e1f0e416a84a1f301a61489ec869b4b3e318f75a37197e"
+      },
+      "coverage": [],
+      "source_pdf_sha256": [
+        "f1c6b8f4c6ad8dcd44f446602c3b59516384f1581e837d13d0ddc98ad3ac26c9"
+      ],
+      "actual_result_sha256": "908b3719a0b7551f383958f0e20e184a8ab0956ca08ed8991c27054571f83df9",
+      "uncertainty": [
+        {
+          "document_id": "d001",
+          "code": "encrypted_pdf",
+          "message": "PDF requires a valid password."
+        }
+      ],
+      "artifact_note": "Full example results remain in author workspace; only measured validation is distributed"
+    }
+  ],
+  "fixture_repairs": [
+    "The first Symbol-font draft omitted explicit alpha/beta widths and produced a zero-width glyph box. The authoring PDF now includes Symbol widths and a ToUnicode map; the final glyph boxes have positive area. This was a fixture-definition repair, not a parser regression."
+  ],
+  "offline_method": "Each CLI ran with Python network audit denial; local renderer/OCR only. No claim of OS network isolation.",
+  "formal_cases_available": false,
+  "official_score": null
+}

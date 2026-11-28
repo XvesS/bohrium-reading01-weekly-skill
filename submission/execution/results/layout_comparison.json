@@ -1,0 +1,2351 @@
+{
+  "artifact_type": "measured_authoring_fixture_layout_comparison",
+  "case_id": "article_two_column",
+  "fixture": "authoring/fixtures/article_two_column.pdf",
+  "label": "Synthetic authoring example; not a baseline Agent result, benchmark score, or official evaluation.",
+  "measurement": {
+    "naive_order": "Actual PDF visual-line segments sorted by page, top y, then x; ignores column bands.",
+    "pipeline_order": "Actual output/result.json block order expanded through source line_bboxes; header, footer, and footnote blocks excluded.",
+    "pairwise_order_inversions": "For each page, count pairs in naive y/x order whose pipeline ranks are reversed.",
+    "same_baseline_mismatch": "Adjacent naive lines from different pipeline columns with top coordinates within 1.5 points; these are expected to be separated by column reading order.",
+    "geometry_source": "pdfplumber native character boxes and the installed submission pdf_backend line grouping; no hand-entered score."
+  },
+  "totals": {
+    "shared_body_lines": 79,
+    "pairwise_order_inversions": 361,
+    "naive_same_baseline_cross_column_adjacencies": 24,
+    "unmapped_pipeline_lines": 0
+  },
+  "pages": [
+    {
+      "page": 1,
+      "body_line_count": 47,
+      "pairwise_order_inversions": 238,
+      "naive_yx_column_transitions": 32,
+      "pipeline_column_transitions": 1,
+      "naive_same_baseline_cross_column_adjacencies": 15,
+      "naive_order": [
+        {
+          "line_id": "p0001-l0003",
+          "page": 1,
+          "text": "A Transparent Benchmark for Offline PDF Extraction",
+          "bbox": [
+            54.0,
+            38.726,
+            504.09,
+            56.726
+          ],
+          "column": null,
+          "pipeline_block_id": "d001-p0001-b0001"
+        },
+        {
+          "line_id": "p0001-l0004",
+          "page": 1,
+          "text": "Mira Chen, Leon Park, and S. Imani",
+          "bbox": [
+            54.0,
+            71.673,
+            229.056,
+            82.173
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0001-b0002"
+        },
+        {
+          "line_id": "p0001-l0005",
+          "page": 1,
+          "text": "Center for Document Systems, Northbridge Institute",
+          "bbox": [
+            54.0,
+            88.863,
+            260.577,
+            97.863
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0001-b0003"
+        },
+        {
+          "line_id": "p0001-l0006",
+          "page": 1,
+          "text": "Abstract",
+          "bbox": [
+            54.0,
+            115.07,
+            94.56,
+            125.07
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0001-b0004"
+        },
+        {
+          "line_id": "p0001-l0007",
+          "page": 1,
+          "text": "PDF pages preserve visual structure that plain text can lose. We describe a small",
+          "bbox": [
+            54.0,
+            132.863,
+            377.622,
+            141.863
+          ],
+          "column": null,
+          "pipeline_block_id": "d001-p0001-b0005"
+        },
+        {
+          "line_id": "p0001-l0008",
+          "page": 1,
+          "text": "offline benchmark with columns, ruled cells, positioned symbols, and scan-only input.",
+          "bbox": [
+            54.0,
+            145.863,
+            392.13,
+            154.863
+          ],
+          "column": null,
+          "pipeline_block_id": "d001-p0001-b0005"
+        },
+        {
+          "line_id": "p0001-l0009",
+          "page": 1,
+          "text": "1  Introduction",
+          "bbox": [
+            54.0,
+            170.277,
+            130.395,
+            181.277
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0001-b0006"
+        },
+        {
+          "line_id": "p0001-l0010",
+          "page": 1,
+          "text": "Most extraction begins by reading text objects.",
+          "bbox": [
+            54.0,
+            210.26,
+            228.802,
+            218.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0001-b0007"
+        },
+        {
+          "line_id": "p0001-l0011",
+          "page": 1,
+          "text": "A column boundary is not a paragraph boundary.",
+          "bbox": [
+            316.0,
+            210.26,
+            500.263,
+            218.76
+          ],
+          "column": 1,
+          "pipeline_block_id": "d001-p0001-b0010"
+        },
+        {
+          "line_id": "p0001-l0012",
+          "page": 1,
+          "text": "That order can hide columns, tables, and formulas.",
+          "bbox": [
+            54.0,
+            223.26,
+            245.335,
+            231.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0001-b0007"
+        },
+        {
+          "line_id": "p0001-l0013",
+          "page": 1,
+          "text": "Combining the last words on a left line with the",
+          "bbox": [
+            316.0,
+            223.26,
+            491.27,
+            231.76
+          ],
+          "column": 1,
+          "pipeline_block_id": "d001-p0001-b0010"
+        },
+        {
+          "line_id": "p0001-l0014",
+          "page": 1,
+          "text": "A page is also a geometric arrangement, so words",
+          "bbox": [
+            54.0,
+            236.26,
+            243.44,
+            244.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0001-b0007"
+        },
+        {
+          "line_id": "p0001-l0015",
+          "page": 1,
+          "text": "first words on a right line can create false prose.",
+          "bbox": [
+            316.0,
+            236.26,
+            496.464,
+            244.76
+          ],
+          "column": 1,
+          "pipeline_block_id": "d001-p0001-b0010"
+        },
+        {
+          "line_id": "p0001-l0016",
+          "page": 1,
+          "text": "must be grouped with their nearby visual neighbors.",
+          "bbox": [
+            54.0,
+            249.26,
+            248.641,
+            257.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0001-b0007"
+        },
+        {
+          "line_id": "p0001-l0017",
+          "page": 1,
+          "text": "Our sample keeps the gutter empty and the two",
+          "bbox": [
+            316.0,
+            249.26,
+            495.061,
+            257.76
+          ],
+          "column": 1,
+          "pipeline_block_id": "d001-p0001-b0010"
+        },
+        {
+          "line_id": "p0001-l0018",
+          "page": 1,
+          "text": "We provide explicit examples for offline checks.",
+          "bbox": [
+            54.0,
+            262.26,
+            232.559,
+            270.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0001-b0007"
+        },
+        {
+          "line_id": "p0001-l0019",
+          "page": 1,
+          "text": "streams at x positions 54 and 316 points.",
+          "bbox": [
+            316.0,
+            262.26,
+            470.496,
+            270.76
+          ],
+          "column": 1,
+          "pipeline_block_id": "d001-p0001-b0010"
+        },
+        {
+          "line_id": "p0001-l0020",
+          "page": 1,
+          "text": "Each page has a running header and footer outside",
+          "bbox": [
+            54.0,
+            275.26,
+            247.732,
+            283.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0001-b0007"
+        },
+        {
+          "line_id": "p0001-l0021",
+          "page": 1,
+          "text": "A layout-aware result should retain page numbers",
+          "bbox": [
+            316.0,
+            275.26,
+            503.553,
+            283.76
+          ],
+          "column": 1,
+          "pipeline_block_id": "d001-p0001-b0010"
+        },
+        {
+          "line_id": "p0001-l0022",
+          "page": 1,
+          "text": "the article body, which makes accidental carryover",
+          "bbox": [
+            54.0,
+            288.26,
+            243.898,
+            296.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0001-b0007"
+        },
+        {
+          "line_id": "p0001-l0023",
+          "page": 1,
+          "text": "and word boxes that point back to the source.",
+          "bbox": [
+            316.0,
+            288.26,
+            487.513,
+            296.76
+          ],
+          "column": 1,
+          "pipeline_block_id": "d001-p0001-b0010"
+        },
+        {
+          "line_id": "p0001-l0024",
+          "page": 1,
+          "text": "easy to notice in a parsed result.",
+          "bbox": [
+            54.0,
+            301.26,
+            176.366,
+            309.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0001-b0007"
+        },
+        {
+          "line_id": "p0001-l0025",
+          "page": 1,
+          "text": "It should also record uncertainty when a rule or",
+          "bbox": [
+            316.0,
+            301.26,
+            492.689,
+            309.76
+          ],
+          "column": 1,
+          "pipeline_block_id": "d001-p0001-b0010"
+        },
+        {
+          "line_id": "p0001-l0026",
+          "page": 1,
+          "text": "The two columns below use a wide central gutter.",
+          "bbox": [
+            54.0,
+            314.26,
+            240.133,
+            322.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0001-b0007"
+        },
+        {
+          "line_id": "p0001-l0027",
+          "page": 1,
+          "text": "symbol cannot be recovered with confidence.",
+          "bbox": [
+            316.0,
+            314.26,
+            486.076,
+            322.76
+          ],
+          "column": 1,
+          "pipeline_block_id": "d001-p0001-b0010"
+        },
+        {
+          "line_id": "p0001-l0028",
+          "page": 1,
+          "text": "A reader should preserve each column as its own",
+          "bbox": [
+            54.0,
+            327.26,
+            240.133,
+            335.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0001-b0007"
+        },
+        {
+          "line_id": "p0001-l0029",
+          "page": 1,
+          "text": "The final paragraph crosses the page boundary.",
+          "bbox": [
+            316.0,
+            327.26,
+            496.957,
+            335.76
+          ],
+          "column": 1,
+          "pipeline_block_id": "d001-p0001-b0010"
+        },
+        {
+          "line_id": "p0001-l0030",
+          "page": 1,
+          "text": "reading stream before deciding how to combine it.",
+          "bbox": [
+            54.0,
+            340.26,
+            242.029,
+            348.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0001-b0007"
+        },
+        {
+          "line_id": "p0001-l0031",
+          "page": 1,
+          "text": "Its first half ends with an open modifier so a",
+          "bbox": [
+            316.0,
+            340.26,
+            479.464,
+            348.76
+          ],
+          "column": 1,
+          "pipeline_block_id": "d001-p0001-b0010"
+        },
+        {
+          "line_id": "p0001-l0032",
+          "page": 1,
+          "text": "This matters when a sentence continues on page two.",
+          "bbox": [
+            54.0,
+            353.26,
+            257.159,
+            361.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0001-b0007"
+        },
+        {
+          "line_id": "p0001-l0033",
+          "page": 1,
+          "text": "parser cannot treat the two page fragments as",
+          "bbox": [
+            316.0,
+            353.26,
+            489.867,
+            361.76
+          ],
+          "column": 1,
+          "pipeline_block_id": "d001-p0001-b0010"
+        },
+        {
+          "line_id": "p0001-l0034",
+          "page": 1,
+          "text": "separate complete sentences without review.",
+          "bbox": [
+            316.0,
+            366.26,
+            485.601,
+            374.76
+          ],
+          "column": 1,
+          "pipeline_block_id": "d001-p0001-b0010"
+        },
+        {
+          "line_id": "p0001-l0035",
+          "page": 1,
+          "text": "2  Materials",
+          "bbox": [
+            54.0,
+            373.07,
+            108.47,
+            383.07
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0001-b0008"
+        },
+        {
+          "line_id": "p0001-l0036",
+          "page": 1,
+          "text": "The fixture uses ordinary Helvetica text and",
+          "bbox": [
+            54.0,
+            392.26,
+            217.455,
+            400.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0001-b0009"
+        },
+        {
+          "line_id": "p0001-l0037",
+          "page": 1,
+          "text": "We therefore include one deliberately split line.",
+          "bbox": [
+            316.0,
+            392.26,
+            492.214,
+            400.76
+          ],
+          "column": 1,
+          "pipeline_block_id": "d001-p0001-b0011"
+        },
+        {
+          "line_id": "p0001-l0038",
+          "page": 1,
+          "text": "fixed page coordinates. Its content is intentionally",
+          "bbox": [
+            54.0,
+            405.26,
+            239.206,
+            413.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0001-b0009"
+        },
+        {
+          "line_id": "p0001-l0039",
+          "page": 1,
+          "text": "It is positioned after the main discussion to make",
+          "bbox": [
+            316.0,
+            405.26,
+            499.303,
+            413.76
+          ],
+          "column": 1,
+          "pipeline_block_id": "d001-p0001-b0011"
+        },
+        {
+          "line_id": "p0001-l0040",
+          "page": 1,
+          "text": "short enough to inspect by eye. Section labels,",
+          "bbox": [
+            54.0,
+            418.26,
+            229.763,
+            426.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0001-b0009"
+        },
+        {
+          "line_id": "p0001-l0041",
+          "page": 1,
+          "text": "cross-page sentence linking independently visible.",
+          "bbox": [
+            316.0,
+            418.26,
+            504.972,
+            426.76
+          ],
+          "column": 1,
+          "pipeline_block_id": "d001-p0001-b0011"
+        },
+        {
+          "line_id": "p0001-l0042",
+          "page": 1,
+          "text": "author details, and references have known values.",
+          "bbox": [
+            54.0,
+            431.26,
+            243.457,
+            439.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0001-b0009"
+        },
+        {
+          "line_id": "p0001-l0043",
+          "page": 1,
+          "text": "No external service is required to read the files.",
+          "bbox": [
+            54.0,
+            444.26,
+            231.624,
+            452.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0001-b0009"
+        },
+        {
+          "line_id": "p0001-l0044",
+          "page": 1,
+          "text": "The apparent gain therefore reflects a calibration",
+          "bbox": [
+            316.0,
+            447.26,
+            499.311,
+            455.76
+          ],
+          "column": 1,
+          "pipeline_block_id": "d001-p0001-b0012"
+        },
+        {
+          "line_id": "p0001-l0045",
+          "page": 1,
+          "text": "A separate scan-only page is generated from this",
+          "bbox": [
+            54.0,
+            457.26,
+            239.198,
+            465.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0001-b0009"
+        },
+        {
+          "line_id": "p0001-l0046",
+          "page": 1,
+          "text": "article page so the visual source is known exactly.",
+          "bbox": [
+            54.0,
+            470.26,
+            242.02,
+            478.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0001-b0009"
+        },
+        {
+          "line_id": "p0001-l0047",
+          "page": 1,
+          "text": "The encrypted copy provides a password boundary.",
+          "bbox": [
+            54.0,
+            483.26,
+            249.118,
+            491.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0001-b0009"
+        },
+        {
+          "line_id": "p0001-l0048",
+          "page": 1,
+          "text": "A parser without credentials should report that",
+          "bbox": [
+            54.0,
+            496.26,
+            227.383,
+            504.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0001-b0009"
+        },
+        {
+          "line_id": "p0001-l0049",
+          "page": 1,
+          "text": "the page is blocked, rather than inventing text.",
+          "bbox": [
+            54.0,
+            509.26,
+            227.876,
+            517.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0001-b0009"
+        }
+      ],
+      "pipeline_order": [
+        {
+          "line_id": "p0001-l0003",
+          "page": 1,
+          "text": "A Transparent Benchmark for Offline PDF Extraction",
+          "bbox": [
+            54.0,
+            38.726,
+            504.09,
+            56.726
+          ],
+          "column": null,
+          "band": 1,
+          "block_id": "d001-p0001-b0001"
+        },
+        {
+          "line_id": "p0001-l0004",
+          "page": 1,
+          "text": "Mira Chen, Leon Park, and S. Imani",
+          "bbox": [
+            54.0,
+            71.673,
+            229.056,
+            82.173
+          ],
+          "column": 0,
+          "band": 2,
+          "block_id": "d001-p0001-b0002"
+        },
+        {
+          "line_id": "p0001-l0005",
+          "page": 1,
+          "text": "Center for Document Systems, Northbridge Institute",
+          "bbox": [
+            54.0,
+            88.863,
+            260.577,
+            97.863
+          ],
+          "column": 0,
+          "band": 2,
+          "block_id": "d001-p0001-b0003"
+        },
+        {
+          "line_id": "p0001-l0006",
+          "page": 1,
+          "text": "Abstract",
+          "bbox": [
+            54.0,
+            115.07,
+            94.56,
+            125.07
+          ],
+          "column": 0,
+          "band": 2,
+          "block_id": "d001-p0001-b0004"
+        },
+        {
+          "line_id": "p0001-l0007",
+          "page": 1,
+          "text": "PDF pages preserve visual structure that plain text can lose. We describe a small",
+          "bbox": [
+            54.0,
+            132.863,
+            377.622,
+            141.863
+          ],
+          "column": null,
+          "band": 3,
+          "block_id": "d001-p0001-b0005"
+        },
+        {
+          "line_id": "p0001-l0008",
+          "page": 1,
+          "text": "offline benchmark with columns, ruled cells, positioned symbols, and scan-only input.",
+          "bbox": [
+            54.0,
+            145.863,
+            392.13,
+            154.863
+          ],
+          "column": null,
+          "band": 3,
+          "block_id": "d001-p0001-b0005"
+        },
+        {
+          "line_id": "p0001-l0009",
+          "page": 1,
+          "text": "1  Introduction",
+          "bbox": [
+            54.0,
+            170.277,
+            130.395,
+            181.277
+          ],
+          "column": 0,
+          "band": 4,
+          "block_id": "d001-p0001-b0006"
+        },
+        {
+          "line_id": "p0001-l0010",
+          "page": 1,
+          "text": "Most extraction begins by reading text objects.",
+          "bbox": [
+            54.0,
+            210.26,
+            228.802,
+            218.76
+          ],
+          "column": 0,
+          "band": 4,
+          "block_id": "d001-p0001-b0007"
+        },
+        {
+          "line_id": "p0001-l0012",
+          "page": 1,
+          "text": "That order can hide columns, tables, and formulas.",
+          "bbox": [
+            54.0,
+            223.26,
+            245.335,
+            231.76
+          ],
+          "column": 0,
+          "band": 4,
+          "block_id": "d001-p0001-b0007"
+        },
+        {
+          "line_id": "p0001-l0014",
+          "page": 1,
+          "text": "A page is also a geometric arrangement, so words",
+          "bbox": [
+            54.0,
+            236.26,
+            243.44,
+            244.76
+          ],
+          "column": 0,
+          "band": 4,
+          "block_id": "d001-p0001-b0007"
+        },
+        {
+          "line_id": "p0001-l0016",
+          "page": 1,
+          "text": "must be grouped with their nearby visual neighbors.",
+          "bbox": [
+            54.0,
+            249.26,
+            248.641,
+            257.76
+          ],
+          "column": 0,
+          "band": 4,
+          "block_id": "d001-p0001-b0007"
+        },
+        {
+          "line_id": "p0001-l0018",
+          "page": 1,
+          "text": "We provide explicit examples for offline checks.",
+          "bbox": [
+            54.0,
+            262.26,
+            232.559,
+            270.76
+          ],
+          "column": 0,
+          "band": 4,
+          "block_id": "d001-p0001-b0007"
+        },
+        {
+          "line_id": "p0001-l0020",
+          "page": 1,
+          "text": "Each page has a running header and footer outside",
+          "bbox": [
+            54.0,
+            275.26,
+            247.732,
+            283.76
+          ],
+          "column": 0,
+          "band": 4,
+          "block_id": "d001-p0001-b0007"
+        },
+        {
+          "line_id": "p0001-l0022",
+          "page": 1,
+          "text": "the article body, which makes accidental carryover",
+          "bbox": [
+            54.0,
+            288.26,
+            243.898,
+            296.76
+          ],
+          "column": 0,
+          "band": 4,
+          "block_id": "d001-p0001-b0007"
+        },
+        {
+          "line_id": "p0001-l0024",
+          "page": 1,
+          "text": "easy to notice in a parsed result.",
+          "bbox": [
+            54.0,
+            301.26,
+            176.366,
+            309.76
+          ],
+          "column": 0,
+          "band": 4,
+          "block_id": "d001-p0001-b0007"
+        },
+        {
+          "line_id": "p0001-l0026",
+          "page": 1,
+          "text": "The two columns below use a wide central gutter.",
+          "bbox": [
+            54.0,
+            314.26,
+            240.133,
+            322.76
+          ],
+          "column": 0,
+          "band": 4,
+          "block_id": "d001-p0001-b0007"
+        },
+        {
+          "line_id": "p0001-l0028",
+          "page": 1,
+          "text": "A reader should preserve each column as its own",
+          "bbox": [
+            54.0,
+            327.26,
+            240.133,
+            335.76
+          ],
+          "column": 0,
+          "band": 4,
+          "block_id": "d001-p0001-b0007"
+        },
+        {
+          "line_id": "p0001-l0030",
+          "page": 1,
+          "text": "reading stream before deciding how to combine it.",
+          "bbox": [
+            54.0,
+            340.26,
+            242.029,
+            348.76
+          ],
+          "column": 0,
+          "band": 4,
+          "block_id": "d001-p0001-b0007"
+        },
+        {
+          "line_id": "p0001-l0032",
+          "page": 1,
+          "text": "This matters when a sentence continues on page two.",
+          "bbox": [
+            54.0,
+            353.26,
+            257.159,
+            361.76
+          ],
+          "column": 0,
+          "band": 4,
+          "block_id": "d001-p0001-b0007"
+        },
+        {
+          "line_id": "p0001-l0035",
+          "page": 1,
+          "text": "2  Materials",
+          "bbox": [
+            54.0,
+            373.07,
+            108.47,
+            383.07
+          ],
+          "column": 0,
+          "band": 4,
+          "block_id": "d001-p0001-b0008"
+        },
+        {
+          "line_id": "p0001-l0036",
+          "page": 1,
+          "text": "The fixture uses ordinary Helvetica text and",
+          "bbox": [
+            54.0,
+            392.26,
+            217.455,
+            400.76
+          ],
+          "column": 0,
+          "band": 4,
+          "block_id": "d001-p0001-b0009"
+        },
+        {
+          "line_id": "p0001-l0038",
+          "page": 1,
+          "text": "fixed page coordinates. Its content is intentionally",
+          "bbox": [
+            54.0,
+            405.26,
+            239.206,
+            413.76
+          ],
+          "column": 0,
+          "band": 4,
+          "block_id": "d001-p0001-b0009"
+        },
+        {
+          "line_id": "p0001-l0040",
+          "page": 1,
+          "text": "short enough to inspect by eye. Section labels,",
+          "bbox": [
+            54.0,
+            418.26,
+            229.763,
+            426.76
+          ],
+          "column": 0,
+          "band": 4,
+          "block_id": "d001-p0001-b0009"
+        },
+        {
+          "line_id": "p0001-l0042",
+          "page": 1,
+          "text": "author details, and references have known values.",
+          "bbox": [
+            54.0,
+            431.26,
+            243.457,
+            439.76
+          ],
+          "column": 0,
+          "band": 4,
+          "block_id": "d001-p0001-b0009"
+        },
+        {
+          "line_id": "p0001-l0043",
+          "page": 1,
+          "text": "No external service is required to read the files.",
+          "bbox": [
+            54.0,
+            444.26,
+            231.624,
+            452.76
+          ],
+          "column": 0,
+          "band": 4,
+          "block_id": "d001-p0001-b0009"
+        },
+        {
+          "line_id": "p0001-l0045",
+          "page": 1,
+          "text": "A separate scan-only page is generated from this",
+          "bbox": [
+            54.0,
+            457.26,
+            239.198,
+            465.76
+          ],
+          "column": 0,
+          "band": 4,
+          "block_id": "d001-p0001-b0009"
+        },
+        {
+          "line_id": "p0001-l0046",
+          "page": 1,
+          "text": "article page so the visual source is known exactly.",
+          "bbox": [
+            54.0,
+            470.26,
+            242.02,
+            478.76
+          ],
+          "column": 0,
+          "band": 4,
+          "block_id": "d001-p0001-b0009"
+        },
+        {
+          "line_id": "p0001-l0047",
+          "page": 1,
+          "text": "The encrypted copy provides a password boundary.",
+          "bbox": [
+            54.0,
+            483.26,
+            249.118,
+            491.76
+          ],
+          "column": 0,
+          "band": 4,
+          "block_id": "d001-p0001-b0009"
+        },
+        {
+          "line_id": "p0001-l0048",
+          "page": 1,
+          "text": "A parser without credentials should report that",
+          "bbox": [
+            54.0,
+            496.26,
+            227.383,
+            504.76
+          ],
+          "column": 0,
+          "band": 4,
+          "block_id": "d001-p0001-b0009"
+        },
+        {
+          "line_id": "p0001-l0049",
+          "page": 1,
+          "text": "the page is blocked, rather than inventing text.",
+          "bbox": [
+            54.0,
+            509.26,
+            227.876,
+            517.76
+          ],
+          "column": 0,
+          "band": 4,
+          "block_id": "d001-p0001-b0009"
+        },
+        {
+          "line_id": "p0001-l0011",
+          "page": 1,
+          "text": "A column boundary is not a paragraph boundary.",
+          "bbox": [
+            316.0,
+            210.26,
+            500.263,
+            218.76
+          ],
+          "column": 1,
+          "band": 4,
+          "block_id": "d001-p0001-b0010"
+        },
+        {
+          "line_id": "p0001-l0013",
+          "page": 1,
+          "text": "Combining the last words on a left line with the",
+          "bbox": [
+            316.0,
+            223.26,
+            491.27,
+            231.76
+          ],
+          "column": 1,
+          "band": 4,
+          "block_id": "d001-p0001-b0010"
+        },
+        {
+          "line_id": "p0001-l0015",
+          "page": 1,
+          "text": "first words on a right line can create false prose.",
+          "bbox": [
+            316.0,
+            236.26,
+            496.464,
+            244.76
+          ],
+          "column": 1,
+          "band": 4,
+          "block_id": "d001-p0001-b0010"
+        },
+        {
+          "line_id": "p0001-l0017",
+          "page": 1,
+          "text": "Our sample keeps the gutter empty and the two",
+          "bbox": [
+            316.0,
+            249.26,
+            495.061,
+            257.76
+          ],
+          "column": 1,
+          "band": 4,
+          "block_id": "d001-p0001-b0010"
+        },
+        {
+          "line_id": "p0001-l0019",
+          "page": 1,
+          "text": "streams at x positions 54 and 316 points.",
+          "bbox": [
+            316.0,
+            262.26,
+            470.496,
+            270.76
+          ],
+          "column": 1,
+          "band": 4,
+          "block_id": "d001-p0001-b0010"
+        },
+        {
+          "line_id": "p0001-l0021",
+          "page": 1,
+          "text": "A layout-aware result should retain page numbers",
+          "bbox": [
+            316.0,
+            275.26,
+            503.553,
+            283.76
+          ],
+          "column": 1,
+          "band": 4,
+          "block_id": "d001-p0001-b0010"
+        },
+        {
+          "line_id": "p0001-l0023",
+          "page": 1,
+          "text": "and word boxes that point back to the source.",
+          "bbox": [
+            316.0,
+            288.26,
+            487.513,
+            296.76
+          ],
+          "column": 1,
+          "band": 4,
+          "block_id": "d001-p0001-b0010"
+        },
+        {
+          "line_id": "p0001-l0025",
+          "page": 1,
+          "text": "It should also record uncertainty when a rule or",
+          "bbox": [
+            316.0,
+            301.26,
+            492.689,
+            309.76
+          ],
+          "column": 1,
+          "band": 4,
+          "block_id": "d001-p0001-b0010"
+        },
+        {
+          "line_id": "p0001-l0027",
+          "page": 1,
+          "text": "symbol cannot be recovered with confidence.",
+          "bbox": [
+            316.0,
+            314.26,
+            486.076,
+            322.76
+          ],
+          "column": 1,
+          "band": 4,
+          "block_id": "d001-p0001-b0010"
+        },
+        {
+          "line_id": "p0001-l0029",
+          "page": 1,
+          "text": "The final paragraph crosses the page boundary.",
+          "bbox": [
+            316.0,
+            327.26,
+            496.957,
+            335.76
+          ],
+          "column": 1,
+          "band": 4,
+          "block_id": "d001-p0001-b0010"
+        },
+        {
+          "line_id": "p0001-l0031",
+          "page": 1,
+          "text": "Its first half ends with an open modifier so a",
+          "bbox": [
+            316.0,
+            340.26,
+            479.464,
+            348.76
+          ],
+          "column": 1,
+          "band": 4,
+          "block_id": "d001-p0001-b0010"
+        },
+        {
+          "line_id": "p0001-l0033",
+          "page": 1,
+          "text": "parser cannot treat the two page fragments as",
+          "bbox": [
+            316.0,
+            353.26,
+            489.867,
+            361.76
+          ],
+          "column": 1,
+          "band": 4,
+          "block_id": "d001-p0001-b0010"
+        },
+        {
+          "line_id": "p0001-l0034",
+          "page": 1,
+          "text": "separate complete sentences without review.",
+          "bbox": [
+            316.0,
+            366.26,
+            485.601,
+            374.76
+          ],
+          "column": 1,
+          "band": 4,
+          "block_id": "d001-p0001-b0010"
+        },
+        {
+          "line_id": "p0001-l0037",
+          "page": 1,
+          "text": "We therefore include one deliberately split line.",
+          "bbox": [
+            316.0,
+            392.26,
+            492.214,
+            400.76
+          ],
+          "column": 1,
+          "band": 4,
+          "block_id": "d001-p0001-b0011"
+        },
+        {
+          "line_id": "p0001-l0039",
+          "page": 1,
+          "text": "It is positioned after the main discussion to make",
+          "bbox": [
+            316.0,
+            405.26,
+            499.303,
+            413.76
+          ],
+          "column": 1,
+          "band": 4,
+          "block_id": "d001-p0001-b0011"
+        },
+        {
+          "line_id": "p0001-l0041",
+          "page": 1,
+          "text": "cross-page sentence linking independently visible.",
+          "bbox": [
+            316.0,
+            418.26,
+            504.972,
+            426.76
+          ],
+          "column": 1,
+          "band": 4,
+          "block_id": "d001-p0001-b0011"
+        },
+        {
+          "line_id": "p0001-l0044",
+          "page": 1,
+          "text": "The apparent gain therefore reflects a calibration",
+          "bbox": [
+            316.0,
+            447.26,
+            499.311,
+            455.76
+          ],
+          "column": 1,
+          "band": 4,
+          "block_id": "d001-p0001-b0012"
+        }
+      ],
+      "same_baseline_mismatch_examples": [
+        {
+          "naive_left": "Most extraction begins by reading text objects.",
+          "naive_right": "A column boundary is not a paragraph boundary.",
+          "left_column": 0,
+          "right_column": 1,
+          "top_points": 210.26,
+          "pipeline_rank_gap": 23
+        },
+        {
+          "naive_left": "That order can hide columns, tables, and formulas.",
+          "naive_right": "Combining the last words on a left line with the",
+          "left_column": 0,
+          "right_column": 1,
+          "top_points": 223.26,
+          "pipeline_rank_gap": 23
+        },
+        {
+          "naive_left": "A page is also a geometric arrangement, so words",
+          "naive_right": "first words on a right line can create false prose.",
+          "left_column": 0,
+          "right_column": 1,
+          "top_points": 236.26,
+          "pipeline_rank_gap": 23
+        },
+        {
+          "naive_left": "must be grouped with their nearby visual neighbors.",
+          "naive_right": "Our sample keeps the gutter empty and the two",
+          "left_column": 0,
+          "right_column": 1,
+          "top_points": 249.26,
+          "pipeline_rank_gap": 23
+        },
+        {
+          "naive_left": "We provide explicit examples for offline checks.",
+          "naive_right": "streams at x positions 54 and 316 points.",
+          "left_column": 0,
+          "right_column": 1,
+          "top_points": 262.26,
+          "pipeline_rank_gap": 23
+        },
+        {
+          "naive_left": "Each page has a running header and footer outside",
+          "naive_right": "A layout-aware result should retain page numbers",
+          "left_column": 0,
+          "right_column": 1,
+          "top_points": 275.26,
+          "pipeline_rank_gap": 23
+        },
+        {
+          "naive_left": "the article body, which makes accidental carryover",
+          "naive_right": "and word boxes that point back to the source.",
+          "left_column": 0,
+          "right_column": 1,
+          "top_points": 288.26,
+          "pipeline_rank_gap": 23
+        },
+        {
+          "naive_left": "easy to notice in a parsed result.",
+          "naive_right": "It should also record uncertainty when a rule or",
+          "left_column": 0,
+          "right_column": 1,
+          "top_points": 301.26,
+          "pipeline_rank_gap": 23
+        },
+        {
+          "naive_left": "The two columns below use a wide central gutter.",
+          "naive_right": "symbol cannot be recovered with confidence.",
+          "left_column": 0,
+          "right_column": 1,
+          "top_points": 314.26,
+          "pipeline_rank_gap": 23
+        },
+        {
+          "naive_left": "A reader should preserve each column as its own",
+          "naive_right": "The final paragraph crosses the page boundary.",
+          "left_column": 0,
+          "right_column": 1,
+          "top_points": 327.26,
+          "pipeline_rank_gap": 23
+        },
+        {
+          "naive_left": "reading stream before deciding how to combine it.",
+          "naive_right": "Its first half ends with an open modifier so a",
+          "left_column": 0,
+          "right_column": 1,
+          "top_points": 340.26,
+          "pipeline_rank_gap": 23
+        },
+        {
+          "naive_left": "This matters when a sentence continues on page two.",
+          "naive_right": "parser cannot treat the two page fragments as",
+          "left_column": 0,
+          "right_column": 1,
+          "top_points": 353.26,
+          "pipeline_rank_gap": 23
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "body_line_count": 32,
+      "pairwise_order_inversions": 123,
+      "naive_yx_column_transitions": 26,
+      "pipeline_column_transitions": 1,
+      "naive_same_baseline_cross_column_adjacencies": 9,
+      "naive_order": [
+        {
+          "line_id": "p0002-l0003",
+          "page": 2,
+          "text": "offset rather than a biological change in the sample.",
+          "bbox": [
+            54.0,
+            43.26,
+            248.659,
+            51.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0002-b0001"
+        },
+        {
+          "line_id": "p0002-l0004",
+          "page": 2,
+          "text": "3  Results",
+          "bbox": [
+            54.0,
+            70.277,
+            105.964,
+            81.277
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0002-b0002"
+        },
+        {
+          "line_id": "p0002-l0005",
+          "page": 2,
+          "text": "The article page has two visually separate columns.",
+          "bbox": [
+            54.0,
+            100.26,
+            248.633,
+            108.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0002-b0003"
+        },
+        {
+          "line_id": "p0002-l0006",
+          "page": 2,
+          "text": "The benchmark is deliberately modest in size.",
+          "bbox": [
+            316.0,
+            100.26,
+            488.422,
+            108.76
+          ],
+          "column": 1,
+          "pipeline_block_id": "d001-p0002-b0006"
+        },
+        {
+          "line_id": "p0002-l0007",
+          "page": 2,
+          "text": "The title, authors, affiliation, and abstract span",
+          "bbox": [
+            54.0,
+            113.26,
+            227.868,
+            121.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0002-b0003"
+        },
+        {
+          "line_id": "p0002-l0008",
+          "page": 2,
+          "text": "It tests whether layout clues remain attached to",
+          "bbox": [
+            316.0,
+            113.26,
+            493.641,
+            121.76
+          ],
+          "column": 1,
+          "pipeline_block_id": "d001-p0002-b0006"
+        },
+        {
+          "line_id": "p0002-l0009",
+          "page": 2,
+          "text": "the full page width before the body begins.",
+          "bbox": [
+            54.0,
+            126.26,
+            213.707,
+            134.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0002-b0003"
+        },
+        {
+          "line_id": "p0002-l0010",
+          "page": 2,
+          "text": "the text as a parser produces structured blocks.",
+          "bbox": [
+            316.0,
+            126.26,
+            495.052,
+            134.76
+          ],
+          "column": 1,
+          "pipeline_block_id": "d001-p0002-b0006"
+        },
+        {
+          "line_id": "p0002-l0011",
+          "page": 2,
+          "text": "Running labels remain at the top and bottom edges.",
+          "bbox": [
+            54.0,
+            139.26,
+            249.135,
+            147.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0002-b0003"
+        },
+        {
+          "line_id": "p0002-l0012",
+          "page": 2,
+          "text": "For a multi-column page, reading order should be",
+          "bbox": [
+            316.0,
+            139.26,
+            502.133,
+            147.76
+          ],
+          "column": 1,
+          "pipeline_block_id": "d001-p0002-b0006"
+        },
+        {
+          "line_id": "p0002-l0013",
+          "page": 2,
+          "text": "They are repeated on both pages by design.",
+          "bbox": [
+            54.0,
+            152.26,
+            220.796,
+            160.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0002-b0003"
+        },
+        {
+          "line_id": "p0002-l0014",
+          "page": 2,
+          "text": "column-aware rather than alternating by line height.",
+          "bbox": [
+            316.0,
+            152.26,
+            509.698,
+            160.76
+          ],
+          "column": 1,
+          "pipeline_block_id": "d001-p0002-b0006"
+        },
+        {
+          "line_id": "p0002-l0015",
+          "page": 2,
+          "text": "A parser can compare these labels with the body",
+          "bbox": [
+            54.0,
+            165.26,
+            237.778,
+            173.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0002-b0003"
+        },
+        {
+          "line_id": "p0002-l0016",
+          "page": 2,
+          "text": "For a split sentence, provenance should point to",
+          "bbox": [
+            316.0,
+            165.26,
+            496.957,
+            173.76
+          ],
+          "column": 1,
+          "pipeline_block_id": "d001-p0002-b0006"
+        },
+        {
+          "line_id": "p0002-l0017",
+          "page": 2,
+          "text": "to decide whether to exclude or retain them.",
+          "bbox": [
+            54.0,
+            178.26,
+            219.359,
+            186.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0002-b0003"
+        },
+        {
+          "line_id": "p0002-l0018",
+          "page": 2,
+          "text": "both pages when the fragments are joined.",
+          "bbox": [
+            316.0,
+            178.26,
+            477.118,
+            186.76
+          ],
+          "column": 1,
+          "pipeline_block_id": "d001-p0002-b0006"
+        },
+        {
+          "line_id": "p0002-l0019",
+          "page": 2,
+          "text": "The line after the split completes the sentence:",
+          "bbox": [
+            54.0,
+            191.26,
+            229.755,
+            199.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0002-b0003"
+        },
+        {
+          "line_id": "p0002-l0020",
+          "page": 2,
+          "text": "The examples state their expected facts in the",
+          "bbox": [
+            316.0,
+            191.26,
+            489.392,
+            199.76
+          ],
+          "column": 1,
+          "pipeline_block_id": "d001-p0002-b0006"
+        },
+        {
+          "line_id": "p0002-l0021",
+          "page": 2,
+          "text": "the calibration offset accounts for the increase.",
+          "bbox": [
+            54.0,
+            204.26,
+            229.755,
+            212.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0002-b0003"
+        },
+        {
+          "line_id": "p0002-l0022",
+          "page": 2,
+          "text": "authoring harness, not in runtime instructions.",
+          "bbox": [
+            316.0,
+            204.26,
+            487.964,
+            212.76
+          ],
+          "column": 1,
+          "pipeline_block_id": "d001-p0002-b0006"
+        },
+        {
+          "line_id": "p0002-l0023",
+          "page": 2,
+          "text": "This statement is source text, not a prediction.",
+          "bbox": [
+            54.0,
+            217.26,
+            227.383,
+            225.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0002-b0003"
+        },
+        {
+          "line_id": "p0002-l0024",
+          "page": 2,
+          "text": "References",
+          "bbox": [
+            316.0,
+            236.07,
+            369.91,
+            246.07
+          ],
+          "column": 1,
+          "pipeline_block_id": "d001-p0002-b0007"
+        },
+        {
+          "line_id": "p0002-l0025",
+          "page": 2,
+          "text": "1. Chen M, Park L. Geometry-first text recovery.",
+          "bbox": [
+            316.0,
+            255.656,
+            485.832,
+            263.656
+          ],
+          "column": 1,
+          "pipeline_block_id": "d001-p0002-b0008"
+        },
+        {
+          "line_id": "p0002-l0026",
+          "page": 2,
+          "text": "4  Discussion",
+          "bbox": [
+            54.0,
+            259.07,
+            118.47,
+            269.07
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0002-b0004"
+        },
+        {
+          "line_id": "p0002-l0027",
+          "page": 2,
+          "text": "   Methods Notes. 2024;3(2):14-21.",
+          "bbox": [
+            316.0,
+            268.656,
+            440.064,
+            276.656
+          ],
+          "column": 1,
+          "pipeline_block_id": "d001-p0002-b0008"
+        },
+        {
+          "line_id": "p0002-l0028",
+          "page": 2,
+          "text": "A stable output needs page-aware anchors, ordered",
+          "bbox": [
+            54.0,
+            278.26,
+            250.078,
+            286.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0002-b0005"
+        },
+        {
+          "line_id": "p0002-l0029",
+          "page": 2,
+          "text": "2. Imani S. Practical PDF inspection offline.",
+          "bbox": [
+            316.0,
+            281.656,
+            469.392,
+            289.656
+          ],
+          "column": 1,
+          "pipeline_block_id": "d001-p0002-b0008"
+        },
+        {
+          "line_id": "p0002-l0030",
+          "page": 2,
+          "text": "blocks, and evidence for any repaired structure.",
+          "bbox": [
+            54.0,
+            291.26,
+            233.052,
+            299.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0002-b0005"
+        },
+        {
+          "line_id": "p0002-l0031",
+          "page": 2,
+          "text": "   Systems Review. 2025;8:101-109.",
+          "bbox": [
+            316.0,
+            294.656,
+            444.504,
+            302.656
+          ],
+          "column": 1,
+          "pipeline_block_id": "d001-p0002-b0008"
+        },
+        {
+          "line_id": "p0002-l0032",
+          "page": 2,
+          "text": "The fixture contains no hidden text layer on its",
+          "bbox": [
+            54.0,
+            304.26,
+            227.391,
+            312.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0002-b0005"
+        },
+        {
+          "line_id": "p0002-l0033",
+          "page": 2,
+          "text": "scan-only variant and no password on its encrypted",
+          "bbox": [
+            54.0,
+            317.26,
+            247.698,
+            325.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0002-b0005"
+        },
+        {
+          "line_id": "p0002-l0034",
+          "page": 2,
+          "text": "variant. These cases exercise distinct boundaries.",
+          "bbox": [
+            54.0,
+            330.26,
+            242.02,
+            338.76
+          ],
+          "column": 0,
+          "pipeline_block_id": "d001-p0002-b0005"
+        }
+      ],
+      "pipeline_order": [
+        {
+          "line_id": "p0002-l0003",
+          "page": 2,
+          "text": "offset rather than a biological change in the sample.",
+          "bbox": [
+            54.0,
+            43.26,
+            248.659,
+            51.76
+          ],
+          "column": 0,
+          "band": 0,
+          "block_id": "d001-p0002-b0001"
+        },
+        {
+          "line_id": "p0002-l0004",
+          "page": 2,
+          "text": "3  Results",
+          "bbox": [
+            54.0,
+            70.277,
+            105.964,
+            81.277
+          ],
+          "column": 0,
+          "band": 0,
+          "block_id": "d001-p0002-b0002"
+        },
+        {
+          "line_id": "p0002-l0005",
+          "page": 2,
+          "text": "The article page has two visually separate columns.",
+          "bbox": [
+            54.0,
+            100.26,
+            248.633,
+            108.76
+          ],
+          "column": 0,
+          "band": 0,
+          "block_id": "d001-p0002-b0003"
+        },
+        {
+          "line_id": "p0002-l0007",
+          "page": 2,
+          "text": "The title, authors, affiliation, and abstract span",
+          "bbox": [
+            54.0,
+            113.26,
+            227.868,
+            121.76
+          ],
+          "column": 0,
+          "band": 0,
+          "block_id": "d001-p0002-b0003"
+        },
+        {
+          "line_id": "p0002-l0009",
+          "page": 2,
+          "text": "the full page width before the body begins.",
+          "bbox": [
+            54.0,
+            126.26,
+            213.707,
+            134.76
+          ],
+          "column": 0,
+          "band": 0,
+          "block_id": "d001-p0002-b0003"
+        },
+        {
+          "line_id": "p0002-l0011",
+          "page": 2,
+          "text": "Running labels remain at the top and bottom edges.",
+          "bbox": [
+            54.0,
+            139.26,
+            249.135,
+            147.76
+          ],
+          "column": 0,
+          "band": 0,
+          "block_id": "d001-p0002-b0003"
+        },
+        {
+          "line_id": "p0002-l0013",
+          "page": 2,
+          "text": "They are repeated on both pages by design.",
+          "bbox": [
+            54.0,
+            152.26,
+            220.796,
+            160.76
+          ],
+          "column": 0,
+          "band": 0,
+          "block_id": "d001-p0002-b0003"
+        },
+        {
+          "line_id": "p0002-l0015",
+          "page": 2,
+          "text": "A parser can compare these labels with the body",
+          "bbox": [
+            54.0,
+            165.26,
+            237.778,
+            173.76
+          ],
+          "column": 0,
+          "band": 0,
+          "block_id": "d001-p0002-b0003"
+        },
+        {
+          "line_id": "p0002-l0017",
+          "page": 2,
+          "text": "to decide whether to exclude or retain them.",
+          "bbox": [
+            54.0,
+            178.26,
+            219.359,
+            186.76
+          ],
+          "column": 0,
+          "band": 0,
+          "block_id": "d001-p0002-b0003"
+        },
+        {
+          "line_id": "p0002-l0019",
+          "page": 2,
+          "text": "The line after the split completes the sentence:",
+          "bbox": [
+            54.0,
+            191.26,
+            229.755,
+            199.76
+          ],
+          "column": 0,
+          "band": 0,
+          "block_id": "d001-p0002-b0003"
+        },
+        {
+          "line_id": "p0002-l0021",
+          "page": 2,
+          "text": "the calibration offset accounts for the increase.",
+          "bbox": [
+            54.0,
+            204.26,
+            229.755,
+            212.76
+          ],
+          "column": 0,
+          "band": 0,
+          "block_id": "d001-p0002-b0003"
+        },
+        {
+          "line_id": "p0002-l0023",
+          "page": 2,
+          "text": "This statement is source text, not a prediction.",
+          "bbox": [
+            54.0,
+            217.26,
+            227.383,
+            225.76
+          ],
+          "column": 0,
+          "band": 0,
+          "block_id": "d001-p0002-b0003"
+        },
+        {
+          "line_id": "p0002-l0026",
+          "page": 2,
+          "text": "4  Discussion",
+          "bbox": [
+            54.0,
+            259.07,
+            118.47,
+            269.07
+          ],
+          "column": 0,
+          "band": 0,
+          "block_id": "d001-p0002-b0004"
+        },
+        {
+          "line_id": "p0002-l0028",
+          "page": 2,
+          "text": "A stable output needs page-aware anchors, ordered",
+          "bbox": [
+            54.0,
+            278.26,
+            250.078,
+            286.76
+          ],
+          "column": 0,
+          "band": 0,
+          "block_id": "d001-p0002-b0005"
+        },
+        {
+          "line_id": "p0002-l0030",
+          "page": 2,
+          "text": "blocks, and evidence for any repaired structure.",
+          "bbox": [
+            54.0,
+            291.26,
+            233.052,
+            299.76
+          ],
+          "column": 0,
+          "band": 0,
+          "block_id": "d001-p0002-b0005"
+        },
+        {
+          "line_id": "p0002-l0032",
+          "page": 2,
+          "text": "The fixture contains no hidden text layer on its",
+          "bbox": [
+            54.0,
+            304.26,
+            227.391,
+            312.76
+          ],
+          "column": 0,
+          "band": 0,
+          "block_id": "d001-p0002-b0005"
+        },
+        {
+          "line_id": "p0002-l0033",
+          "page": 2,
+          "text": "scan-only variant and no password on its encrypted",
+          "bbox": [
+            54.0,
+            317.26,
+            247.698,
+            325.76
+          ],
+          "column": 0,
+          "band": 0,
+          "block_id": "d001-p0002-b0005"
+        },
+        {
+          "line_id": "p0002-l0034",
+          "page": 2,
+          "text": "variant. These cases exercise distinct boundaries.",
+          "bbox": [
+            54.0,
+            330.26,
+            242.02,
+            338.76
+          ],
+          "column": 0,
+          "band": 0,
+          "block_id": "d001-p0002-b0005"
+        },
+        {
+          "line_id": "p0002-l0006",
+          "page": 2,
+          "text": "The benchmark is deliberately modest in size.",
+          "bbox": [
+            316.0,
+            100.26,
+            488.422,
+            108.76
+          ],
+          "column": 1,
+          "band": 0,
+          "block_id": "d001-p0002-b0006"
+        },
+        {
+          "line_id": "p0002-l0008",
+          "page": 2,
+          "text": "It tests whether layout clues remain attached to",
+          "bbox": [
+            316.0,
+            113.26,
+            493.641,
+            121.76
+          ],
+          "column": 1,
+          "band": 0,
+          "block_id": "d001-p0002-b0006"
+        },
+        {
+          "line_id": "p0002-l0010",
+          "page": 2,
+          "text": "the text as a parser produces structured blocks.",
+          "bbox": [
+            316.0,
+            126.26,
+            495.052,
+            134.76
+          ],
+          "column": 1,
+          "band": 0,
+          "block_id": "d001-p0002-b0006"
+        },
+        {
+          "line_id": "p0002-l0012",
+          "page": 2,
+          "text": "For a multi-column page, reading order should be",
+          "bbox": [
+            316.0,
+            139.26,
+            502.133,
+            147.76
+          ],
+          "column": 1,
+          "band": 0,
+          "block_id": "d001-p0002-b0006"
+        },
+        {
+          "line_id": "p0002-l0014",
+          "page": 2,
+          "text": "column-aware rather than alternating by line height.",
+          "bbox": [
+            316.0,
+            152.26,
+            509.698,
+            160.76
+          ],
+          "column": 1,
+          "band": 0,
+          "block_id": "d001-p0002-b0006"
+        },
+        {
+          "line_id": "p0002-l0016",
+          "page": 2,
+          "text": "For a split sentence, provenance should point to",
+          "bbox": [
+            316.0,
+            165.26,
+            496.957,
+            173.76
+          ],
+          "column": 1,
+          "band": 0,
+          "block_id": "d001-p0002-b0006"
+        },
+        {
+          "line_id": "p0002-l0018",
+          "page": 2,
+          "text": "both pages when the fragments are joined.",
+          "bbox": [
+            316.0,
+            178.26,
+            477.118,
+            186.76
+          ],
+          "column": 1,
+          "band": 0,
+          "block_id": "d001-p0002-b0006"
+        },
+        {
+          "line_id": "p0002-l0020",
+          "page": 2,
+          "text": "The examples state their expected facts in the",
+          "bbox": [
+            316.0,
+            191.26,
+            489.392,
+            199.76
+          ],
+          "column": 1,
+          "band": 0,
+          "block_id": "d001-p0002-b0006"
+        },
+        {
+          "line_id": "p0002-l0022",
+          "page": 2,
+          "text": "authoring harness, not in runtime instructions.",
+          "bbox": [
+            316.0,
+            204.26,
+            487.964,
+            212.76
+          ],
+          "column": 1,
+          "band": 0,
+          "block_id": "d001-p0002-b0006"
+        },
+        {
+          "line_id": "p0002-l0024",
+          "page": 2,
+          "text": "References",
+          "bbox": [
+            316.0,
+            236.07,
+            369.91,
+            246.07
+          ],
+          "column": 1,
+          "band": 0,
+          "block_id": "d001-p0002-b0007"
+        },
+        {
+          "line_id": "p0002-l0025",
+          "page": 2,
+          "text": "1. Chen M, Park L. Geometry-first text recovery.",
+          "bbox": [
+            316.0,
+            255.656,
+            485.832,
+            263.656
+          ],
+          "column": 1,
+          "band": 0,
+          "block_id": "d001-p0002-b0008"
+        },
+        {
+          "line_id": "p0002-l0027",
+          "page": 2,
+          "text": "   Methods Notes. 2024;3(2):14-21.",
+          "bbox": [
+            316.0,
+            268.656,
+            440.064,
+            276.656
+          ],
+          "column": 1,
+          "band": 0,
+          "block_id": "d001-p0002-b0008"
+        },
+        {
+          "line_id": "p0002-l0029",
+          "page": 2,
+          "text": "2. Imani S. Practical PDF inspection offline.",
+          "bbox": [
+            316.0,
+            281.656,
+            469.392,
+            289.656
+          ],
+          "column": 1,
+          "band": 0,
+          "block_id": "d001-p0002-b0008"
+        },
+        {
+          "line_id": "p0002-l0031",
+          "page": 2,
+          "text": "   Systems Review. 2025;8:101-109.",
+          "bbox": [
+            316.0,
+            294.656,
+            444.504,
+            302.656
+          ],
+          "column": 1,
+          "band": 0,
+          "block_id": "d001-p0002-b0008"
+        }
+      ],
+      "same_baseline_mismatch_examples": [
+        {
+          "naive_left": "The article page has two visually separate columns.",
+          "naive_right": "The benchmark is deliberately modest in size.",
+          "left_column": 0,
+          "right_column": 1,
+          "top_points": 100.26,
+          "pipeline_rank_gap": 16
+        },
+        {
+          "naive_left": "The title, authors, affiliation, and abstract span",
+          "naive_right": "It tests whether layout clues remain attached to",
+          "left_column": 0,
+          "right_column": 1,
+          "top_points": 113.26,
+          "pipeline_rank_gap": 16
+        },
+        {
+          "naive_left": "the full page width before the body begins.",
+          "naive_right": "the text as a parser produces structured blocks.",
+          "left_column": 0,
+          "right_column": 1,
+          "top_points": 126.26,
+          "pipeline_rank_gap": 16
+        },
+        {
+          "naive_left": "Running labels remain at the top and bottom edges.",
+          "naive_right": "For a multi-column page, reading order should be",
+          "left_column": 0,
+          "right_column": 1,
+          "top_points": 139.26,
+          "pipeline_rank_gap": 16
+        },
+        {
+          "naive_left": "They are repeated on both pages by design.",
+          "naive_right": "column-aware rather than alternating by line height.",
+          "left_column": 0,
+          "right_column": 1,
+          "top_points": 152.26,
+          "pipeline_rank_gap": 16
+        },
+        {
+          "naive_left": "A parser can compare these labels with the body",
+          "naive_right": "For a split sentence, provenance should point to",
+          "left_column": 0,
+          "right_column": 1,
+          "top_points": 165.26,
+          "pipeline_rank_gap": 16
+        },
+        {
+          "naive_left": "to decide whether to exclude or retain them.",
+          "naive_right": "both pages when the fragments are joined.",
+          "left_column": 0,
+          "right_column": 1,
+          "top_points": 178.26,
+          "pipeline_rank_gap": 16
+        },
+        {
+          "naive_left": "The line after the split completes the sentence:",
+          "naive_right": "The examples state their expected facts in the",
+          "left_column": 0,
+          "right_column": 1,
+          "top_points": 191.26,
+          "pipeline_rank_gap": 16
+        },
+        {
+          "naive_left": "the calibration offset accounts for the increase.",
+          "naive_right": "authoring harness, not in runtime instructions.",
+          "left_column": 0,
+          "right_column": 1,
+          "top_points": 204.26,
+          "pipeline_rank_gap": 16
+        }
+      ]
+    }
+  ],
+  "unmapped_pipeline_lines": []
+}
