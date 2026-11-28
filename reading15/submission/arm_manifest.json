@@ -1,0 +1,68 @@
+{
+  "arm_version": "1.1",
+  "paper": {
+    "title": "Reading15 evidence-grounded literature graph Skill",
+    "challenge_id": "product-arena-10-760d1a0b"
+  },
+  "entrypoint": "scripts/kg.py",
+  "environment": {
+    "dependencies": "README.md",
+    "python_version": "3.12.7",
+    "gpu_required": false
+  },
+  "expected_outputs": [
+    {
+      "name": "Observed synthetic graph pipeline validation",
+      "type": "data",
+      "produced_by": [
+        "author-validation"
+      ],
+      "comparison_method": "custom"
+    }
+  ],
+  "execution": {
+    "log_path": "execution/run.log",
+    "ran_at": "2026-11-28T07:15:13.846518+00:00",
+    "wall_time_s": 134.274676,
+    "ran_by": "agent:Codex",
+    "exit_code": 0,
+    "artifacts": [
+      {
+        "id": "author-validation",
+        "path": "execution/results/author_validation.json",
+        "type": "data",
+        "format": "json",
+        "checksum_sha256": "978e3760fe2fd84610805a1eec29784d8d39fe5e2cbb407f5e3a740db89dfd3e"
+      },
+      {
+        "id": "characterization",
+        "path": "characterization.json",
+        "type": "data",
+        "format": "json",
+        "checksum_sha256": "3b51f196f4c83c78ec4aefc6396d2e93e800ed5e095f4f46a2677ddee9030cb6"
+      }
+    ]
+  },
+  "trace": "trace/trace.jsonl",
+  "characterization": {
+    "path": "characterization.json"
+  },
+  "skills_used": [
+    {
+      "skill_id": "weekly-skill",
+      "version": "1.0.0"
+    }
+  ],
+  "provenance": {
+    "created_by": "mixed",
+    "toolchain": "Codex and original Python standard-library scripts"
+  },
+  "handoff": {
+    "status": "partial",
+    "next_suggestion": "Install SKILL.md; official platform must run actual original cases. Author tests are not benchmark scores.",
+    "modality_notes": {
+      "execution": "Actual synthetic example commands, not prepared formal answers",
+      "trace": "Actual program events; no fabricated model reasoning, tokens or cost"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "nodes.schema.json",
+  "title": "Reading15 graph node",
+  "type": "object",
+  "required": ["node_id", "surface", "type", "layer", "anchor", "attribution", "added_in"],
+  "properties": {
+    "node_id": {"type": "string", "minLength": 1},
+    "surface": {"type": "string", "minLength": 1},
+    "type": {"enum": ["Researcher", "Material", "Method", "Task", "Metric", "Finding", "Dataset", "Condition", "Venue"]},
+    "layer": {"enum": ["concept", "instance"]},
+    "source_id": {"type": "string", "minLength": 1},
+    "anchor": {"$ref": "#/$defs/anchor"},
+    "anchors": {"type": "array", "items": {"$ref": "#/$defs/anchor"}},
+    "attribution": {"enum": ["self", "cited"]},
+    "added_in": {"enum": ["primary", "secondary"]},
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["surface", "anchor"],
+        "properties": {"surface": {"type": "string", "minLength": 1}, "anchor": {"$ref": "#/$defs/anchor"}},
+        "additionalProperties": true
+      }
+    }
+  },
+  "$defs": {
+    "anchor": {
+      "type": "object",
+      "required": ["source_id", "paragraph_id", "quote"],
+      "properties": {
+        "source_id": {"type": "string", "minLength": 1},
+        "paragraph_id": {"type": "string", "minLength": 1},
+        "quote": {"type": "string", "minLength": 1}
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

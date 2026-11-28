@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "edges.schema.json",
+  "title": "Reading15 graph edge",
+  "type": "object",
+  "required": ["edge_id", "subject", "relation", "object", "direction", "qualifiers", "evidence_strength", "attribution", "anchor", "claim_text", "added_in"],
+  "properties": {
+    "edge_id": {"type": "string", "minLength": 1},
+    "subject": {"type": "string", "minLength": 1},
+    "relation": {"type": "string", "minLength": 1},
+    "object": {"type": "string", "minLength": 1},
+    "direction": {"const": "subject_to_object"},
+    "qualifiers": {"type": "object"},
+    "evidence_strength": {"enum": ["direct", "cited", "inferred", "none"]},
+    "attribution": {"enum": ["self", "cited"]},
+    "anchor": {"$ref": "#/$defs/anchor"},
+    "anchors": {"type": "array", "items": {"$ref": "#/$defs/anchor"}},
+    "rationale": {"type": "string"},
+    "claim_text": {"type": "string", "minLength": 1},
+    "added_in": {"enum": ["primary", "secondary"]}
+  },
+  "$defs": {
+    "anchor": {
+      "type": "object",
+      "required": ["source_id", "paragraph_id", "quote"],
+      "properties": {
+        "source_id": {"type": "string", "minLength": 1},
+        "paragraph_id": {"type": "string", "minLength": 1},
+        "quote": {"type": "string", "minLength": 1}
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,21 @@
+# Decision record: conservative alignment with source-isolated instances
+
+| Decision | Alternatives → choice | Threshold / justification | Failure behavior |
+|---|---|---|---|
+| Scientific extraction | Regex-only, automatic remote model, or host Agent reading → host Agent reads exact supplied paragraphs | A statement and its surface must be present; no remote runtime dependencies | Reject invalid anchors; retain partial graph if semantics or coverage uncertain |
+| Normalization | Aggressive stemming/fuzzy identity vs candidate-only whitespace/case normalization → candidate-only | Exact normalized labels merely propose pairs. Chemical case is preserved in graph and reviewed semantically | Unknown expansion/context → unresolved, never automatic merge |
+| Entity layers | One node per label vs concept/instance separation → explicit two layers | Only Method/Material/Task/Metric classes may cross-source align | Concrete samples/models/datasets/conditions always stay source-local |
+| Identity | Similarity score vs categorical documented evidence → exact identity or explicit alias with both sources | No fitted numerical threshold, no fabricated confidence score. Same type + proven shared meaning; metrics need equal explicit definitions | Refuse on type/layer/definition mismatch; unclear identity stays unresolved |
+| Homonyms | Resolve by majority label vs preserve meanings → separate records | Distinct expansion, condition or referent defeats lexical equality | Keep separate with counterevidence and conflict record |
+| Conflict | Select one paper vs preserve source claims → preserve both | A scientific contradiction requires comparable conditions and opposing propositions | Differences under different conditions are comparison/condition conflicts, not contradictions |
+| Numbering | Reindex on each run vs deterministic source+key IDs → stable IDs | 80-bit truncated SHA-256 IDs; duplicate/collision rejected, not overwritten | Existing accepted ID cannot retire during later merge; source-qualified keys distinguish senses |
+| Incremental commit | Rewrite all graph vs validated transaction → validate staged batch then persist | Every source/paragraph/surface, relation domain/range and provenance checked | Rejection saves error report, leaves accepted graph unchanged |
+| Evidence | Paragraph co-occurrence vs exact edge justification → exact justification and attribution | Direct self evidence only answers an asserted relation; inferred needs rationale | Return undetermined with candidate evidence and the missing statement |
+| Queries | Handwritten expected output vs actual child execution → child execution | Current graph hash + executed command/time/return code, ≥3 actual query outputs | Stale queries rejected; scientific unknown is a valid honest response |
+| Export | Remote graph service vs portable files → JSON, directed GraphML, offline HTML | No package installation, network or CDN | Text/JSON outputs remain useful if no browser is available |
+
+The main gain is preventing false identity while retaining shared scientific terminology. Its value must be measured separately from recall: structural validation cannot establish that every meaningful object was found. Evidence binding rate counts graph records with valid provenance; quote rate checks exact substrings; paragraph review rate is Agent-declared reading coverage. They are not semantic correctness, alignment precision or official scores.
+
+The synthetic example includes a common method class, distinct physical samples, raw versus normalized metrics, ambiguous acronyms, and only co-occurrence for a proposed comparison. The author tests compare a label-only merge rule against reviewed fixture identity labels on exactly the same candidate pairs. That is a limited unit-level ablation, not the platform's baseline Agent or real-world accuracy. No formal test answer is distributed.
+
+Extension to a third paper: append its explicit metadata and supplied paragraph IDs, preserving existing context and source IDs; run a new source-local batch; merge only its new concepts into previously accepted concepts, and rerun queries/validation. Existing `source_id + key` identifiers and baseline snapshots remain unchanged. Corpus text mutations need a new version or a clearly recorded correction, not silent anchor edits.

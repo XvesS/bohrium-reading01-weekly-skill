@@ -1,0 +1,13 @@
+{
+  "uses": {"domain": ["Method", "Researcher", "Task"], "range": ["Method", "Material", "Dataset", "Condition"]},
+  "evaluated_on": {"domain": ["Method"], "range": ["Dataset", "Task", "Material"]},
+  "outperforms": {"domain": ["Method"], "range": ["Method"]},
+  "supports": {"domain": ["Finding"], "range": ["Finding"]},
+  "contradicts": {"domain": ["Finding"], "range": ["Finding"]},
+  "is_a": {"domain": ["*"], "range": ["*"], "same_type": true, "subject_layer": "instance", "object_layer": "concept"},
+  "instance_of": {"domain": ["*"], "range": ["*"], "same_type": true, "subject_layer": "instance", "object_layer": "concept"},
+  "part_of": {"domain": ["*"], "range": ["*"]},
+  "measured_by": {"domain": ["Material", "Method", "Task", "Dataset", "Finding"], "range": ["Metric"]},
+  "produces": {"domain": ["Method", "Material"], "range": ["Finding", "Material"]},
+  "co_occurs_with": {"domain": ["*"], "range": ["*"], "evidence_strength": "none"}
+}

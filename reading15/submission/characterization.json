@@ -1,0 +1,13 @@
+{
+  "scope": "Two short author-created synthetic texts; not formal scientific cases",
+  "failure_modes": [
+    {
+      "condition": "Ambiguous abbreviations, missing DOI, different metric definitions or sample identities",
+      "symptom": "Explicit partial/unresolved/keep_separate evidence",
+      "evidence_artifact": "author-validation"
+    }
+  ],
+  "deviations_from_paper": [],
+  "envelope": [],
+  "sensitivity": []
+}

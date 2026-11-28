@@ -1,0 +1,148 @@
+{
+  "example": {
+    "scope": "Author-created synthetic example only; no formal cases or benchmark score",
+    "started_utc": "2026-11-28T07:15:13.846518+00:00",
+    "finished_utc": "2026-11-28T07:15:15.875981+00:00",
+    "offline": {
+      "method": "Python audit hook denies socket connect/getaddrinfo/bind in CLI and inherited query workers; not OS-wide isolation",
+      "denial_probe_passed": true
+    },
+    "status": "partial",
+    "validation": {
+      "status": "partial",
+      "valid": true,
+      "counts": {
+        "nodes": 18,
+        "edges": 14,
+        "sources": 2,
+        "reviewed_paragraphs": 8,
+        "total_paragraphs": 8,
+        "paragraph_review_rate": 1.0,
+        "merges": 2,
+        "kept_separate": 2,
+        "unresolved": 1,
+        "conflicts": 3,
+        "queries_executed": 3,
+        "queries_answered": 2,
+        "source_count": 2,
+        "paragraph_count": 8,
+        "node_count": 18,
+        "edge_count": 14,
+        "provenance_count": 34,
+        "evidence_binding_rate": {
+          "bound_targets": 32,
+          "total_targets": 32,
+          "fraction": 1.0
+        },
+        "node_type_counts": {
+          "Researcher": 0,
+          "Material": 3,
+          "Method": 7,
+          "Task": 0,
+          "Metric": 2,
+          "Finding": 2,
+          "Dataset": 2,
+          "Condition": 2,
+          "Venue": 0
+        },
+        "node_type_coverage": {
+          "present": 6,
+          "total": 9,
+          "fraction": 0.6666666666666666
+        },
+        "node_layer_counts": {
+          "concept": 8,
+          "instance": 10
+        },
+        "relation_type_counts": {
+          "uses": 4,
+          "evaluated_on": 2,
+          "outperforms": 1,
+          "supports": 0,
+          "contradicts": 0,
+          "is_a": 0,
+          "instance_of": 2,
+          "part_of": 0,
+          "measured_by": 2,
+          "produces": 2,
+          "co_occurs_with": 1
+        },
+        "relation_type_coverage": {
+          "present": 7,
+          "total": 11,
+          "fraction": 0.6363636363636364
+        },
+        "merge_decision_counts": {
+          "merge": 2,
+          "keep_separate": 2,
+          "unresolved": 1
+        },
+        "source_coverage": {
+          "used": 2,
+          "total": 2,
+          "fraction": 1.0
+        },
+        "quote_rate": {
+          "valid": 92,
+          "checked": 92,
+          "fraction": 1.0
+        },
+        "graph_sha256": "2fee46afd93c11f77a349ce151786ab108aafed37a233b80666ff7ce87f584b3"
+      },
+      "errors": [],
+      "output": "$AUTHOR_WORKSPACE\\authoring\\runs\\final01\\output"
+    },
+    "primary_ids_preserved": true,
+    "batch_replay_unchanged": true,
+    "alignment_ablation": {
+      "candidate_pairs": 5,
+      "ground_truth": [
+        "merge",
+        "merge",
+        "keep_separate",
+        "keep_separate",
+        "unresolved"
+      ],
+      "label_only_predictions": [
+        "merge",
+        "merge",
+        "merge",
+        "merge",
+        "merge"
+      ],
+      "label_only_agreements": 2,
+      "documented_decisions": [
+        "merge",
+        "merge",
+        "keep_separate",
+        "keep_separate",
+        "unresolved"
+      ],
+      "documented_agreements": 5,
+      "limitation": "Hand-reviewed fixture decisions exercise enforcement; not automated alignment accuracy or a baseline-Agent comparison"
+    },
+    "result_sha256": "7ed5c131f71e088f75dcee911b0b1df3d68145910f8f720fc8dbfb96cae9f80f"
+  },
+  "regression_tests": {
+    "command": [
+      "$AUTHOR_HOME\\anaconda3\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "reading15/authoring",
+      "-p",
+      "test_*.py",
+      "-v"
+    ],
+    "started_utc": "2026-11-28T07:15:13.756450+00:00",
+    "finished_utc": "2026-11-28T07:15:17.760003+00:00",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "test_conflicting_duplicate_paragraph_id_is_omitted_and_reported (test_intake.IntakeTests.test_conflicting_duplicate_paragraph_id_is_omitted_and_reported) ... ok\ntest_manifest_hash_mismatch_is_reported_only_for_same_material_file (test_intake.IntakeTests.test_manifest_hash_mismatch_is_reported_only_for_same_material_file) ... ok\ntest_offline_normalization_deduplicates_sources_and_keeps_exact_text (test_intake.IntakeTests.test_offline_normalization_deduplicates_sources_and_keeps_exact_text) ... ok\ntest_bad_quote_transaction_preserves_primary (test_pipeline.PipelineTests.test_bad_quote_transaction_preserves_primary) ... ok\ntest_cross_source_instance_merge_is_rejected (test_pipeline.PipelineTests.test_cross_source_instance_merge_is_rejected) ... ok\ntest_direct_cited_and_cooccurrence_are_distinct (test_pipeline.PipelineTests.test_direct_cited_and_cooccurrence_are_distinct) ... ok\ntest_domain_range_and_exact_anchor (test_pipeline.PipelineTests.test_domain_range_and_exact_anchor) ... ok\ntest_missing_manifest_and_root_metadata_do_not_spread (test_pipeline.PipelineTests.test_missing_manifest_and_root_metadata_do_not_spread) ... ok\ntest_stale_query_hash_and_real_unknown (test_pipeline.PipelineTests.test_stale_query_hash_and_real_unknown) ... ok\ntest_unknown_contract_field_does_not_pass (test_pipeline.PipelineTests.test_unknown_contract_field_does_not_pass) ... ok\ntest_cited_attribution_cannot_be_labeled_direct (test_validation.ValidationTests.test_cited_attribution_cannot_be_labeled_direct) ... ok\ntest_final_requires_three_real_query_bundles_and_matching_hash (test_validation.ValidationTests.test_final_requires_three_real_query_bundles_and_matching_hash) ... ok\ntest_invalid_relation_and_malformed_input_are_safe (test_validation.ValidationTests.test_invalid_relation_and_malformed_input_are_safe) ... ok\ntest_keep_separate_decision_can_preserve_instances (test_validation.ValidationTests.test_keep_separate_decision_can_preserve_instances) ... ok\ntest_valid_partial_graph_and_metrics (test_validation.ValidationTests.test_valid_partial_graph_and_metrics) ... ok\n\n----------------------------------------------------------------------\nRan 15 tests in 3.839s\n\nOK\n"
+  },
+  "scope": "Original synthetic author material. No official inputs, outputs, whiteboards or benchmark scores."
+}

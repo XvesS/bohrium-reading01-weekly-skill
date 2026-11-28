@@ -1,0 +1,11 @@
+{
+  "Researcher": {"layers": ["instance"], "description": "Named author or researcher"},
+  "Material": {"layers": ["concept", "instance"]},
+  "Method": {"layers": ["concept", "instance"]},
+  "Task": {"layers": ["concept", "instance"]},
+  "Metric": {"layers": ["concept", "instance"]},
+  "Finding": {"layers": ["instance"]},
+  "Dataset": {"layers": ["instance"]},
+  "Condition": {"layers": ["instance"]},
+  "Venue": {"layers": ["instance"]}
+}

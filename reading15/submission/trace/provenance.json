@@ -1,0 +1,14 @@
+{
+  "source": "Actual subprocess events produced by examples/demo.py; path-only redaction",
+  "not_model_native_trace": true,
+  "model_cost_or_reasoning": "not reported",
+  "raw_messages": {
+    "source": "Selected actual Codex validation tool-call and output pairs",
+    "rows": 12,
+    "is_full_session": false,
+    "excluded": "system/developer instructions, hidden reasoning, unrelated work",
+    "redacted": "author paths and any credential patterns"
+  },
+  "selection": "Complete command/event pairs from the selected successful synthetic author run; unsuccessful earlier runs retained locally",
+  "no_formal_outputs": true
+}

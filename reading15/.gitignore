@@ -1,0 +1,7 @@
+authoring/runs/
+authoring/*.json
+authoring/task.md
+authoring/*review*.md
+__pycache__/
+*.pyc
+dist/
