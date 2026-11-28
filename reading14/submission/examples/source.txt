@@ -1,0 +1,134 @@
+Source transcription and citation. Original work: Gregor Mendel, “Experiments in Plant-Hybridisation,” read in 1865 and published in 1866 in Verhandlungen des naturforschenden Vereines in Brünn, Abhandlungen, volume IV, pages 3–47. English version excerpted here: William Bateson, Royal Horticultural Society translation, revised in 1902, in Mendel’s Principles of Heredity: A Defence (Cambridge University Press), chapter pages 40–95; Project Gutenberg eBook 69362, transcribed by Classics Library. The Classics Library record identifies the 1902 volume as public-domain basis; Biodiversity Heritage Library marks the 1866 original NOTINCOPYRIGHT. The following paragraphs reproduce the cited 1902 English text; source-transcription underscore emphasis markers are omitted, while wording and line wrapping are retained.
+
+At the very outset special attention was devoted to the Leguminosæ
+on account of their peculiar floral structure. Experiments which were
+made with several members of this family led to the result that the
+genus Pisum was found to possess the necessary conditions.
+
+Some thoroughly distinct forms of this genus possess characters which
+are constant, and easily and certainly recognisable, and when their
+hybrids are mutually crossed they yield perfectly fertile progeny.
+Furthermore, a disturbance through foreign pollen cannot easily occur,
+since the fertilising organs are closely packed inside the keel and
+the anther bursts within the bud, so that the stigma becomes covered
+with pollen even before the flower opens. This circumstance is of
+especial importance. As additional advantages worth mentioning, there
+may be cited the easy culture of these plants in the open ground and
+in pots, and also their relatively short period of growth. Artificial
+fertilisation is certainly a somewhat elaborate process, but nearly
+always succeeds. For this purpose the bud is opened before it is
+perfectly developed, the keel is removed, and each stamen carefully
+extracted by means of forceps, after which the stigma can at once be
+dusted over with the foreign pollen.
+
+In all, thirty-four more or less distinct varieties of Peas were
+obtained from several seedsmen and subjected to a two years’ trial. In
+the case of one variety there were remarked, among a larger number of
+plants all alike, a few forms which were markedly different. These,
+however, did not vary in the following year, and agreed entirely
+with another variety obtained from the same seedsmen; the seeds
+were therefore doubtless merely accidentally mixed. All the other
+varieties yielded perfectly constant and similar offspring; at any
+rate, no essential difference was observed during two trial years. For
+fertilisation twenty-two of these were selected and cultivated during
+the whole period of the experiments. They remained constant without
+any exception.
+
+1. To the difference in the form of the ripe seeds. These are either
+round or roundish, the wrinkling, when such occurs on the surface,
+being always only shallow; or they are irregularly angular and deeply
+wrinkled (P. quadratum).
+
+2. To the difference in the colour of the seed albumen
+(endosperm)[25]. The albumen of the ripe seeds is either pale yellow,
+bright yellow and orange coloured, or it possesses a more or less
+intense green tint. This difference of colour is easily seen in the
+seeds as their coats are transparent.
+
+3. To the difference in the colour of the seed-coat. This is either
+white, with which character white flowers are constantly correlated; or
+it is grey, grey-brown, leather-brown, with or without violet spotting,
+in which case the colour of the standards is violet, that of the wings
+purple, and the stem in the axils of the leaves is of a reddish tint.
+The grey seed-coats become dark brown in boiling water.
+
+4. To the difference in the form of the ripe pods. These are
+either simply inflated, never contracted in places; or they are
+deeply constricted between the seeds and more or less wrinkled (P.
+saccharatum).
+
+5. To the difference in the colour of the unripe pods. They are
+either light to dark green, or vividly yellow, in which colouring the
+stalks, leaf-veins, and calyx participate[26].
+
+6. To the difference in the position of the flowers. They are either
+axial, that is, distributed along the main stem; or they are terminal,
+that is, bunched at the top of the stem and arranged almost in a false
+umbel; in this case the upper part of the stem is more or less widened
+in section (P. umbellatum)[27].
+
+This is precisely the case with the Pea hybrids. In the case of each
+of the seven crosses the hybrid-character resembles[32] that of one of
+the parental forms so closely that the other either escapes observation
+completely or cannot be detected with certainty. This circumstance is
+of great importance in the determination and classification of the
+forms under which the offspring of the hybrids appear. Henceforth in
+this paper those characters which are transmitted entire, or almost
+unchanged in the hybridisation, and therefore in themselves constitute
+the characters of the hybrid, are termed the dominant, and those
+which become latent in the process recessive. The expression
+“recessive” has been chosen because the characters thereby designated
+withdraw or entirely disappear in the hybrids, but nevertheless
+reappear unchanged in their progeny, as will be demonstrated later on.
+
+It was furthermore shown by the whole of the experiments that it is
+perfectly immaterial whether the dominant character belong to the
+seed-bearer or to the pollen parent; the form of the hybrid remains
+identical in both cases. This interesting fact was also emphasised by
+Gärtner, with the remark that even the most practised expert is not in
+a position to determine in a hybrid which of the two parental species
+was the seed or the pollen plant[33].
+
+In this generation there reappear, together with the dominant
+characters, also the recessive ones with their full peculiarities,
+and this occurs in the definitely expressed average proportion of
+three to one, so that among each four plants of this generation three
+display the dominant character and one the recessive. This relates
+without exception to all the characters which were embraced in the
+experiments. The angular wrinkled form of the seed, the green colour of
+the albumen, the white colour of the seed-coats and the flowers, the
+constrictions of the pods, the yellow colour of the unripe pod, of the
+stalk of the calyx, and of the leaf venation, the umbel-like form of
+the inflorescence, and the dwarfed stem, all reappear in the numerical
+proportion given without any essential alteration. Transitional forms
+were not observed in any experiment.
+
+Expt. 1. Form of seed.--From 253 hybrids 7,324 seeds were obtained in
+  the second trial year. Among them were 5,474 round or roundish ones
+  and 1,850 angular wrinkled ones. Therefrom the ratio 2·96 to 1 is
+  deduced.
+
+Expt. 2. Colour of albumen.--258 plants yielded 8,023 seeds, 6,022
+  yellow, and 2,001 green; their ratio, therefore, is as 3·01 to 1.
+
+Expt. 3. Colour of the seed-coats.--Among 929 plants 705 bore
+  violet-red flowers and grey-brown seed-coats; 224 had white flowers
+  and white seed-coats, giving the proportion 3·15 to 1.
+
+Expt. 4. Form of pods.--Of 1,181 plants 882 had them simply inflated,
+  and in 299 they were constricted. Resulting ratio, 2·95 to 1.
+
+Expt. 5. Colour of the unripe pods.--The number of trial plants was
+  580, of which 428 had green pods and 152 yellow ones. Consequently
+  these stand in the ratio 2·82 to 1.
+
+Expt. 6. Position of flowers.--Among 858 cases 651 blossoms were
+  axial and 207 terminal. Ratio, 3·14 to 1.
+
+Expt. 7. Length of stem.--Out of 1,064 plants, in 787 cases the
+  stem was long, and in 277 short. Hence a mutual ratio of 2·84 to
+  1. In this experiment the dwarfed plants were carefully lifted and
+  transferred to a special bed. This precaution was necessary, as
+  otherwise they would have perished through being overgrown by their
+  tall relatives. Even in their quite young state they can be easily
+  picked out by their compact growth and thick dark-green foliage.

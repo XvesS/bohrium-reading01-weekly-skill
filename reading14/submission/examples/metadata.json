@@ -1,0 +1,17 @@
+{
+  "title": "Experiments in Plant-Hybridisation",
+  "article_author": "Gregor Mendel",
+  "original_year": 1866,
+  "read_at_meetings": "8 February and 8 March 1865",
+  "original_venue": "Verhandlungen des naturforschenden Vereines in Brünn, Abhandlungen, volume IV, pages 3–47",
+  "english_version": "William Bateson, Royal Horticultural Society translation, revised for Mendel's Principles of Heredity: A Defence (Cambridge University Press, 1902), chapter pages 40–95",
+  "source_excerpt": "Classics Library transcription of Project Gutenberg eBook 69362",
+  "source_url": "https://classicslaunch.org/api/texts/mendel-experiments-in-plant-hybridisation.txt",
+  "record_url": "https://classicslaunch.org/works/mendel-experiments-in-plant-hybridisation/read/",
+  "original_scan_record": "https://www.biodiversitylibrary.org/bibliography/4532",
+  "original_scan_doi": "https://doi.org/10.5962/bhl.title.61004",
+  "license_basis": "The Classics Library record identifies the 1902 Bateson volume as public-domain basis; the Biodiversity Heritage Library record marks the 1866 original NOT_IN_COPYRIGHT.",
+  "license_evidence_url": "https://classicslaunch.org/api/texts/mendel-experiments-in-plant-hybridisation.txt",
+  "redistribution_note": "The included source.txt contains only quoted paragraphs from the 1902 public-domain English volume, plus a separate citation header. It is not the later copyrighted 2016 translation.",
+  "locator_convention": "1902 printed page and subsection locators are summarized in 20_assertions.md; excerpt paragraph IDs are bound at runtime by prepare.py against intake output."
+}

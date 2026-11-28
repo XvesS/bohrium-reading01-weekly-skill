@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+dist/
+authoring/*receipt*.json
+authoring/private*
+authoring/site*
+authoring/challenge.json
+authoring/protocol.json
+authoring/schema*.json
+authoring/*source*
+authoring/resources.yaml
+authoring/public-example/
+authoring/forward-test/
+authoring/run_logs/
+authoring/upload/

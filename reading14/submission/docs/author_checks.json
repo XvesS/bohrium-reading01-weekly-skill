@@ -1,0 +1,151 @@
+{
+  "scope": "Author examples and engineering regressions only; not official evaluation or baseline comparison",
+  "started_utc": "2026-11-28T07:42:41.464496+00:00",
+  "checks": [
+    {
+      "name": "core-tests",
+      "started_utc": "2026-11-28T07:42:41.464496+00:00",
+      "duration_seconds": 0.719,
+      "exit_code": 0,
+      "command": [
+        "$READING14\\authoring\\test_core.py"
+      ],
+      "stdout_stderr_sha256": "9ed924bcd240856b1b0c01875c3ee68a0631b9f60b367c7873bbf0a8a77ebd7a",
+      "output": "{\"status\": \"success\", \"assertion_count\": 20, \"input_assertion_count\": 20, \"passed\": 20, \"pass_rate\": 1.0, \"evidence_binding_rate\": 1.0, \"verbatim_rate\": 1.0, \"role_coverage_rate\": 1.0, \"counts\": {\"overbroad\": 0, \"insufficient\": 0, \"relation_error\": 0, \"subject_ambiguous\": 0, \"missing_source\": 0, \"conflict\": 0}, \"scope\": \"Mechanical checks plus explicit model semantic review; no official benchmark score\", \"contract_errors\": []}\n{\"status\": \"success\", \"assertion_count\": 20, \"input_assertion_count\": 20, \"passed\": 20, \"pass_rate\": 1.0, \"evidence_binding_rate\": 1.0, \"verbatim_rate\": 1.0, \"role_coverage_rate\": 1.0, \"counts\": {\"overbroad\": 0, \"insufficient\": 0, \"relation_error\": 0, \"subject_ambiguous\": 0, \"missing_source\": 0, \"conflict\": 0}, \"scope\": \"Mechanical checks plus explicit model semantic review; no official benchmark score\", \"contract_errors\": []}\n{\"status\": \"success\", \"assertion_count\": 20, \"input_assertion_count\": 20, \"passed\": 20, \"pass_rate\": 1.0, \"evidence_binding_rate\": 1.0, \"verbatim_rate\": 1.0, \"role_coverage_rate\": 1.0, \"counts\": {\"overbroad\": 0, \"insufficient\": 0, \"relation_error\": 0, \"subject_ambiguous\": 0, \"missing_source\": 0, \"conflict\": 0}, \"scope\": \"Mechanical checks plus explicit model semantic review; no official benchmark score\", \"contract_errors\": []}\ntest_clean_roles_scope (__main__.CoreChecks.test_clean_roles_scope) ... ok\ntest_closed_nested_contract (__main__.CoreChecks.test_closed_nested_contract) ... ok\ntest_content_ids_stable (__main__.CoreChecks.test_content_ids_stable) ... ok\ntest_different_qualifiers_not_merged (__main__.CoreChecks.test_different_qualifiers_not_merged) ... ok\ntest_duplicate_alias_order_stable (__main__.CoreChecks.test_duplicate_alias_order_stable) ... ok\ntest_duplicate_preserves_evidence (__main__.CoreChecks.test_duplicate_preserves_evidence) ... ok\ntest_empty_rate_null (__main__.CoreChecks.test_empty_rate_null) ... ok\ntest_export_replay_tamper_and_schema (__main__.CoreChecks.test_export_replay_tamper_and_schema) ... ok\ntest_false_role_entity (__main__.CoreChecks.test_false_role_entity) ... ok\ntest_figure_inexact_flagged (__main__.CoreChecks.test_figure_inexact_flagged) ... ok\ntest_indirect_needs_rationale (__main__.CoreChecks.test_indirect_needs_rationale) ... ok\ntest_missing_metadata_flagged (__main__.CoreChecks.test_missing_metadata_flagged) ... ok\ntest_missing_qualifier (__main__.CoreChecks.test_missing_qualifier) ... ok\ntest_negation_conflict (__main__.CoreChecks.test_negation_conflict) ... ok\ntest_nonminimal_clause (__main__.CoreChecks.test_nonminimal_clause) ... ok\ntest_normalization_preserves_science (__main__.CoreChecks.test_normalization_preserves_science) ... ok\ntest_offline_dynamic_reference (__main__.CoreChecks.test_offline_dynamic_reference) ... ok\ntest_opposite_polarity_retained (__main__.CoreChecks.test_opposite_polarity_retained) ... ok\ntest_paraphrase_rejected (__main__.CoreChecks.test_paraphrase_rejected) ... ok\ntest_passive_inversion (__main__.CoreChecks.test_passive_inversion) ... ok\ntest_rdf_four_graphs (__main__.CoreChecks.test_rdf_four_graphs) ... ok\ntest_review_flags_outside_identity (__main__.CoreChecks.test_review_flags_outside_identity) ... ok\ntest_stdlib_local_root_reference (__main__.CoreChecks.test_stdlib_local_root_reference) ... ok\ntest_stdlib_reference_siblings (__main__.CoreChecks.test_stdlib_reference_siblings) ... ok\ntest_word_boundary (__main__.CoreChecks.test_word_boundary) ... ok\ntest_wrong_anchor_rejected (__main__.CoreChecks.test_wrong_anchor_rejected) ... ok\n\n----------------------------------------------------------------------\nRan 26 tests in 0.583s\n\nOK\n",
+      "tests_run": 26
+    },
+    {
+      "name": "intake-tests",
+      "started_utc": "2026-11-28T07:42:42.180108+00:00",
+      "duration_seconds": 0.469,
+      "exit_code": 0,
+      "command": [
+        "$READING14\\authoring\\test_intake.py"
+      ],
+      "stdout_stderr_sha256": "aee6d8c5eabf08258789f765d41ac962b75a76271c46c1c0ed37e08a68819151",
+      "output": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.268s\n\nOK\n",
+      "tests_run": 6
+    },
+    {
+      "name": "prepare-example",
+      "started_utc": "2026-11-28T07:42:42.646475+00:00",
+      "duration_seconds": 0.25,
+      "exit_code": 0,
+      "command": [
+        "$READING14\\submission\\examples\\prepare.py"
+      ],
+      "stdout_stderr_sha256": "30563fcdef0d26f4d776b93f919e80461ca964cde9237012888ef560fa5b11a7",
+      "output": "{\"draft\": \"C:\\\\Users\\\\sxw\\\\Documents\\\\ChatGPT\\\\Bo-Challenge\\\\reading14\\\\submission\\\\examples\\\\draft.json\", \"source_id\": \"src-8eaa4161bccd6a8bd4135831b936915cc61083f9fe733b5eed146b86add6c079\", \"paragraphs\": 20, \"candidates_reviewed\": 143, \"assertions\": 20}\n"
+    },
+    {
+      "name": "intake-example",
+      "started_utc": "2026-11-28T07:42:42.898626+00:00",
+      "duration_seconds": 0.125,
+      "exit_code": 0,
+      "command": [
+        "$READING14\\submission\\scripts\\intake.py",
+        "--case",
+        "$READING14\\submission\\examples\\case.json",
+        "--work",
+        "$READING14\\authoring\\public-example\\work"
+      ],
+      "stdout_stderr_sha256": "9caa9f6c87eb757c77226bede4e31e2ed4042e1509857db177018f7109215e8a",
+      "output": "{\"case_id\": \"reading14-mendel-example\", \"source_count\": 1, \"paragraph_count\": 20, \"candidate_count\": 143, \"issue_count\": 0, \"work\": \"C:\\\\Users\\\\sxw\\\\Documents\\\\ChatGPT\\\\Bo-Challenge\\\\reading14\\\\authoring\\\\public-example\\\\work\"}\n"
+    },
+    {
+      "name": "export-example",
+      "started_utc": "2026-11-28T07:42:43.016876+00:00",
+      "duration_seconds": 0.328,
+      "exit_code": 0,
+      "command": [
+        "$READING14\\submission\\scripts\\run.py",
+        "--case",
+        "$READING14\\submission\\examples\\case.json",
+        "--work",
+        "$READING14\\authoring\\public-example\\work",
+        "--output",
+        "$READING14\\authoring\\public-example\\output",
+        "--draft",
+        "$READING14\\submission\\examples\\draft.json"
+      ],
+      "stdout_stderr_sha256": "c14dee6fd1bc7941f18713decd7f0d11ac8a232645fd77076e3213d676fd2533",
+      "output": "{\"status\": \"success\", \"assertion_count\": 20, \"input_assertion_count\": 20, \"passed\": 20, \"pass_rate\": 1.0, \"evidence_binding_rate\": 1.0, \"verbatim_rate\": 1.0, \"role_coverage_rate\": 1.0, \"counts\": {\"overbroad\": 0, \"insufficient\": 0, \"relation_error\": 0, \"subject_ambiguous\": 0, \"missing_source\": 0, \"conflict\": 0}, \"scope\": \"Mechanical checks plus explicit model semantic review; no official benchmark score\", \"contract_errors\": []}\n"
+    },
+    {
+      "name": "validate-example",
+      "started_utc": "2026-11-28T07:42:43.356652+00:00",
+      "duration_seconds": 0.375,
+      "exit_code": 0,
+      "command": [
+        "$READING14\\authoring\\public-example\\output\\validate.py",
+        "--output",
+        "$READING14\\authoring\\public-example\\output",
+        "--strict"
+      ],
+      "stdout_stderr_sha256": "d8223168620bdf30d003a00b81695b732165620fd065fac7dae49368daa4c277",
+      "output": "{\"valid\": true, \"errors\": [], \"strict\": true, \"scope\": \"Structure, contract, evidence mechanics, recomputed metrics and RDF; not independent scientific truth verification\"}\n"
+    },
+    {
+      "name": "repeat-export-example",
+      "started_utc": "2026-11-28T07:42:43.740815+00:00",
+      "duration_seconds": 0.328,
+      "exit_code": 0,
+      "command": [
+        "$READING14\\submission\\scripts\\run.py",
+        "--case",
+        "$READING14\\submission\\examples\\case.json",
+        "--work",
+        "$READING14\\authoring\\public-example\\work",
+        "--output",
+        "$READING14\\authoring\\public-example\\output",
+        "--draft",
+        "$READING14\\submission\\examples\\draft.json"
+      ],
+      "stdout_stderr_sha256": "c14dee6fd1bc7941f18713decd7f0d11ac8a232645fd77076e3213d676fd2533",
+      "output": "{\"status\": \"success\", \"assertion_count\": 20, \"input_assertion_count\": 20, \"passed\": 20, \"pass_rate\": 1.0, \"evidence_binding_rate\": 1.0, \"verbatim_rate\": 1.0, \"role_coverage_rate\": 1.0, \"counts\": {\"overbroad\": 0, \"insufficient\": 0, \"relation_error\": 0, \"subject_ambiguous\": 0, \"missing_source\": 0, \"conflict\": 0}, \"scope\": \"Mechanical checks plus explicit model semantic review; no official benchmark score\", \"contract_errors\": []}\n"
+    }
+  ],
+  "offline_method": "Python audit hook rejects socket.connect and socket.getaddrinfo in these Python processes and their Python children. Not an OS firewall isolation claim.",
+  "official_cases_available": false,
+  "official_score": null,
+  "repeat_export": {
+    "byte_identical": true,
+    "files_checked": 22,
+    "changed": []
+  },
+  "real_example": {
+    "assertion_count": 20,
+    "input_assertion_count": 20,
+    "passed": 20,
+    "pass_rate": 1.0,
+    "evidence_binding_rate": 1.0,
+    "verbatim_rate": 1.0,
+    "role_coverage_rate": 1.0,
+    "counts": {
+      "overbroad": 0,
+      "insufficient": 0,
+      "relation_error": 0,
+      "subject_ambiguous": 0,
+      "missing_source": 0,
+      "conflict": 0
+    },
+    "scope": "Mechanical checks plus explicit model semantic review; no official benchmark score"
+  },
+  "example_source_sha256": "8eaa4161bccd6a8bd4135831b936915cc61083f9fe733b5eed146b86add6c079",
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "strict": true,
+    "scope": "Structure, contract, evidence mechanics, recomputed metrics and RDF; not independent scientific truth verification"
+  },
+  "passed": true,
+  "finished_utc": "2026-11-28T07:42:44.137558+00:00",
+  "code_sha256": {
+    "contracts.py": "8b9acefb9519529a3dc1a9a332cfb52c0c8f9bc332adccfb12f8f8b9522c84bd",
+    "core.py": "90c8193d3a07e44a3ffb7ce385d6ea886a39fff86a06899fbc1a4021702746ba",
+    "intake.py": "d41b0642c1c0ed6fccdd4e8b6502a7618bd6baaf25fb8f1baa061db15db748be",
+    "run.py": "2820875da7e76206dd635ff8bda7a13c039944212f6b8964a921ca13f5b46b23",
+    "serialize.py": "1ba306da7ea9b844712316ac09016c226bf1145231b728bb4abcd8dab23742c2",
+    "validate.py": "52e610e7d7f8727160501b490e62629514d83d99d17a227a36e69f58cbb3ad9c"
+  }
+}

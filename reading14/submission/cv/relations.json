@@ -1,0 +1,248 @@
+{
+  "version": "1.0",
+  "policy": "Case vocabulary takes precedence. Extensions require definition, direction and source cues; never map unknown semantics to a convenient predicate.",
+  "relations": {
+    "increases": {
+      "definition": "Makes the amount/rate/property higher.",
+      "direction": "subject_to_object",
+      "cues": [
+        "increase",
+        "increased",
+        "increases",
+        "enhanced",
+        "raises",
+        "higher",
+        "增加",
+        "升高",
+        "提高"
+      ],
+      "negation_cues": [
+        "not",
+        "no",
+        "neither",
+        "without",
+        "未",
+        "不",
+        "无"
+      ]
+    },
+    "decreases": {
+      "definition": "Makes the amount/rate/property lower.",
+      "direction": "subject_to_object",
+      "cues": [
+        "decrease",
+        "decreased",
+        "decreases",
+        "reduced",
+        "reduces",
+        "lower",
+        "降低",
+        "减少"
+      ],
+      "negation_cues": [
+        "not",
+        "no",
+        "neither",
+        "without",
+        "未",
+        "不",
+        "无"
+      ]
+    },
+    "inhibits": {
+      "definition": "Suppresses activity or expression.",
+      "direction": "subject_to_object",
+      "cues": [
+        "inhibit",
+        "inhibits",
+        "inhibited",
+        "suppresses",
+        "抑制"
+      ],
+      "negation_cues": [
+        "not",
+        "no",
+        "neither",
+        "without",
+        "未",
+        "不",
+        "无"
+      ]
+    },
+    "causes": {
+      "definition": "Explicitly causes an outcome; association is insufficient.",
+      "direction": "subject_to_object",
+      "cues": [
+        "causes",
+        "caused",
+        "leads to",
+        "because",
+        "导致",
+        "引起"
+      ],
+      "negation_cues": [
+        "not",
+        "no",
+        "neither",
+        "without",
+        "未",
+        "不",
+        "无"
+      ]
+    },
+    "associated_with": {
+      "definition": "Noncausal association, symmetric.",
+      "direction": "symmetric",
+      "cues": [
+        "associated",
+        "correlated",
+        "association",
+        "相关"
+      ],
+      "negation_cues": [
+        "not",
+        "no",
+        "neither",
+        "without",
+        "未",
+        "不",
+        "无"
+      ]
+    },
+    "has_property": {
+      "definition": "Entity has an explicitly stated categorical property.",
+      "direction": "subject_to_object",
+      "cues": [
+        "is",
+        "are",
+        "was",
+        "were",
+        "has",
+        "have",
+        "show",
+        "shows",
+        "showed",
+        "为",
+        "是",
+        "具有"
+      ],
+      "negation_cues": [
+        "not",
+        "no",
+        "neither",
+        "without",
+        "未",
+        "不",
+        "无"
+      ]
+    },
+    "measured_as": {
+      "definition": "Entity or measure has the stated measurement/count.",
+      "direction": "subject_to_object",
+      "cues": [
+        "was",
+        "were",
+        "is",
+        "are",
+        "produced",
+        "yielded",
+        "obtained",
+        "counted",
+        "gave",
+        "showed",
+        "yield",
+        "为",
+        "得到",
+        "产生",
+        "occurs",
+        "ratio",
+        "proportion",
+        "giving"
+      ],
+      "negation_cues": [
+        "not",
+        "no",
+        "neither",
+        "without",
+        "未",
+        "不",
+        "无"
+      ]
+    },
+    "compared_with": {
+      "definition": "Comparison whose metric, comparator and direction must be qualified.",
+      "direction": "subject_to_object",
+      "cues": [
+        "than",
+        "compared",
+        "versus",
+        "相较",
+        "高于",
+        "低于"
+      ],
+      "negation_cues": [
+        "not",
+        "no",
+        "neither",
+        "without",
+        "未",
+        "不",
+        "无"
+      ]
+    },
+    "part_of": {
+      "definition": "Subject is a part or subset of object.",
+      "direction": "subject_to_object",
+      "cues": [
+        "part of",
+        "includes",
+        "组成",
+        "属于"
+      ],
+      "negation_cues": [
+        "not",
+        "no",
+        "neither",
+        "without",
+        "未",
+        "不",
+        "无"
+      ]
+    },
+    "expressed_in": {
+      "definition": "Entity is expressed in the target system.",
+      "direction": "subject_to_object",
+      "cues": [
+        "expressed",
+        "expression",
+        "表达"
+      ],
+      "negation_cues": [
+        "not",
+        "no",
+        "neither",
+        "without",
+        "未",
+        "不",
+        "无"
+      ]
+    },
+    "resembles": {
+      "definition": "Subject resembles object in the explicitly qualified characteristics; similarity is not identity in all properties.",
+      "direction": "symmetric",
+      "cues": [
+        "resembles",
+        "resemble",
+        "identical",
+        "same",
+        "相似"
+      ],
+      "negation_cues": [
+        "not",
+        "no",
+        "未",
+        "不"
+      ]
+    }
+  }
+}
